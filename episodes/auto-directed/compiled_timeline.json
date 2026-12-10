@@ -1,0 +1,4727 @@
+{
+  "schemaVersion": "2.0.0",
+  "episodeId": "auto-directed",
+  "title": "The Bellwether Cipher",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 1347,
+  "totalDurationSec": 44.9,
+  "narration": {
+    "cleanText": "Rain hammered the cobblestones of Alder Street at midnight. Inspector Mara Voss hurried under a flickering streetlamp, clutching a brass compass. Inside the Harbor Council Chamber, Councilor Thorne slammed a crimson cipher ledger onto the oak table. A breaking news bulletin flashed across the city: Harbor Vault Missing. Thorne handed Mara a notched silver key and pointed toward the harbor wall map. Suddenly, a rigged smoke canister hissed from the doorway and burst across Mara's coat, leaving a sharp scar across her cheek. Wiping soot from her brow, Mara stepped through the archway into the storm. High on the windy cliffside ridge, she raised an oil storm lantern above the dark rocks. The lantern beam caught a sunken iron chest half-buried in the mud. Mara unlocked the lid—and froze at what was waiting inside.",
+    "providerMode": "local_synth_cached",
+    "rawWavPath": "D:\\Gemini Automation Test\\episodes\\auto-directed\\cache\\narration_raw.wav",
+    "cappedWavPath": "D:\\Gemini Automation Test\\episodes\\auto-directed\\cache\\narration_capped_48k.wav",
+    "words": [
+      {
+        "index": 0,
+        "word": "Rain",
+        "charStart": 0,
+        "charEnd": 3,
+        "startSec": 0.08,
+        "endSec": 0.28,
+        "peakSec": 0.15
+      },
+      {
+        "index": 1,
+        "word": "hammered",
+        "charStart": 5,
+        "charEnd": 12,
+        "startSec": 0.332375,
+        "endSec": 0.6333333333333333,
+        "peakSec": 0.43771041666666666
+      },
+      {
+        "index": 2,
+        "word": "the",
+        "charStart": 14,
+        "charEnd": 16,
+        "startSec": 0.6857083333333334,
+        "endSec": 0.88,
+        "peakSec": 0.7537104166666667
+      },
+      {
+        "index": 3,
+        "word": "cobblestones",
+        "charStart": 18,
+        "charEnd": 29,
+        "startSec": 0.932375,
+        "endSec": 1.3228541666666667,
+        "peakSec": 1.0690427083333334
+      },
+      {
+        "index": 4,
+        "word": "of",
+        "charStart": 31,
+        "charEnd": 32,
+        "startSec": 1.3752291666666667,
+        "endSec": 1.5638125,
+        "peakSec": 1.4412333333333334
+      },
+      {
+        "index": 5,
+        "word": "Alder",
+        "charStart": 34,
+        "charEnd": 38,
+        "startSec": 1.6161875,
+        "endSec": 1.9114375,
+        "peakSec": 1.719525
+      },
+      {
+        "index": 6,
+        "word": "Street",
+        "charStart": 40,
+        "charEnd": 45,
+        "startSec": 1.9638125,
+        "endSec": 2.1752291666666665,
+        "peakSec": 2.0378083333333334
+      },
+      {
+        "index": 7,
+        "word": "at",
+        "charStart": 47,
+        "charEnd": 48,
+        "startSec": 2.227625,
+        "endSec": 2.4161875,
+        "peakSec": 2.293621875
+      },
+      {
+        "index": 8,
+        "word": "midnight.",
+        "charStart": 50,
+        "charEnd": 58,
+        "startSec": 2.4685625,
+        "endSec": 2.7695208333333334,
+        "peakSec": 2.5738979166666667
+      },
+      {
+        "index": 9,
+        "word": "Inspector",
+        "charStart": 60,
+        "charEnd": 68,
+        "startSec": 3.0895208333333333,
+        "endSec": 3.48,
+        "peakSec": 3.2261885416666667
+      },
+      {
+        "index": 10,
+        "word": "Mara",
+        "charStart": 70,
+        "charEnd": 73,
+        "startSec": 3.532375,
+        "endSec": 3.8218958333333335,
+        "peakSec": 3.6337072916666666
+      },
+      {
+        "index": 11,
+        "word": "Voss",
+        "charStart": 75,
+        "charEnd": 78,
+        "startSec": 3.8742916666666667,
+        "endSec": 4.074291666666666,
+        "peakSec": 3.9442916666666665
+      },
+      {
+        "index": 12,
+        "word": "hurried",
+        "charStart": 80,
+        "charEnd": 86,
+        "startSec": 4.126666666666667,
+        "endSec": 4.427625,
+        "peakSec": 4.232002083333334
+      },
+      {
+        "index": 13,
+        "word": "under",
+        "charStart": 88,
+        "charEnd": 92,
+        "startSec": 4.48,
+        "endSec": 4.775229166666667,
+        "peakSec": 4.583330208333334
+      },
+      {
+        "index": 14,
+        "word": "a",
+        "charStart": 94,
+        "charEnd": 94,
+        "startSec": 4.827625,
+        "endSec": 5.010479166666666,
+        "peakSec": 4.891623958333334
+      },
+      {
+        "index": 15,
+        "word": "flickering",
+        "charStart": 96,
+        "charEnd": 105,
+        "startSec": 5.062854166666667,
+        "endSec": 5.453333333333333,
+        "peakSec": 5.199521875
+      },
+      {
+        "index": 16,
+        "word": "streetlamp,",
+        "charStart": 107,
+        "charEnd": 117,
+        "startSec": 5.505708333333334,
+        "endSec": 5.806666666666667,
+        "peakSec": 5.61104375
+      },
+      {
+        "index": 17,
+        "word": "clutching",
+        "charStart": 119,
+        "charEnd": 127,
+        "startSec": 5.959041666666667,
+        "endSec": 6.26,
+        "peakSec": 6.0643770833333335
+      },
+      {
+        "index": 18,
+        "word": "a",
+        "charStart": 129,
+        "charEnd": 129,
+        "startSec": 6.312375,
+        "endSec": 6.495229166666666,
+        "peakSec": 6.376373958333334
+      },
+      {
+        "index": 19,
+        "word": "brass",
+        "charStart": 131,
+        "charEnd": 135,
+        "startSec": 6.547625,
+        "endSec": 6.753333333333333,
+        "peakSec": 6.619622916666667
+      },
+      {
+        "index": 20,
+        "word": "compass.",
+        "charStart": 137,
+        "charEnd": 144,
+        "startSec": 6.8057083333333335,
+        "endSec": 7.1066666666666665,
+        "peakSec": 6.91104375
+      },
+      {
+        "index": 21,
+        "word": "Inside",
+        "charStart": 146,
+        "charEnd": 151,
+        "startSec": 7.6466666666666665,
+        "endSec": 7.947625,
+        "peakSec": 7.752002083333333
+      },
+      {
+        "index": 22,
+        "word": "the",
+        "charStart": 153,
+        "charEnd": 155,
+        "startSec": 8,
+        "endSec": 8.194291666666667,
+        "peakSec": 8.068002083333333
+      },
+      {
+        "index": 23,
+        "word": "Harbor",
+        "charStart": 157,
+        "charEnd": 162,
+        "startSec": 8.246666666666666,
+        "endSec": 8.547625,
+        "peakSec": 8.352002083333334
+      },
+      {
+        "index": 24,
+        "word": "Council",
+        "charStart": 164,
+        "charEnd": 170,
+        "startSec": 8.6,
+        "endSec": 8.900958333333334,
+        "peakSec": 8.705335416666667
+      },
+      {
+        "index": 25,
+        "word": "Chamber,",
+        "charStart": 172,
+        "charEnd": 179,
+        "startSec": 8.953333333333333,
+        "endSec": 9.254291666666667,
+        "peakSec": 9.05866875
+      },
+      {
+        "index": 26,
+        "word": "Councilor",
+        "charStart": 181,
+        "charEnd": 189,
+        "startSec": 9.406666666666666,
+        "endSec": 9.797145833333333,
+        "peakSec": 9.543334375
+      },
+      {
+        "index": 27,
+        "word": "Thorne",
+        "charStart": 191,
+        "charEnd": 196,
+        "startSec": 9.849520833333333,
+        "endSec": 10.060958333333334,
+        "peakSec": 9.923523958333334
+      },
+      {
+        "index": 28,
+        "word": "slammed",
+        "charStart": 198,
+        "charEnd": 204,
+        "startSec": 10.113333333333333,
+        "endSec": 10.324770833333334,
+        "peakSec": 10.187336458333334
+      },
+      {
+        "index": 29,
+        "word": "a",
+        "charStart": 206,
+        "charEnd": 206,
+        "startSec": 10.377145833333334,
+        "endSec": 10.56,
+        "peakSec": 10.441144791666668
+      },
+      {
+        "index": 30,
+        "word": "crimson",
+        "charStart": 208,
+        "charEnd": 214,
+        "startSec": 10.612375,
+        "endSec": 10.913333333333334,
+        "peakSec": 10.717710416666668
+      },
+      {
+        "index": 31,
+        "word": "cipher",
+        "charStart": 216,
+        "charEnd": 221,
+        "startSec": 10.965708333333334,
+        "endSec": 11.266666666666667,
+        "peakSec": 11.071043750000001
+      },
+      {
+        "index": 32,
+        "word": "ledger",
+        "charStart": 223,
+        "charEnd": 228,
+        "startSec": 11.319041666666667,
+        "endSec": 11.62,
+        "peakSec": 11.424377083333333
+      },
+      {
+        "index": 33,
+        "word": "onto",
+        "charStart": 230,
+        "charEnd": 233,
+        "startSec": 11.672375,
+        "endSec": 11.961895833333333,
+        "peakSec": 11.773707291666668
+      },
+      {
+        "index": 34,
+        "word": "the",
+        "charStart": 235,
+        "charEnd": 237,
+        "startSec": 12.014291666666667,
+        "endSec": 12.2085625,
+        "peakSec": 12.082286458333334
+      },
+      {
+        "index": 35,
+        "word": "oak",
+        "charStart": 239,
+        "charEnd": 241,
+        "startSec": 12.260958333333333,
+        "endSec": 12.455229166666667,
+        "peakSec": 12.328953125
+      },
+      {
+        "index": 36,
+        "word": "table.",
+        "charStart": 243,
+        "charEnd": 248,
+        "startSec": 12.507625,
+        "endSec": 12.802854166666666,
+        "peakSec": 12.610955208333333
+      },
+      {
+        "index": 37,
+        "word": "A",
+        "charStart": 250,
+        "charEnd": 250,
+        "startSec": 13.122854166666666,
+        "endSec": 13.305708333333333,
+        "peakSec": 13.186853125
+      },
+      {
+        "index": 38,
+        "word": "breaking",
+        "charStart": 252,
+        "charEnd": 259,
+        "startSec": 13.358104166666667,
+        "endSec": 13.659041666666667,
+        "peakSec": 13.463432291666667
+      },
+      {
+        "index": 39,
+        "word": "news",
+        "charStart": 261,
+        "charEnd": 264,
+        "startSec": 13.7114375,
+        "endSec": 13.9114375,
+        "peakSec": 13.781437500000001
+      },
+      {
+        "index": 40,
+        "word": "bulletin",
+        "charStart": 266,
+        "charEnd": 273,
+        "startSec": 13.9638125,
+        "endSec": 14.354291666666667,
+        "peakSec": 14.100480208333334
+      },
+      {
+        "index": 41,
+        "word": "flashed",
+        "charStart": 275,
+        "charEnd": 281,
+        "startSec": 14.406666666666666,
+        "endSec": 14.618104166666667,
+        "peakSec": 14.480669791666667
+      },
+      {
+        "index": 42,
+        "word": "across",
+        "charStart": 283,
+        "charEnd": 288,
+        "startSec": 14.670479166666667,
+        "endSec": 14.9714375,
+        "peakSec": 14.775814583333334
+      },
+      {
+        "index": 43,
+        "word": "the",
+        "charStart": 290,
+        "charEnd": 292,
+        "startSec": 15.0238125,
+        "endSec": 15.218104166666667,
+        "peakSec": 15.091814583333333
+      },
+      {
+        "index": 44,
+        "word": "city:",
+        "charStart": 294,
+        "charEnd": 298,
+        "startSec": 15.270479166666666,
+        "endSec": 15.56,
+        "peakSec": 15.371811458333333
+      },
+      {
+        "index": 45,
+        "word": "Harbor",
+        "charStart": 300,
+        "charEnd": 305,
+        "startSec": 15.612375,
+        "endSec": 15.913333333333334,
+        "peakSec": 15.717710416666668
+      },
+      {
+        "index": 46,
+        "word": "Vault",
+        "charStart": 307,
+        "charEnd": 311,
+        "startSec": 15.965708333333334,
+        "endSec": 16.1714375,
+        "peakSec": 16.037713541666665
+      },
+      {
+        "index": 47,
+        "word": "Missing.",
+        "charStart": 313,
+        "charEnd": 320,
+        "startSec": 16.2238125,
+        "endSec": 16.524770833333335,
+        "peakSec": 16.329147916666667
+      },
+      {
+        "index": 48,
+        "word": "Thorne",
+        "charStart": 322,
+        "charEnd": 327,
+        "startSec": 16.84477083333333,
+        "endSec": 17.0561875,
+        "peakSec": 16.918766666666667
+      },
+      {
+        "index": 49,
+        "word": "handed",
+        "charStart": 329,
+        "charEnd": 334,
+        "startSec": 17.1085625,
+        "endSec": 17.32,
+        "peakSec": 17.182565625000002
+      },
+      {
+        "index": 50,
+        "word": "Mara",
+        "charStart": 336,
+        "charEnd": 339,
+        "startSec": 17.372375,
+        "endSec": 17.661895833333332,
+        "peakSec": 17.473707291666667
+      },
+      {
+        "index": 51,
+        "word": "a",
+        "charStart": 341,
+        "charEnd": 341,
+        "startSec": 17.714291666666668,
+        "endSec": 17.897145833333333,
+        "peakSec": 17.778290625
+      },
+      {
+        "index": 52,
+        "word": "notched",
+        "charStart": 343,
+        "charEnd": 349,
+        "startSec": 17.949520833333334,
+        "endSec": 18.160958333333333,
+        "peakSec": 18.023523958333335
+      },
+      {
+        "index": 53,
+        "word": "silver",
+        "charStart": 351,
+        "charEnd": 356,
+        "startSec": 18.213333333333335,
+        "endSec": 18.514291666666665,
+        "peakSec": 18.31866875
+      },
+      {
+        "index": 54,
+        "word": "key",
+        "charStart": 358,
+        "charEnd": 360,
+        "startSec": 18.566666666666666,
+        "endSec": 18.760958333333335,
+        "peakSec": 18.63466875
+      },
+      {
+        "index": 55,
+        "word": "and",
+        "charStart": 362,
+        "charEnd": 364,
+        "startSec": 18.813333333333333,
+        "endSec": 19.007625,
+        "peakSec": 18.881335416666666
+      },
+      {
+        "index": 56,
+        "word": "pointed",
+        "charStart": 366,
+        "charEnd": 372,
+        "startSec": 19.06,
+        "endSec": 19.2714375,
+        "peakSec": 19.134003125
+      },
+      {
+        "index": 57,
+        "word": "toward",
+        "charStart": 374,
+        "charEnd": 379,
+        "startSec": 19.3238125,
+        "endSec": 19.624770833333333,
+        "peakSec": 19.429147916666665
+      },
+      {
+        "index": 58,
+        "word": "the",
+        "charStart": 381,
+        "charEnd": 383,
+        "startSec": 19.677145833333334,
+        "endSec": 19.8714375,
+        "peakSec": 19.745147916666667
+      },
+      {
+        "index": 59,
+        "word": "harbor",
+        "charStart": 385,
+        "charEnd": 390,
+        "startSec": 19.9238125,
+        "endSec": 20.224770833333334,
+        "peakSec": 20.029147916666666
+      },
+      {
+        "index": 60,
+        "word": "wall",
+        "charStart": 392,
+        "charEnd": 395,
+        "startSec": 20.277145833333332,
+        "endSec": 20.477145833333335,
+        "peakSec": 20.347145833333332
+      },
+      {
+        "index": 61,
+        "word": "map.",
+        "charStart": 397,
+        "charEnd": 400,
+        "startSec": 20.529520833333333,
+        "endSec": 20.7238125,
+        "peakSec": 20.597522916666666
+      },
+      {
+        "index": 62,
+        "word": "Suddenly,",
+        "charStart": 402,
+        "charEnd": 410,
+        "startSec": 21.0438125,
+        "endSec": 21.434291666666667,
+        "peakSec": 21.180480208333336
+      },
+      {
+        "index": 63,
+        "word": "a",
+        "charStart": 412,
+        "charEnd": 412,
+        "startSec": 21.586666666666666,
+        "endSec": 21.769520833333335,
+        "peakSec": 21.650665625
+      },
+      {
+        "index": 64,
+        "word": "rigged",
+        "charStart": 414,
+        "charEnd": 419,
+        "startSec": 21.821895833333333,
+        "endSec": 22.033333333333335,
+        "peakSec": 21.895898958333333
+      },
+      {
+        "index": 65,
+        "word": "smoke",
+        "charStart": 421,
+        "charEnd": 425,
+        "startSec": 22.085708333333333,
+        "endSec": 22.2914375,
+        "peakSec": 22.157713541666666
+      },
+      {
+        "index": 66,
+        "word": "canister",
+        "charStart": 427,
+        "charEnd": 434,
+        "startSec": 22.3438125,
+        "endSec": 22.734291666666667,
+        "peakSec": 22.480480208333333
+      },
+      {
+        "index": 67,
+        "word": "hissed",
+        "charStart": 436,
+        "charEnd": 441,
+        "startSec": 22.786666666666665,
+        "endSec": 22.998104166666668,
+        "peakSec": 22.860669791666666
+      },
+      {
+        "index": 68,
+        "word": "from",
+        "charStart": 443,
+        "charEnd": 446,
+        "startSec": 23.050479166666666,
+        "endSec": 23.25047916666667,
+        "peakSec": 23.120479166666666
+      },
+      {
+        "index": 69,
+        "word": "the",
+        "charStart": 448,
+        "charEnd": 450,
+        "startSec": 23.302854166666666,
+        "endSec": 23.497145833333335,
+        "peakSec": 23.37085625
+      },
+      {
+        "index": 70,
+        "word": "doorway",
+        "charStart": 452,
+        "charEnd": 458,
+        "startSec": 23.549520833333332,
+        "endSec": 23.850479166666666,
+        "peakSec": 23.654856249999998
+      },
+      {
+        "index": 71,
+        "word": "and",
+        "charStart": 460,
+        "charEnd": 462,
+        "startSec": 23.902854166666668,
+        "endSec": 24.097145833333332,
+        "peakSec": 23.97085625
+      },
+      {
+        "index": 72,
+        "word": "burst",
+        "charStart": 464,
+        "charEnd": 468,
+        "startSec": 24.149520833333334,
+        "endSec": 24.355229166666668,
+        "peakSec": 24.22151875
+      },
+      {
+        "index": 73,
+        "word": "across",
+        "charStart": 470,
+        "charEnd": 475,
+        "startSec": 24.407625,
+        "endSec": 24.7085625,
+        "peakSec": 24.512953125
+      },
+      {
+        "index": 74,
+        "word": "Mara's",
+        "charStart": 477,
+        "charEnd": 482,
+        "startSec": 24.760958333333335,
+        "endSec": 25.0561875,
+        "peakSec": 24.864288541666667
+      },
+      {
+        "index": 75,
+        "word": "coat,",
+        "charStart": 484,
+        "charEnd": 488,
+        "startSec": 25.1085625,
+        "endSec": 25.3085625,
+        "peakSec": 25.1785625
+      },
+      {
+        "index": 76,
+        "word": "leaving",
+        "charStart": 490,
+        "charEnd": 496,
+        "startSec": 25.460958333333334,
+        "endSec": 25.761895833333334,
+        "peakSec": 25.566286458333334
+      },
+      {
+        "index": 77,
+        "word": "a",
+        "charStart": 498,
+        "charEnd": 498,
+        "startSec": 25.814291666666666,
+        "endSec": 25.997145833333335,
+        "peakSec": 25.878290624999998
+      },
+      {
+        "index": 78,
+        "word": "sharp",
+        "charStart": 500,
+        "charEnd": 504,
+        "startSec": 26.049520833333332,
+        "endSec": 26.255229166666666,
+        "peakSec": 26.12151875
+      },
+      {
+        "index": 79,
+        "word": "scar",
+        "charStart": 506,
+        "charEnd": 509,
+        "startSec": 26.307625,
+        "endSec": 26.507625,
+        "peakSec": 26.377625000000002
+      },
+      {
+        "index": 80,
+        "word": "across",
+        "charStart": 511,
+        "charEnd": 516,
+        "startSec": 26.56,
+        "endSec": 26.860958333333333,
+        "peakSec": 26.665335416666665
+      },
+      {
+        "index": 81,
+        "word": "her",
+        "charStart": 518,
+        "charEnd": 520,
+        "startSec": 26.913333333333334,
+        "endSec": 27.107625,
+        "peakSec": 26.981335416666667
+      },
+      {
+        "index": 82,
+        "word": "cheek.",
+        "charStart": 522,
+        "charEnd": 527,
+        "startSec": 27.16,
+        "endSec": 27.365708333333334,
+        "peakSec": 27.231997916666668
+      },
+      {
+        "index": 83,
+        "word": "Wiping",
+        "charStart": 529,
+        "charEnd": 534,
+        "startSec": 27.945708333333332,
+        "endSec": 28.246666666666666,
+        "peakSec": 28.051043749999998
+      },
+      {
+        "index": 84,
+        "word": "soot",
+        "charStart": 536,
+        "charEnd": 539,
+        "startSec": 28.299041666666668,
+        "endSec": 28.499041666666667,
+        "peakSec": 28.369041666666668
+      },
+      {
+        "index": 85,
+        "word": "from",
+        "charStart": 541,
+        "charEnd": 544,
+        "startSec": 28.5514375,
+        "endSec": 28.7514375,
+        "peakSec": 28.6214375
+      },
+      {
+        "index": 86,
+        "word": "her",
+        "charStart": 546,
+        "charEnd": 548,
+        "startSec": 28.8038125,
+        "endSec": 28.998104166666668,
+        "peakSec": 28.871814583333332
+      },
+      {
+        "index": 87,
+        "word": "brow,",
+        "charStart": 550,
+        "charEnd": 554,
+        "startSec": 29.050479166666666,
+        "endSec": 29.25047916666667,
+        "peakSec": 29.120479166666666
+      },
+      {
+        "index": 88,
+        "word": "Mara",
+        "charStart": 556,
+        "charEnd": 559,
+        "startSec": 29.402854166666668,
+        "endSec": 29.692375,
+        "peakSec": 29.504186458333333
+      },
+      {
+        "index": 89,
+        "word": "stepped",
+        "charStart": 561,
+        "charEnd": 567,
+        "startSec": 29.744770833333334,
+        "endSec": 29.9561875,
+        "peakSec": 29.818766666666665
+      },
+      {
+        "index": 90,
+        "word": "through",
+        "charStart": 569,
+        "charEnd": 575,
+        "startSec": 30.0085625,
+        "endSec": 30.22,
+        "peakSec": 30.082565625
+      },
+      {
+        "index": 91,
+        "word": "the",
+        "charStart": 577,
+        "charEnd": 579,
+        "startSec": 30.272375,
+        "endSec": 30.466666666666665,
+        "peakSec": 30.340377083333333
+      },
+      {
+        "index": 92,
+        "word": "archway",
+        "charStart": 581,
+        "charEnd": 587,
+        "startSec": 30.519041666666666,
+        "endSec": 30.82,
+        "peakSec": 30.624377083333332
+      },
+      {
+        "index": 93,
+        "word": "into",
+        "charStart": 589,
+        "charEnd": 592,
+        "startSec": 30.872375,
+        "endSec": 31.161895833333332,
+        "peakSec": 30.973707291666667
+      },
+      {
+        "index": 94,
+        "word": "the",
+        "charStart": 594,
+        "charEnd": 596,
+        "startSec": 31.214291666666668,
+        "endSec": 31.4085625,
+        "peakSec": 31.282286458333335
+      },
+      {
+        "index": 95,
+        "word": "storm.",
+        "charStart": 598,
+        "charEnd": 603,
+        "startSec": 31.460958333333334,
+        "endSec": 31.666666666666668,
+        "peakSec": 31.53295625
+      },
+      {
+        "index": 96,
+        "word": "High",
+        "charStart": 605,
+        "charEnd": 608,
+        "startSec": 32.14666666666667,
+        "endSec": 32.346666666666664,
+        "peakSec": 32.21666666666667
+      },
+      {
+        "index": 97,
+        "word": "on",
+        "charStart": 610,
+        "charEnd": 611,
+        "startSec": 32.39904166666667,
+        "endSec": 32.587625,
+        "peakSec": 32.465045833333335
+      },
+      {
+        "index": 98,
+        "word": "the",
+        "charStart": 613,
+        "charEnd": 615,
+        "startSec": 32.64,
+        "endSec": 32.834291666666665,
+        "peakSec": 32.708002083333334
+      },
+      {
+        "index": 99,
+        "word": "windy",
+        "charStart": 617,
+        "charEnd": 621,
+        "startSec": 32.88666666666666,
+        "endSec": 33.181895833333336,
+        "peakSec": 32.989996874999996
+      },
+      {
+        "index": 100,
+        "word": "cliffside",
+        "charStart": 623,
+        "charEnd": 631,
+        "startSec": 33.234291666666664,
+        "endSec": 33.53522916666667,
+        "peakSec": 33.339619791666664
+      },
+      {
+        "index": 101,
+        "word": "ridge,",
+        "charStart": 633,
+        "charEnd": 638,
+        "startSec": 33.587625,
+        "endSec": 33.79333333333334,
+        "peakSec": 33.65962291666667
+      },
+      {
+        "index": 102,
+        "word": "she",
+        "charStart": 640,
+        "charEnd": 642,
+        "startSec": 33.945708333333336,
+        "endSec": 34.14,
+        "peakSec": 34.01371041666667
+      },
+      {
+        "index": 103,
+        "word": "raised",
+        "charStart": 644,
+        "charEnd": 649,
+        "startSec": 34.192375,
+        "endSec": 34.4038125,
+        "peakSec": 34.266378125
+      },
+      {
+        "index": 104,
+        "word": "an",
+        "charStart": 651,
+        "charEnd": 652,
+        "startSec": 34.4561875,
+        "endSec": 34.64477083333333,
+        "peakSec": 34.522191666666664
+      },
+      {
+        "index": 105,
+        "word": "oil",
+        "charStart": 654,
+        "charEnd": 656,
+        "startSec": 34.69714583333333,
+        "endSec": 34.8914375,
+        "peakSec": 34.76514791666666
+      },
+      {
+        "index": 106,
+        "word": "storm",
+        "charStart": 658,
+        "charEnd": 662,
+        "startSec": 34.9438125,
+        "endSec": 35.149520833333334,
+        "peakSec": 35.01581041666667
+      },
+      {
+        "index": 107,
+        "word": "lantern",
+        "charStart": 664,
+        "charEnd": 670,
+        "startSec": 35.20189583333333,
+        "endSec": 35.502854166666665,
+        "peakSec": 35.30723125
+      },
+      {
+        "index": 108,
+        "word": "above",
+        "charStart": 672,
+        "charEnd": 676,
+        "startSec": 35.55522916666666,
+        "endSec": 35.850479166666666,
+        "peakSec": 35.658566666666665
+      },
+      {
+        "index": 109,
+        "word": "the",
+        "charStart": 678,
+        "charEnd": 680,
+        "startSec": 35.902854166666664,
+        "endSec": 36.097145833333336,
+        "peakSec": 35.97085625
+      },
+      {
+        "index": 110,
+        "word": "dark",
+        "charStart": 682,
+        "charEnd": 685,
+        "startSec": 36.149520833333334,
+        "endSec": 36.34952083333334,
+        "peakSec": 36.219520833333334
+      },
+      {
+        "index": 111,
+        "word": "rocks.",
+        "charStart": 687,
+        "charEnd": 692,
+        "startSec": 36.401895833333334,
+        "endSec": 36.607625,
+        "peakSec": 36.473901041666664
+      },
+      {
+        "index": 112,
+        "word": "The",
+        "charStart": 694,
+        "charEnd": 696,
+        "startSec": 36.927625,
+        "endSec": 37.12189583333333,
+        "peakSec": 36.99561979166667
+      },
+      {
+        "index": 113,
+        "word": "lantern",
+        "charStart": 698,
+        "charEnd": 704,
+        "startSec": 37.17429166666667,
+        "endSec": 37.475229166666665,
+        "peakSec": 37.27961979166667
+      },
+      {
+        "index": 114,
+        "word": "beam",
+        "charStart": 706,
+        "charEnd": 709,
+        "startSec": 37.527625,
+        "endSec": 37.727625,
+        "peakSec": 37.597625
+      },
+      {
+        "index": 115,
+        "word": "caught",
+        "charStart": 711,
+        "charEnd": 716,
+        "startSec": 37.78,
+        "endSec": 37.9914375,
+        "peakSec": 37.854003125000006
+      },
+      {
+        "index": 116,
+        "word": "a",
+        "charStart": 718,
+        "charEnd": 718,
+        "startSec": 38.0438125,
+        "endSec": 38.22666666666667,
+        "peakSec": 38.10781145833334
+      },
+      {
+        "index": 117,
+        "word": "sunken",
+        "charStart": 720,
+        "charEnd": 725,
+        "startSec": 38.279041666666664,
+        "endSec": 38.58,
+        "peakSec": 38.384377083333334
+      },
+      {
+        "index": 118,
+        "word": "iron",
+        "charStart": 727,
+        "charEnd": 730,
+        "startSec": 38.632375,
+        "endSec": 38.92189583333333,
+        "peakSec": 38.73370729166667
+      },
+      {
+        "index": 119,
+        "word": "chest",
+        "charStart": 732,
+        "charEnd": 736,
+        "startSec": 38.974291666666666,
+        "endSec": 39.18,
+        "peakSec": 39.04628958333333
+      },
+      {
+        "index": 120,
+        "word": "half-buried",
+        "charStart": 738,
+        "charEnd": 748,
+        "startSec": 39.232375,
+        "endSec": 39.62285416666667,
+        "peakSec": 39.36904270833333
+      },
+      {
+        "index": 121,
+        "word": "in",
+        "charStart": 750,
+        "charEnd": 751,
+        "startSec": 39.67522916666667,
+        "endSec": 39.8638125,
+        "peakSec": 39.741233333333334
+      },
+      {
+        "index": 122,
+        "word": "the",
+        "charStart": 753,
+        "charEnd": 755,
+        "startSec": 39.9161875,
+        "endSec": 40.110479166666664,
+        "peakSec": 39.98418958333333
+      },
+      {
+        "index": 123,
+        "word": "mud.",
+        "charStart": 757,
+        "charEnd": 760,
+        "startSec": 40.16285416666667,
+        "endSec": 40.357145833333334,
+        "peakSec": 40.23085625
+      },
+      {
+        "index": 124,
+        "word": "Mara",
+        "charStart": 762,
+        "charEnd": 765,
+        "startSec": 40.677145833333334,
+        "endSec": 40.96666666666667,
+        "peakSec": 40.778478125
+      },
+      {
+        "index": 125,
+        "word": "unlocked",
+        "charStart": 767,
+        "charEnd": 774,
+        "startSec": 41.019041666666666,
+        "endSec": 41.32,
+        "peakSec": 41.124377083333336
+      },
+      {
+        "index": 126,
+        "word": "the",
+        "charStart": 776,
+        "charEnd": 778,
+        "startSec": 41.372375,
+        "endSec": 41.56666666666667,
+        "peakSec": 41.44037708333333
+      },
+      {
+        "index": 127,
+        "word": "lid",
+        "charStart": 780,
+        "charEnd": 782,
+        "startSec": 41.61904166666667,
+        "endSec": 41.81333333333333,
+        "peakSec": 41.68704375
+      },
+      {
+        "index": 128,
+        "word": "and",
+        "charStart": 784,
+        "charEnd": 786,
+        "startSec": 42.013333333333335,
+        "endSec": 42.207625,
+        "peakSec": 42.08133541666667
+      },
+      {
+        "index": 129,
+        "word": "froze",
+        "charStart": 788,
+        "charEnd": 792,
+        "startSec": 42.26,
+        "endSec": 42.46570833333333,
+        "peakSec": 42.331997916666666
+      },
+      {
+        "index": 130,
+        "word": "at",
+        "charStart": 794,
+        "charEnd": 795,
+        "startSec": 42.51810416666667,
+        "endSec": 42.70666666666666,
+        "peakSec": 42.58410104166666
+      },
+      {
+        "index": 131,
+        "word": "what",
+        "charStart": 797,
+        "charEnd": 800,
+        "startSec": 42.75904166666667,
+        "endSec": 42.959041666666664,
+        "peakSec": 42.82904166666667
+      },
+      {
+        "index": 132,
+        "word": "was",
+        "charStart": 802,
+        "charEnd": 804,
+        "startSec": 43.0114375,
+        "endSec": 43.205708333333334,
+        "peakSec": 43.07943229166666
+      },
+      {
+        "index": 133,
+        "word": "waiting",
+        "charStart": 806,
+        "charEnd": 812,
+        "startSec": 43.25810416666667,
+        "endSec": 43.559041666666666,
+        "peakSec": 43.36343229166667
+      },
+      {
+        "index": 134,
+        "word": "inside.",
+        "charStart": 814,
+        "charEnd": 820,
+        "startSec": 43.6114375,
+        "endSec": 43.912375,
+        "peakSec": 43.716765625
+      }
+    ],
+    "anchors": {
+      "s1_start": {
+        "id": "s1_start",
+        "charIndex": 0,
+        "wordIndex": 0,
+        "word": "Rain",
+        "startSec": 0.08,
+        "endSec": 0.28,
+        "peakSec": 0.15,
+        "prevWordEndSec": null,
+        "leadingGapSec": 0.08
+      },
+      "s2_start": {
+        "id": "s2_start",
+        "charIndex": 60,
+        "wordIndex": 9,
+        "word": "Inspector",
+        "startSec": 3.0895208333333333,
+        "endSec": 3.48,
+        "peakSec": 3.2261885416666667,
+        "prevWordEndSec": 2.7695208333333334,
+        "leadingGapSec": 0.31999999999999984
+      },
+      "s2_intro_mara_voss": {
+        "id": "s2_intro_mara_voss",
+        "charIndex": 70,
+        "wordIndex": 10,
+        "word": "Mara",
+        "startSec": 3.532375,
+        "endSec": 3.8218958333333335,
+        "peakSec": 3.6337072916666666,
+        "prevWordEndSec": 3.48,
+        "leadingGapSec": 0.05237500000000006
+      },
+      "s2_prop_brass_compass": {
+        "id": "s2_prop_brass_compass",
+        "charIndex": 137,
+        "wordIndex": 20,
+        "word": "compass.",
+        "startSec": 6.8057083333333335,
+        "endSec": 7.1066666666666665,
+        "peakSec": 6.91104375,
+        "prevWordEndSec": 6.753333333333333,
+        "leadingGapSec": 0.052375000000000504
+      },
+      "s3_start": {
+        "id": "s3_start",
+        "charIndex": 146,
+        "wordIndex": 21,
+        "word": "Inside",
+        "startSec": 7.6466666666666665,
+        "endSec": 7.947625,
+        "peakSec": 7.752002083333333,
+        "prevWordEndSec": 7.1066666666666665,
+        "leadingGapSec": 0.54
+      },
+      "s3_intro_thorne": {
+        "id": "s3_intro_thorne",
+        "charIndex": 191,
+        "wordIndex": 27,
+        "word": "Thorne",
+        "startSec": 9.849520833333333,
+        "endSec": 10.060958333333334,
+        "peakSec": 9.923523958333334,
+        "prevWordEndSec": 9.797145833333333,
+        "leadingGapSec": 0.052374999999999616
+      },
+      "s4_start": {
+        "id": "s4_start",
+        "charIndex": 198,
+        "wordIndex": 28,
+        "word": "slammed",
+        "startSec": 10.113333333333333,
+        "endSec": 10.324770833333334,
+        "peakSec": 10.187336458333334,
+        "prevWordEndSec": 10.060958333333334,
+        "leadingGapSec": 0.052374999999999616
+      },
+      "s4_prop_crimson_cipher_ledger": {
+        "id": "s4_prop_crimson_cipher_ledger",
+        "charIndex": 223,
+        "wordIndex": 32,
+        "word": "ledger",
+        "startSec": 11.319041666666667,
+        "endSec": 11.62,
+        "peakSec": 11.424377083333333,
+        "prevWordEndSec": 11.266666666666667,
+        "leadingGapSec": 0.052374999999999616
+      },
+      "s5_start": {
+        "id": "s5_start",
+        "charIndex": 250,
+        "wordIndex": 37,
+        "word": "A",
+        "startSec": 13.122854166666666,
+        "endSec": 13.305708333333333,
+        "peakSec": 13.186853125,
+        "prevWordEndSec": 12.802854166666666,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s5_headline": {
+        "id": "s5_headline",
+        "charIndex": 300,
+        "wordIndex": 45,
+        "word": "Harbor",
+        "startSec": 15.612375,
+        "endSec": 15.913333333333334,
+        "peakSec": 15.717710416666668,
+        "prevWordEndSec": 15.56,
+        "leadingGapSec": 0.052374999999999616
+      },
+      "s6_start": {
+        "id": "s6_start",
+        "charIndex": 322,
+        "wordIndex": 48,
+        "word": "Thorne",
+        "startSec": 16.84477083333333,
+        "endSec": 17.0561875,
+        "peakSec": 16.918766666666667,
+        "prevWordEndSec": 16.524770833333335,
+        "leadingGapSec": 0.31999999999999673
+      },
+      "s6_prop_silver_key": {
+        "id": "s6_prop_silver_key",
+        "charIndex": 358,
+        "wordIndex": 54,
+        "word": "key",
+        "startSec": 18.566666666666666,
+        "endSec": 18.760958333333335,
+        "peakSec": 18.63466875,
+        "prevWordEndSec": 18.514291666666665,
+        "leadingGapSec": 0.05237500000000139
+      },
+      "s7_start": {
+        "id": "s7_start",
+        "charIndex": 366,
+        "wordIndex": 56,
+        "word": "pointed",
+        "startSec": 19.06,
+        "endSec": 19.2714375,
+        "peakSec": 19.134003125,
+        "prevWordEndSec": 19.007625,
+        "leadingGapSec": 0.05237499999999784
+      },
+      "s7_point": {
+        "id": "s7_point",
+        "charIndex": 381,
+        "wordIndex": 58,
+        "word": "the",
+        "startSec": 19.677145833333334,
+        "endSec": 19.8714375,
+        "peakSec": 19.745147916666667,
+        "prevWordEndSec": 19.624770833333333,
+        "leadingGapSec": 0.05237500000000139
+      },
+      "s8_start": {
+        "id": "s8_start",
+        "charIndex": 402,
+        "wordIndex": 62,
+        "word": "Suddenly,",
+        "startSec": 21.0438125,
+        "endSec": 21.434291666666667,
+        "peakSec": 21.180480208333336,
+        "prevWordEndSec": 20.7238125,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s8_prop_smoke_canister": {
+        "id": "s8_prop_smoke_canister",
+        "charIndex": 427,
+        "wordIndex": 66,
+        "word": "canister",
+        "startSec": 22.3438125,
+        "endSec": 22.734291666666667,
+        "peakSec": 22.480480208333333,
+        "prevWordEndSec": 22.2914375,
+        "leadingGapSec": 0.05237499999999784
+      },
+      "s9_start": {
+        "id": "s9_start",
+        "charIndex": 460,
+        "wordIndex": 71,
+        "word": "and",
+        "startSec": 23.902854166666668,
+        "endSec": 24.097145833333332,
+        "peakSec": 23.97085625,
+        "prevWordEndSec": 23.850479166666666,
+        "leadingGapSec": 0.05237500000000139
+      },
+      "s9_blast": {
+        "id": "s9_blast",
+        "charIndex": 464,
+        "wordIndex": 72,
+        "word": "burst",
+        "startSec": 24.149520833333334,
+        "endSec": 24.355229166666668,
+        "peakSec": 24.22151875,
+        "prevWordEndSec": 24.097145833333332,
+        "leadingGapSec": 0.05237500000000139
+      },
+      "s10_start": {
+        "id": "s10_start",
+        "charIndex": 529,
+        "wordIndex": 83,
+        "word": "Wiping",
+        "startSec": 27.945708333333332,
+        "endSec": 28.246666666666666,
+        "peakSec": 28.051043749999998,
+        "prevWordEndSec": 27.365708333333334,
+        "leadingGapSec": 0.5799999999999983
+      },
+      "s11_start": {
+        "id": "s11_start",
+        "charIndex": 605,
+        "wordIndex": 96,
+        "word": "High",
+        "startSec": 32.14666666666667,
+        "endSec": 32.346666666666664,
+        "peakSec": 32.21666666666667,
+        "prevWordEndSec": 31.666666666666668,
+        "leadingGapSec": 0.4800000000000004
+      },
+      "s12_start": {
+        "id": "s12_start",
+        "charIndex": 644,
+        "wordIndex": 103,
+        "word": "raised",
+        "startSec": 34.192375,
+        "endSec": 34.4038125,
+        "peakSec": 34.266378125,
+        "prevWordEndSec": 34.14,
+        "leadingGapSec": 0.05237499999999784
+      },
+      "s12_prop_storm_lantern": {
+        "id": "s12_prop_storm_lantern",
+        "charIndex": 664,
+        "wordIndex": 107,
+        "word": "lantern",
+        "startSec": 35.20189583333333,
+        "endSec": 35.502854166666665,
+        "peakSec": 35.30723125,
+        "prevWordEndSec": 35.149520833333334,
+        "leadingGapSec": 0.05237499999999784
+      },
+      "s13_start": {
+        "id": "s13_start",
+        "charIndex": 694,
+        "wordIndex": 112,
+        "word": "The",
+        "startSec": 36.927625,
+        "endSec": 37.12189583333333,
+        "peakSec": 36.99561979166667,
+        "prevWordEndSec": 36.607625,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s13_prop_storm_lantern": {
+        "id": "s13_prop_storm_lantern",
+        "charIndex": 698,
+        "wordIndex": 113,
+        "word": "lantern",
+        "startSec": 37.17429166666667,
+        "endSec": 37.475229166666665,
+        "peakSec": 37.27961979166667,
+        "prevWordEndSec": 37.12189583333333,
+        "leadingGapSec": 0.05239583333333542
+      },
+      "s13_prop_iron_chest": {
+        "id": "s13_prop_iron_chest",
+        "charIndex": 732,
+        "wordIndex": 119,
+        "word": "chest",
+        "startSec": 38.974291666666666,
+        "endSec": 39.18,
+        "peakSec": 39.04628958333333,
+        "prevWordEndSec": 38.92189583333333,
+        "leadingGapSec": 0.05239583333333542
+      },
+      "s14_start": {
+        "id": "s14_start",
+        "charIndex": 762,
+        "wordIndex": 124,
+        "word": "Mara",
+        "startSec": 40.677145833333334,
+        "endSec": 40.96666666666667,
+        "peakSec": 40.778478125,
+        "prevWordEndSec": 40.357145833333334,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s14_unlock": {
+        "id": "s14_unlock",
+        "charIndex": 767,
+        "wordIndex": 125,
+        "word": "unlocked",
+        "startSec": 41.019041666666666,
+        "endSec": 41.32,
+        "peakSec": 41.124377083333336,
+        "prevWordEndSec": 40.96666666666667,
+        "leadingGapSec": 0.05237499999999784
+      },
+      "s14_froze": {
+        "id": "s14_froze",
+        "charIndex": 788,
+        "wordIndex": 129,
+        "word": "froze",
+        "startSec": 42.26,
+        "endSec": 42.46570833333333,
+        "peakSec": 42.331997916666666,
+        "prevWordEndSec": 42.207625,
+        "leadingGapSec": 0.05237499999999784
+      }
+    },
+    "silenceCapReport": {
+      "sampleRate": 48000,
+      "originalSamples": 2201395,
+      "cappedSamples": 2124595,
+      "originalDurationSec": 45.8624,
+      "cappedDurationSec": 44.2624,
+      "totalTrimmedSamples": 76800,
+      "totalTrimmedMs": 1600,
+      "edits": [
+        {
+          "gapIndex": 0,
+          "origGapStartSample": 132937,
+          "origGapEndSample": 165577,
+          "origGapMs": 680,
+          "keptGapMs": 320,
+          "trimmedSamples": 17280,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 1,
+          "origGapStartSample": 631817,
+          "origGapEndSample": 654857,
+          "origGapMs": 480,
+          "keptGapMs": 320,
+          "trimmedSamples": 7680,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 2,
+          "origGapStartSample": 818149,
+          "origGapEndSample": 843109,
+          "origGapMs": 520,
+          "keptGapMs": 320,
+          "trimmedSamples": 9600,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 3,
+          "origGapStartSample": 1029303,
+          "origGapEndSample": 1059063,
+          "origGapMs": 620,
+          "keptGapMs": 320,
+          "trimmedSamples": 14400,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 4,
+          "origGapStartSample": 1806126,
+          "origGapEndSample": 1838766,
+          "origGapMs": 680,
+          "keptGapMs": 320,
+          "trimmedSamples": 17280,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 5,
+          "origGapStartSample": 2003383,
+          "origGapEndSample": 2029303,
+          "origGapMs": 540,
+          "keptGapMs": 320,
+          "trimmedSamples": 10560,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        }
+      ]
+    }
+  },
+  "props": {
+    "brass_compass": {
+      "assetPath": "assets/props/brass_compass.png",
+      "publicPath": "assets/props/brass_compass.png",
+      "widthMeters": 0.58,
+      "heightMeters": 0.58,
+      "sourceMode": "existing"
+    },
+    "crimson_cipher_ledger": {
+      "assetPath": "assets/props/crimson_cipher_ledger.png",
+      "publicPath": "assets/props/crimson_cipher_ledger.png",
+      "widthMeters": 0.72,
+      "heightMeters": 0.78,
+      "sourceMode": "existing"
+    },
+    "silver_key": {
+      "assetPath": "assets/props/silver_key.png",
+      "publicPath": "assets/props/silver_key.png",
+      "widthMeters": 0.58,
+      "heightMeters": 0.58,
+      "sourceMode": "existing"
+    },
+    "smoke_canister": {
+      "assetPath": "assets/props/smoke_canister.png",
+      "publicPath": "assets/props/smoke_canister.png",
+      "widthMeters": 0.56,
+      "heightMeters": 0.64,
+      "sourceMode": "existing"
+    },
+    "storm_lantern": {
+      "assetPath": "assets/props/storm_lantern.png",
+      "publicPath": "assets/props/storm_lantern.png",
+      "widthMeters": 0.68,
+      "heightMeters": 0.78,
+      "sourceMode": "existing"
+    },
+    "iron_chest": {
+      "assetPath": "assets/props/iron_chest.png",
+      "publicPath": "assets/props/iron_chest.png",
+      "widthMeters": 0.96,
+      "heightMeters": 0.82,
+      "sourceMode": "existing"
+    }
+  },
+  "cast": {
+    "mara_voss": {
+      "id": "mara_voss",
+      "displayName": "mara voss",
+      "variants": {
+        "investigator": {
+          "scale": 1,
+          "palette": {
+            "skin": "#D69B74",
+            "hair": "#201B19",
+            "primary": "#496352",
+            "secondary": "#DCE3DE",
+            "trousers": "#313C3B",
+            "shoes": "#202426",
+            "accent": "#D4A03D"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "victor_swept",
+          "scarOverlay": "none",
+          "sootOverlay": false
+        },
+        "scarred_soot": {
+          "scale": 1,
+          "palette": {
+            "skin": "#D69B74",
+            "hair": "#201B19",
+            "primary": "#496352",
+            "secondary": "#DCE3DE",
+            "trousers": "#313C3B",
+            "shoes": "#202426",
+            "accent": "#D4A03D"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "singed_tousled",
+          "scarOverlay": "thin",
+          "sootOverlay": true
+        }
+      }
+    },
+    "thorne": {
+      "id": "thorne",
+      "displayName": "councilor thorne",
+      "variants": {
+        "official": {
+          "scale": 1,
+          "palette": {
+            "skin": "#EBB48E",
+            "hair": "#58504A",
+            "primary": "#5C4438",
+            "secondary": "#E6DEC8",
+            "trousers": "#3A3533",
+            "shoes": "#241E1B",
+            "accent": "#8C2D36"
+          },
+          "outfitStyle": "dress_shirt_tie",
+          "hairStyle": "reed_parted",
+          "scarOverlay": "none",
+          "sootOverlay": false
+        }
+      }
+    }
+  },
+  "worldStateLedger": [
+    {
+      "shotId": "S1",
+      "timeOfDay": "night",
+      "activeSetId": "street_exterior",
+      "characters": {},
+      "activeProps": [],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S2",
+      "timeOfDay": "night",
+      "activeSetId": "street_exterior",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        }
+      },
+      "activeProps": [
+        "brass_compass"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S3",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S4",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S5",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S6",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S7",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S8",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S9",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S10",
+      "timeOfDay": "night",
+      "activeSetId": "street_exterior",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S11",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S12",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key",
+            "storm_lantern"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister",
+        "storm_lantern"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S13",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key",
+            "storm_lantern"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister",
+        "storm_lantern",
+        "iron_chest"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S14",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key",
+            "storm_lantern"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister",
+        "storm_lantern",
+        "iron_chest"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "archetype": "T1",
+      "spokenClause": "Rain hammered the cobblestones of Alder Street at midnight.",
+      "startAnchorId": "s1_start",
+      "cutRule": "EXACT",
+      "transitionIn": "hard_cut",
+      "startFrame": 0,
+      "endFrame": 91,
+      "durationFrames": 91,
+      "startSec": 0,
+      "endSec": 3.033333333333333,
+      "setId": "street_exterior",
+      "setKind": "procedural_r3f",
+      "stateName": "midnight_rain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141D2E",
+          "#0C1220"
+        ],
+        "wallTintHex": "#4C5566",
+        "ambientIntensity": 0.68,
+        "keyLightHex": "#9EC0E6",
+        "keyLightIntensity": 0.95,
+        "keyLightPos": [
+          -3,
+          6.2,
+          4.5
+        ],
+        "lampIntensity": 2.25,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.14,
+        "visibleGroups": [
+          "street_lamp",
+          "newsstand_crate",
+          "archway_door",
+          "skyline_facade"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "street_wind"
+      },
+      "cameraPresetName": "wide_street",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.5
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "dolly",
+        "amount": 0.05,
+        "dollyDelta": [
+          0.35,
+          0.01,
+          -0.35
+        ],
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "diegetic_sign",
+        "style": "street_sign",
+        "title": "Alder Street",
+        "subtitle": "MIDNIGHT",
+        "position": "top_left",
+        "triggerFrame": 2,
+        "localTriggerFrame": 2
+      },
+      "worldStateAfter": {
+        "shotId": "S1",
+        "timeOfDay": "night",
+        "activeSetId": "street_exterior",
+        "characters": {},
+        "activeProps": [],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "stage_street_exterior"
+        ],
+        "requiredProps": [
+          "diegetic_sign_alder_street",
+          "cobblestones"
+        ],
+        "requiredAction": "Rain hammered the cobblestones of Alder Street at midnight.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S2",
+      "archetype": "T3",
+      "spokenClause": "Inspector Mara Voss hurried under a flickering streetlamp, clutching a brass compass.",
+      "startAnchorId": "s2_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 91,
+      "endFrame": 216,
+      "durationFrames": 125,
+      "startSec": 3.033333333333333,
+      "endSec": 7.2,
+      "setId": "street_exterior",
+      "setKind": "procedural_r3f",
+      "stateName": "midnight_rain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141D2E",
+          "#0C1220"
+        ],
+        "wallTintHex": "#4C5566",
+        "ambientIntensity": 0.68,
+        "keyLightHex": "#9EC0E6",
+        "keyLightIntensity": 0.95,
+        "keyLightPos": [
+          -3,
+          6.2,
+          4.5
+        ],
+        "lampIntensity": 2.25,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.14,
+        "visibleGroups": [
+          "street_lamp",
+          "newsstand_crate",
+          "archway_door",
+          "skyline_facade"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "street_wind"
+      },
+      "cameraPresetName": "wide_street",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.5
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "mara_voss",
+          "variant": "investigator",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            0.15
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "worried",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "walkOnEntry": {
+            "fromPos": [
+              -1.45,
+              0,
+              0.2
+            ],
+            "toPos": [
+              0,
+              0,
+              0.15
+            ],
+            "durationFrames": 41
+          },
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S2_brass_compass",
+          "propId": "brass_compass",
+          "slot": "hand_prop_R",
+          "attachActorId": "mara_voss",
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.92,
+          "initiallyVisible": true,
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s2_prop_brass_compass",
+              "triggerFrame": 204,
+              "localFrame": 113,
+              "durationFrames": 11
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "overlay": {
+        "kind": "intro_callout",
+        "targetActorId": "mara_voss",
+        "text": "mara voss",
+        "side": "left",
+        "inkHex": "#FFFFFF",
+        "triggerFrame": 105,
+        "localTriggerFrame": 14
+      },
+      "worldStateAfter": {
+        "shotId": "S2",
+        "timeOfDay": "night",
+        "activeSetId": "street_exterior",
+        "characters": {
+          "mara_voss": {
+            "variant": "investigator",
+            "injuries": [],
+            "locationSetId": "street_exterior",
+            "carriedProps": [
+              "brass_compass"
+            ]
+          }
+        },
+        "activeProps": [
+          "brass_compass"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "mara_voss"
+        ],
+        "requiredProps": [
+          "callout_mara_voss",
+          "brass_compass",
+          "streetlamp"
+        ],
+        "requiredAction": "Inspector Mara Voss hurried under a flickering streetlamp, clutching a brass compass.",
+        "forbiddenDetails": [
+          "black_callout_ink"
+        ]
+      }
+    },
+    {
+      "id": "S3",
+      "archetype": "T3",
+      "spokenClause": "Inside the Harbor Council Chamber, Councilor Thorne",
+      "startAnchorId": "s3_start",
+      "cutRule": "CUT_PRELAP",
+      "transitionIn": "hard_cut",
+      "startFrame": 216,
+      "endFrame": 302,
+      "durationFrames": 86,
+      "startSec": 7.2,
+      "endSec": 10.066666666666666,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "council_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A2332",
+          "#101622"
+        ],
+        "wallTintHex": "#4E5758",
+        "ambientIntensity": 0.76,
+        "keyLightHex": "#C7DDF5",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          2.6,
+          5.4,
+          4.4
+        ],
+        "lampIntensity": 2.1,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.04,
+        "visibleGroups": [
+          "council_table",
+          "wall_map",
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [],
+        "weather": "dust_motes",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "desk_focus",
+      "camera": {
+        "pos": [
+          0.1,
+          1.64,
+          4.55
+        ],
+        "lookAt": [
+          0.05,
+          1.2,
+          0.15
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "desk_surface",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "thorne",
+          "variant": "official",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "intro_callout",
+        "targetActorId": "thorne",
+        "text": "councilor thorne",
+        "side": "left",
+        "inkHex": "#FFFFFF",
+        "triggerFrame": 294,
+        "localTriggerFrame": 78
+      },
+      "worldStateAfter": {
+        "shotId": "S3",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "characters": {
+          "mara_voss": {
+            "variant": "investigator",
+            "injuries": [],
+            "locationSetId": "street_exterior",
+            "carriedProps": [
+              "brass_compass"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "thorne"
+        ],
+        "requiredProps": [
+          "callout_councilor_thorne"
+        ],
+        "requiredAction": "Inside the Harbor Council Chamber, Councilor Thorne",
+        "forbiddenDetails": [
+          "black_callout_ink"
+        ]
+      }
+    },
+    {
+      "id": "S4",
+      "archetype": "T2",
+      "spokenClause": "slammed a crimson cipher ledger onto the oak table.",
+      "startAnchorId": "s4_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 302,
+      "endFrame": 387,
+      "durationFrames": 85,
+      "startSec": 10.066666666666666,
+      "endSec": 12.9,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "council_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A2332",
+          "#101622"
+        ],
+        "wallTintHex": "#4E5758",
+        "ambientIntensity": 0.76,
+        "keyLightHex": "#C7DDF5",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          2.6,
+          5.4,
+          4.4
+        ],
+        "lampIntensity": 2.1,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.04,
+        "visibleGroups": [
+          "council_table",
+          "wall_map",
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [],
+        "weather": "dust_motes",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "thorne",
+          "variant": "official",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "cross",
+            "armR": "rest",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S4_crimson_cipher_ledger",
+          "propId": "crimson_cipher_ledger",
+          "slot": "desk_surface",
+          "pos": [
+            0.05,
+            1.24,
+            0.42
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "initiallyVisible": false,
+          "behaviors": [
+            {
+              "type": "appear",
+              "triggerAnchorId": "s4_prop_crimson_cipher_ledger",
+              "triggerFrame": 340,
+              "localFrame": 38,
+              "durationFrames": 5
+            },
+            {
+              "type": "glint",
+              "triggerAnchorId": "s4_prop_crimson_cipher_ledger",
+              "triggerFrame": 345,
+              "localFrame": 43,
+              "durationFrames": 11
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S4",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "characters": {
+          "mara_voss": {
+            "variant": "investigator",
+            "injuries": [],
+            "locationSetId": "street_exterior",
+            "carriedProps": [
+              "brass_compass"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "thorne"
+        ],
+        "requiredProps": [
+          "crimson_cipher_ledger",
+          "oak_table"
+        ],
+        "requiredAction": "slammed a crimson cipher ledger onto the oak table.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "archetype": "T4",
+      "spokenClause": "A breaking news bulletin flashed across the city: Harbor Vault Missing.",
+      "startAnchorId": "s5_start",
+      "cutRule": "CUT_LEAD",
+      "transitionIn": "hard_cut",
+      "startFrame": 387,
+      "endFrame": 503,
+      "durationFrames": 116,
+      "startSec": 12.9,
+      "endSec": 16.766666666666666,
+      "setId": "doc_2d_stage",
+      "setKind": "2d_document",
+      "stateName": "bulletin_dark",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A2130",
+          "#101520"
+        ],
+        "wallTintHex": "#1A2130",
+        "ambientIntensity": 1,
+        "keyLightHex": "#FFFFFF",
+        "keyLightIntensity": 1,
+        "keyLightPos": [
+          0,
+          5,
+          5
+        ],
+        "lampIntensity": 0,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0,
+        "visibleGroups": [],
+        "hiddenGroups": [],
+        "weather": "none",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "flat_doc",
+      "camera": {
+        "pos": [
+          0,
+          0,
+          5
+        ],
+        "lookAt": [
+          0,
+          0,
+          0
+        ],
+        "fov": 35,
+        "framesSlots": [
+          "actor_center",
+          "desk_surface",
+          "wall_focus"
+        ]
+      },
+      "actors": [],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "broadcast_hud",
+        "channelLabel": "HARBOR CITY WIRE",
+        "badgeText": "BREAKING BULLETIN",
+        "headline": "Harbor Vault Missing",
+        "subheadline": "OFFICIAL COUNCIL EMERGENCY ALERT",
+        "ticker": "HARBOR VAULT MISSING  •  CITYWIDE LOCKDOWN ADVISORY  •  HARBOR COUNCIL DISPATCH",
+        "accentHex": "#D63031",
+        "fullScreenBackdrop": true,
+        "triggerFrame": 394,
+        "localTriggerFrame": 7
+      },
+      "worldStateAfter": {
+        "shotId": "S5",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "characters": {
+          "mara_voss": {
+            "variant": "investigator",
+            "injuries": [],
+            "locationSetId": "street_exterior",
+            "carriedProps": [
+              "brass_compass"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "headline_broadcast"
+        ],
+        "requiredProps": [
+          "broadcast_headline_hud"
+        ],
+        "requiredAction": "Display 2D breaking news bulletin: \"Harbor Vault Missing\"",
+        "forbiddenDetails": [
+          "puppet_actors"
+        ]
+      }
+    },
+    {
+      "id": "S6",
+      "archetype": "T1",
+      "spokenClause": "Thorne handed Mara a notched silver key and",
+      "startAnchorId": "s6_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 503,
+      "endFrame": 570,
+      "durationFrames": 67,
+      "startSec": 16.766666666666666,
+      "endSec": 19,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "council_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A2332",
+          "#101622"
+        ],
+        "wallTintHex": "#4E5758",
+        "ambientIntensity": 0.76,
+        "keyLightHex": "#C7DDF5",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          2.6,
+          5.4,
+          4.4
+        ],
+        "lampIntensity": 2.1,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.04,
+        "visibleGroups": [
+          "council_table",
+          "wall_map",
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [],
+        "weather": "dust_motes",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "thorne",
+          "variant": "official",
+          "slot": "actor_left",
+          "pos": [
+            -1.25,
+            0,
+            -0.25
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        },
+        {
+          "characterId": "mara_voss",
+          "variant": "investigator",
+          "slot": "actor_right",
+          "pos": [
+            1.25,
+            0,
+            -0.25
+          ],
+          "facing": "left",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S6_silver_key",
+          "propId": "silver_key",
+          "slot": "hand_prop_R",
+          "attachActorId": "thorne",
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.9,
+          "initiallyVisible": true,
+          "behaviors": [
+            {
+              "type": "move_to_slot",
+              "triggerAnchorId": "s6_prop_silver_key",
+              "triggerFrame": 557,
+              "localFrame": 54,
+              "durationFrames": 16,
+              "targetSlot": "hand_prop_R",
+              "targetPos": [
+                0.36,
+                1.05,
+                0.14
+              ],
+              "targetActorId": "mara_voss"
+            },
+            {
+              "type": "glint",
+              "triggerAnchorId": "s6_prop_silver_key",
+              "triggerFrame": 565,
+              "localFrame": 62,
+              "durationFrames": 10
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S6",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "characters": {
+          "mara_voss": {
+            "variant": "investigator",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "thorne",
+          "mara_voss"
+        ],
+        "requiredProps": [
+          "silver_key"
+        ],
+        "requiredAction": "Thorne handed Mara a notched silver key and",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S7",
+      "archetype": "T1",
+      "spokenClause": "pointed toward the harbor wall map.",
+      "startAnchorId": "s7_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 570,
+      "endFrame": 629,
+      "durationFrames": 59,
+      "startSec": 19,
+      "endSec": 20.966666666666665,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "council_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A2332",
+          "#101622"
+        ],
+        "wallTintHex": "#4E5758",
+        "ambientIntensity": 0.76,
+        "keyLightHex": "#C7DDF5",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          2.6,
+          5.4,
+          4.4
+        ],
+        "lampIntensity": 2.1,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.04,
+        "visibleGroups": [
+          "council_table",
+          "wall_map",
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [],
+        "weather": "dust_motes",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "thorne",
+          "variant": "official",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "raised",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "point",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s7_point",
+              "triggerFrame": 590,
+              "localFrame": 20,
+              "patchPose": {
+                "brows": "raised",
+                "armR": "point",
+                "lookTarget": "prop"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S7",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "characters": {
+          "mara_voss": {
+            "variant": "investigator",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "thorne"
+        ],
+        "requiredProps": [
+          "harbor_wall_map"
+        ],
+        "requiredAction": "pointed toward the harbor wall map.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S8",
+      "archetype": "T1",
+      "spokenClause": "Suddenly, a rigged smoke canister hissed from the doorway",
+      "startAnchorId": "s8_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 629,
+      "endFrame": 715,
+      "durationFrames": 86,
+      "startSec": 20.966666666666665,
+      "endSec": 23.833333333333332,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "aftermath_smoke",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#232730",
+          "#161920"
+        ],
+        "wallTintHex": "#595A5D",
+        "ambientIntensity": 0.72,
+        "keyLightHex": "#FFE0B5",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          -2.4,
+          5.2,
+          4.2
+        ],
+        "lampIntensity": 1.75,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.05,
+        "visibleGroups": [
+          "council_table",
+          "wall_map",
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "thorne",
+          "variant": "official",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S8_smoke_canister",
+          "propId": "smoke_canister",
+          "slot": "doorway",
+          "pos": [
+            -2.85,
+            0,
+            -1.45
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.95,
+          "initiallyVisible": true,
+          "behaviors": [
+            {
+              "type": "drop_and_roll",
+              "triggerAnchorId": "s8_prop_smoke_canister",
+              "triggerFrame": 670,
+              "localFrame": 41,
+              "durationFrames": 23,
+              "targetSlot": "floor_front",
+              "targetPos": [
+                -0.85,
+                0.4,
+                0.92
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S8",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "characters": {
+          "mara_voss": {
+            "variant": "investigator",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key",
+          "smoke_canister"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "thorne"
+        ],
+        "requiredProps": [
+          "smoke_canister",
+          "council_doorway"
+        ],
+        "requiredAction": "Suddenly, a rigged smoke canister hissed from the doorway",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S9",
+      "archetype": "T6",
+      "spokenClause": "and burst across Mara's coat, leaving a sharp scar across her cheek.",
+      "startAnchorId": "s9_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 715,
+      "endFrame": 823,
+      "durationFrames": 108,
+      "startSec": 23.833333333333332,
+      "endSec": 27.433333333333334,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "aftermath_smoke",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#232730",
+          "#161920"
+        ],
+        "wallTintHex": "#595A5D",
+        "ambientIntensity": 0.72,
+        "keyLightHex": "#FFE0B5",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          -2.4,
+          5.2,
+          4.2
+        ],
+        "lampIntensity": 1.75,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.05,
+        "visibleGroups": [
+          "council_table",
+          "wall_map",
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "shake",
+        "amount": 0.06,
+        "easing": "dampedShake",
+        "shakeTriggerAnchorId": "s9_blast",
+        "shakeDurationMs": 500,
+        "shakeIntensity": 0.24,
+        "punchScale": 1.12,
+        "shakeLocalFrame": 9,
+        "shakeDurationFrames": 15
+      },
+      "actors": [
+        {
+          "characterId": "mara_voss",
+          "variant": "investigator",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "wide",
+            "brows": "worried",
+            "mouth": "open_gasp",
+            "armL": "raised",
+            "armR": "raised",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s9_blast",
+              "triggerFrame": 726,
+              "localFrame": 11,
+              "patchPose": {
+                "eyes": "wide",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "armL": "raised",
+                "armR": "raised",
+                "headTiltDeg": -6
+              },
+              "swapVariant": "scarred_soot"
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [
+        {
+          "id": "S9_flash",
+          "preset": "flash_1f",
+          "triggerAnchorId": "s9_blast",
+          "triggerFrame": 724,
+          "localFrame": 9,
+          "durationFrames": 1,
+          "colorHex": "#FFFFFF",
+          "pos": [
+            0,
+            1.15,
+            -0.35
+          ],
+          "scale": 1
+        },
+        {
+          "id": "S9_smoke",
+          "preset": "smoke_dust_burst",
+          "triggerAnchorId": "s9_blast",
+          "triggerFrame": 726,
+          "localFrame": 11,
+          "durationFrames": 33,
+          "pos": [
+            0,
+            1.15,
+            -0.35
+          ],
+          "scale": 1.25
+        }
+      ],
+      "worldStateAfter": {
+        "shotId": "S9",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "characters": {
+          "mara_voss": {
+            "variant": "scarred_soot",
+            "injuries": [
+              "cheek_scar_and_soot"
+            ],
+            "locationSetId": "office_council",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key",
+          "smoke_canister"
+        ],
+        "persistentFlags": [
+          "mara_voss:cheek_scar_and_soot"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "mara_voss"
+        ],
+        "requiredProps": [
+          "oak_table"
+        ],
+        "requiredAction": "and burst across Mara's coat, leaving a sharp scar across her cheek.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S10",
+      "archetype": "T1",
+      "spokenClause": "Wiping soot from her brow, Mara stepped through the archway into the storm.",
+      "startAnchorId": "s10_start",
+      "cutRule": "CUT_PRELAP",
+      "transitionIn": "hard_cut",
+      "startFrame": 823,
+      "endFrame": 952,
+      "durationFrames": 129,
+      "startSec": 27.433333333333334,
+      "endSec": 31.733333333333334,
+      "setId": "street_exterior",
+      "setKind": "procedural_r3f",
+      "stateName": "midnight_rain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141D2E",
+          "#0C1220"
+        ],
+        "wallTintHex": "#4C5566",
+        "ambientIntensity": 0.68,
+        "keyLightHex": "#9EC0E6",
+        "keyLightIntensity": 0.95,
+        "keyLightPos": [
+          -3,
+          6.2,
+          4.5
+        ],
+        "lampIntensity": 2.25,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.14,
+        "visibleGroups": [
+          "street_lamp",
+          "newsstand_crate",
+          "archway_door",
+          "skyline_facade"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "street_wind"
+      },
+      "cameraPresetName": "wide_street",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.5
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "mara_voss",
+          "variant": "scarred_soot",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            0.15
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "cross",
+            "armR": "rest",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "walkOnEntry": {
+            "fromPos": [
+              -2.75,
+              0,
+              -1.25
+            ],
+            "toPos": [
+              0,
+              0,
+              0.15
+            ],
+            "durationFrames": 41
+          },
+          "actions": []
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S10",
+        "timeOfDay": "night",
+        "activeSetId": "street_exterior",
+        "characters": {
+          "mara_voss": {
+            "variant": "scarred_soot",
+            "injuries": [
+              "cheek_scar_and_soot"
+            ],
+            "locationSetId": "street_exterior",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key",
+          "smoke_canister"
+        ],
+        "persistentFlags": [
+          "mara_voss:cheek_scar_and_soot"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "mara_voss_scarred_soot"
+        ],
+        "requiredProps": [
+          "storefront_archway"
+        ],
+        "requiredAction": "Wiping soot from her brow, Mara stepped through the archway into the storm.",
+        "forbiddenDetails": [
+          "unscarred_mara_voss"
+        ]
+      }
+    },
+    {
+      "id": "S11",
+      "archetype": "T1",
+      "spokenClause": "High on the windy cliffside ridge, she",
+      "startAnchorId": "s11_start",
+      "cutRule": "CUT_PRELAP",
+      "transitionIn": "hard_cut",
+      "startFrame": 952,
+      "endFrame": 1024,
+      "durationFrames": 72,
+      "startSec": 31.733333333333334,
+      "endSec": 34.13333333333333,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "storm_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#111B2B",
+          "#1C2C42"
+        ],
+        "wallTintHex": "#35404D",
+        "ambientIntensity": 0.7,
+        "keyLightHex": "#9EC5EB",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          -2.8,
+          6.4,
+          4.6
+        ],
+        "lampIntensity": 1.45,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "trail_arch",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "wide_ridge",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          -0.3
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "mara_voss",
+          "variant": "scarred_soot",
+          "slot": "actor_center",
+          "pos": [
+            -0.25,
+            0,
+            0.15
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S11",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "characters": {
+          "mara_voss": {
+            "variant": "scarred_soot",
+            "injuries": [
+              "cheek_scar_and_soot"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key",
+          "smoke_canister"
+        ],
+        "persistentFlags": [
+          "mara_voss:cheek_scar_and_soot"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "mara_voss_scarred_soot"
+        ],
+        "requiredProps": [
+          "cliff_ridge"
+        ],
+        "requiredAction": "High on the windy cliffside ridge, she",
+        "forbiddenDetails": [
+          "unscarred_mara_voss"
+        ]
+      }
+    },
+    {
+      "id": "S12",
+      "archetype": "T1",
+      "spokenClause": "raised an oil storm lantern above the dark rocks.",
+      "startAnchorId": "s12_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1024,
+      "endFrame": 1106,
+      "durationFrames": 82,
+      "startSec": 34.13333333333333,
+      "endSec": 36.86666666666667,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "storm_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#111B2B",
+          "#1C2C42"
+        ],
+        "wallTintHex": "#35404D",
+        "ambientIntensity": 0.7,
+        "keyLightHex": "#9EC5EB",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          -2.8,
+          6.4,
+          4.6
+        ],
+        "lampIntensity": 1.45,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "trail_arch",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "low_hero_reveal",
+      "camera": {
+        "pos": [
+          0.2,
+          1.38,
+          4.55
+        ],
+        "lookAt": [
+          0.2,
+          1.05,
+          0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_center",
+          "floor_front",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "mara_voss",
+          "variant": "scarred_soot",
+          "slot": "actor_center",
+          "pos": [
+            -0.25,
+            0,
+            0.15
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S12_storm_lantern",
+          "propId": "storm_lantern",
+          "slot": "hand_prop_R",
+          "attachActorId": "mara_voss",
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.92,
+          "initiallyVisible": true,
+          "emissiveHex": "#FFD68A",
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s12_prop_storm_lantern",
+              "triggerFrame": 1056,
+              "localFrame": 32,
+              "durationFrames": 11
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S12",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "characters": {
+          "mara_voss": {
+            "variant": "scarred_soot",
+            "injuries": [
+              "cheek_scar_and_soot"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key",
+              "storm_lantern"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key",
+          "smoke_canister",
+          "storm_lantern"
+        ],
+        "persistentFlags": [
+          "mara_voss:cheek_scar_and_soot"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "mara_voss_scarred_soot"
+        ],
+        "requiredProps": [
+          "storm_lantern",
+          "dark_rocks"
+        ],
+        "requiredAction": "raised an oil storm lantern above the dark rocks.",
+        "forbiddenDetails": [
+          "unscarred_mara_voss"
+        ]
+      }
+    },
+    {
+      "id": "S13",
+      "archetype": "T1",
+      "spokenClause": "The lantern beam caught a sunken iron chest half-buried in the mud.",
+      "startAnchorId": "s13_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1106,
+      "endFrame": 1218,
+      "durationFrames": 112,
+      "startSec": 36.86666666666667,
+      "endSec": 40.6,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "storm_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#111B2B",
+          "#1C2C42"
+        ],
+        "wallTintHex": "#35404D",
+        "ambientIntensity": 0.7,
+        "keyLightHex": "#9EC5EB",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          -2.8,
+          6.4,
+          4.6
+        ],
+        "lampIntensity": 1.45,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "trail_arch",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "wide_ridge",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          -0.3
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "mara_voss",
+          "variant": "scarred_soot",
+          "slot": "actor_center",
+          "pos": [
+            -0.25,
+            0,
+            0.15
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S13_storm_lantern",
+          "propId": "storm_lantern",
+          "slot": "hand_prop_R",
+          "attachActorId": "mara_voss",
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.92,
+          "initiallyVisible": true,
+          "emissiveHex": "#FFD68A",
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s13_prop_storm_lantern",
+              "triggerFrame": 1115,
+              "localFrame": 9,
+              "durationFrames": 11
+            }
+          ]
+        },
+        {
+          "id": "S13_iron_chest",
+          "propId": "iron_chest",
+          "slot": "floor_front",
+          "pos": [
+            0.65,
+            0.44,
+            0.65
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": true,
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s13_prop_iron_chest",
+              "triggerFrame": 1169,
+              "localFrame": 63,
+              "durationFrames": 13
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S13",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "characters": {
+          "mara_voss": {
+            "variant": "scarred_soot",
+            "injuries": [
+              "cheek_scar_and_soot"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key",
+              "storm_lantern"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key",
+          "smoke_canister",
+          "storm_lantern",
+          "iron_chest"
+        ],
+        "persistentFlags": [
+          "mara_voss:cheek_scar_and_soot"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "mara_voss_scarred_soot"
+        ],
+        "requiredProps": [
+          "storm_lantern",
+          "iron_chest"
+        ],
+        "requiredAction": "The lantern beam caught a sunken iron chest half-buried in the mud.",
+        "forbiddenDetails": [
+          "unscarred_mara_voss"
+        ]
+      }
+    },
+    {
+      "id": "S14",
+      "archetype": "T1",
+      "spokenClause": "Mara unlocked the lid—and froze at what was waiting inside.",
+      "startAnchorId": "s14_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1218,
+      "endFrame": 1347,
+      "durationFrames": 129,
+      "startSec": 40.6,
+      "endSec": 44.9,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "storm_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#111B2B",
+          "#1C2C42"
+        ],
+        "wallTintHex": "#35404D",
+        "ambientIntensity": 0.7,
+        "keyLightHex": "#9EC5EB",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          -2.8,
+          6.4,
+          4.6
+        ],
+        "lampIntensity": 1.45,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "trail_arch",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "low_hero_reveal",
+      "camera": {
+        "pos": [
+          0.2,
+          1.38,
+          4.55
+        ],
+        "lookAt": [
+          0.2,
+          1.05,
+          0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_center",
+          "floor_front",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "pull_out",
+        "amount": 0.08,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "mara_voss",
+          "variant": "scarred_soot",
+          "slot": "actor_center",
+          "pos": [
+            -0.25,
+            0,
+            0.15
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "gritted",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s14_froze",
+              "triggerFrame": 1268,
+              "localFrame": 50,
+              "patchPose": {
+                "eyes": "wide",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "armL": "raised",
+                "lookTarget": "prop"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S14_iron_chest",
+          "propId": "iron_chest",
+          "slot": "floor_front",
+          "pos": [
+            0.65,
+            0.44,
+            0.65
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": true,
+          "emissiveHex": "#FFD68A",
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s14_start",
+              "triggerFrame": 1226,
+              "localFrame": 8,
+              "durationFrames": 14
+            }
+          ]
+        },
+        {
+          "id": "S14_silver_key",
+          "propId": "silver_key",
+          "slot": "hand_prop_R",
+          "attachActorId": "mara_voss",
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.85,
+          "initiallyVisible": true,
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s14_start",
+              "triggerFrame": 1223,
+              "localFrame": 5,
+              "durationFrames": 10
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S14",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "characters": {
+          "mara_voss": {
+            "variant": "scarred_soot",
+            "injuries": [
+              "cheek_scar_and_soot"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "brass_compass",
+              "silver_key",
+              "storm_lantern"
+            ]
+          },
+          "thorne": {
+            "variant": "official",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "brass_compass",
+          "crimson_cipher_ledger",
+          "silver_key",
+          "smoke_canister",
+          "storm_lantern",
+          "iron_chest"
+        ],
+        "persistentFlags": [
+          "mara_voss:cheek_scar_and_soot"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "mara_voss_scarred_soot"
+        ],
+        "requiredProps": [
+          "iron_chest",
+          "silver_key"
+        ],
+        "requiredAction": "Mara unlocked the lid—and froze at what was waiting inside.",
+        "forbiddenDetails": [
+          "unscarred_mara_voss"
+        ]
+      }
+    }
+  ],
+  "audioPlan": {
+    "musicCues": [
+      {
+        "shotId": "S1",
+        "mood": "M3",
+        "trackId": "m3_noir_chamber",
+        "transition": "start",
+        "startFrame": 0,
+        "startSec": 0,
+        "fadeMs": 140,
+        "gainDb": -19
+      },
+      {
+        "shotId": "S9",
+        "mood": "M4",
+        "trackId": "m4_brooding_tension",
+        "transition": "crossfade",
+        "startFrame": 715,
+        "startSec": 23.833333333333332,
+        "fadeMs": 320,
+        "gainDb": -18
+      },
+      {
+        "shotId": "S14",
+        "mood": "M2",
+        "trackId": "m2_solo_piano_coda",
+        "transition": "crossfade",
+        "startFrame": 1218,
+        "startSec": 40.6,
+        "fadeMs": 320,
+        "gainDb": -21
+      }
+    ],
+    "sfxEvents": [
+      {
+        "shotId": "S2",
+        "id": "cloth_whoosh",
+        "triggerAnchorId": "s2_start",
+        "triggerFrame": 96,
+        "triggerSec": 3.2,
+        "gainDb": -16,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S2",
+        "id": "ui_pop",
+        "triggerAnchorId": "s2_intro_mara_voss",
+        "triggerFrame": 106,
+        "triggerSec": 3.533333333333333,
+        "gainDb": -14,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S3",
+        "id": "ui_pop",
+        "triggerAnchorId": "s3_intro_thorne",
+        "triggerFrame": 295,
+        "triggerSec": 9.833333333333334,
+        "gainDb": -14,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S4",
+        "id": "stamp_thunk",
+        "triggerAnchorId": "s4_prop_crimson_cipher_ledger",
+        "triggerFrame": 340,
+        "triggerSec": 11.333333333333334,
+        "gainDb": -10,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S5",
+        "id": "alarm_chirp",
+        "triggerAnchorId": "s5_headline",
+        "triggerFrame": 468,
+        "triggerSec": 15.6,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S6",
+        "id": "metal_clink",
+        "triggerAnchorId": "s6_prop_silver_key",
+        "triggerFrame": 557,
+        "triggerSec": 18.566666666666666,
+        "gainDb": -12,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S8",
+        "id": "hiss_canister",
+        "triggerAnchorId": "s8_prop_smoke_canister",
+        "triggerFrame": 670,
+        "triggerSec": 22.333333333333332,
+        "gainDb": -10,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S9",
+        "id": "emerald_blast",
+        "triggerAnchorId": "s9_blast",
+        "triggerFrame": 724,
+        "triggerSec": 24.133333333333333,
+        "gainDb": -9,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S10",
+        "id": "cloth_whoosh",
+        "triggerAnchorId": "s10_start",
+        "triggerFrame": 842,
+        "triggerSec": 28.066666666666666,
+        "gainDb": -16,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S14",
+        "id": "metal_clink",
+        "triggerAnchorId": "s14_unlock",
+        "triggerFrame": 1231,
+        "triggerSec": 41.03333333333333,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      }
+    ],
+    "ambienceSpans": [
+      {
+        "shotId": "S1",
+        "mood": "street_wind",
+        "startSec": 0,
+        "endSec": 3.033333333333333
+      },
+      {
+        "shotId": "S2",
+        "mood": "street_wind",
+        "startSec": 3.033333333333333,
+        "endSec": 7.2
+      },
+      {
+        "shotId": "S3",
+        "mood": "office_hum",
+        "startSec": 7.2,
+        "endSec": 10.066666666666666
+      },
+      {
+        "shotId": "S4",
+        "mood": "office_hum",
+        "startSec": 10.066666666666666,
+        "endSec": 12.9
+      },
+      {
+        "shotId": "S5",
+        "mood": "office_hum",
+        "startSec": 12.9,
+        "endSec": 16.766666666666666
+      },
+      {
+        "shotId": "S6",
+        "mood": "office_hum",
+        "startSec": 16.766666666666666,
+        "endSec": 19
+      },
+      {
+        "shotId": "S7",
+        "mood": "office_hum",
+        "startSec": 19,
+        "endSec": 20.966666666666665
+      },
+      {
+        "shotId": "S8",
+        "mood": "office_hum",
+        "startSec": 20.966666666666665,
+        "endSec": 23.833333333333332
+      },
+      {
+        "shotId": "S9",
+        "mood": "office_hum",
+        "startSec": 23.833333333333332,
+        "endSec": 27.433333333333334
+      },
+      {
+        "shotId": "S10",
+        "mood": "street_wind",
+        "startSec": 27.433333333333334,
+        "endSec": 31.733333333333334
+      },
+      {
+        "shotId": "S11",
+        "mood": "outdoor_breeze",
+        "startSec": 31.733333333333334,
+        "endSec": 34.13333333333333
+      },
+      {
+        "shotId": "S12",
+        "mood": "outdoor_breeze",
+        "startSec": 34.13333333333333,
+        "endSec": 36.86666666666667
+      },
+      {
+        "shotId": "S13",
+        "mood": "outdoor_breeze",
+        "startSec": 36.86666666666667,
+        "endSec": 40.6
+      },
+      {
+        "shotId": "S14",
+        "mood": "outdoor_breeze",
+        "startSec": 40.6,
+        "endSec": 44.9
+      }
+    ],
+    "zeroSfxVacuumSpans": [
+      {
+        "shotId": "S14",
+        "startSec": 43.4,
+        "endSec": 44.9
+      }
+    ]
+  },
+  "preflightWarnings": []
+}

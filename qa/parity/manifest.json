@@ -1,0 +1,65 @@
+[
+  {
+    "id": "01_dorm_establish_s1",
+    "label": "S1 Dorm Lab Establish (3D + Prop25D)",
+    "refTimestamp": "03:18.0",
+    "sliceTimestampSec": 0.862,
+    "comparisonImage": "qa/parity/01_dorm_establish_s1.png"
+  },
+  {
+    "id": "02_callout_victor_s2",
+    "label": "S2 Light-Backdrop Callout (#111111)",
+    "refTimestamp": "00:06.2",
+    "sliceTimestampSec": 4.087,
+    "comparisonImage": "qa/parity/02_callout_victor_s2.png"
+  },
+  {
+    "id": "03_callout_reed_s3",
+    "label": "S3 Dark-Chalkboard Callout (#FFFFFF)",
+    "refTimestamp": "02:55.5",
+    "sliceTimestampSec": 8.671,
+    "comparisonImage": "qa/parity/03_callout_reed_s3.png"
+  },
+  {
+    "id": "04_parchment_circles_s4",
+    "label": "S4 Parchment 3 Red-Pen Circles + Punch",
+    "refTimestamp": "03:31.5",
+    "sliceTimestampSec": 13.978,
+    "comparisonImage": "qa/parity/04_parchment_circles_s4.png"
+  },
+  {
+    "id": "05_two_shot_fling_s6",
+    "label": "S6 Angry Snap & Arm-Fling",
+    "refTimestamp": "03:43.0",
+    "sliceTimestampSec": 19.923,
+    "comparisonImage": "qa/parity/05_two_shot_fling_s6.png"
+  },
+  {
+    "id": "06_surge_switch_s7",
+    "label": "S7 Night Workbench Knife-Switch & Emerald",
+    "refTimestamp": "03:47.0",
+    "sliceTimestampSec": 22.55,
+    "comparisonImage": "qa/parity/06_surge_switch_s7.png"
+  },
+  {
+    "id": "07_explosion_scar_s8",
+    "label": "S8 Detonation Starburst / Smoke / Scarred",
+    "refTimestamp": "03:52.2",
+    "sliceTimestampSec": 25.067,
+    "comparisonImage": "qa/parity/07_explosion_scar_s8.png"
+  },
+  {
+    "id": "08_diploma_expelled_s9",
+    "label": "S9 Diploma Rug-Pull EXPELLED Stamp",
+    "refTimestamp": "05:23.4",
+    "sliceTimestampSec": 27.778,
+    "comparisonImage": "qa/parity/08_diploma_expelled_s9.png"
+  },
+  {
+    "id": "09_finale_doorway_s10",
+    "label": "S10 Scarred Victor Doorway Finale",
+    "refTimestamp": "04:08.0",
+    "sliceTimestampSec": 33.312,
+    "comparisonImage": "qa/parity/09_finale_doorway_s10.png"
+  }
+]

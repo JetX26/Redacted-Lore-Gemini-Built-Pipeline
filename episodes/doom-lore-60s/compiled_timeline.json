@@ -1,0 +1,7149 @@
+{
+  "schemaVersion": "2.0.0",
+  "episodeId": "doom-lore-60s",
+  "title": "The Lore of Dr. Doom Told in Under 12 Minutes",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 2030,
+  "totalDurationSec": 67.6667,
+  "narration": {
+    "cleanText": "High above a fractured world sits an iron throne. On it sits a man in a green cloak and a cold steel mask. His name is Doctor Doom. He commands armies of iron robots, bends ancient magic, and rules an entire kingdom without mercy. With a single snap of his fingers, he could erase the hideous scar beneath that mask. But he won't. To understand why, you have to go back to a snowy mountain camp in Latveria. Victor von Doom was not born in a castle. He was born in a freezing tent. His father, Werner, was a gentle healer who carried nothing but a wooden medicine box. His mother, Cynthia, was not gentle—she struck a dark bargain with a demon, and hellfire took her soul before Victor could stop it. Years later in an American university lab, Victor sketched an impossible machine to bring her back. One miscalculation on his blueprint blew the lab apart, scarred his face, and got him stamped expelled. So he marched home, conquered his own country, renamed the capital Doomstadt, and turned the world's most brilliant outcast into its most terrifying king.",
+    "providerMode": "elevenlabs_live",
+    "rawWavPath": "D:\\Gemini Automation Test\\episodes\\doom-lore-60s\\cache\\narration_raw.wav",
+    "cappedWavPath": "D:\\Gemini Automation Test\\episodes\\doom-lore-60s\\cache\\narration_capped_48k.wav",
+    "words": [
+      {
+        "index": 0,
+        "word": "High",
+        "charStart": 0,
+        "charEnd": 3,
+        "startSec": 0,
+        "endSec": 0.325,
+        "peakSec": 0.11374999999999999
+      },
+      {
+        "index": 1,
+        "word": "above",
+        "charStart": 5,
+        "charEnd": 9,
+        "startSec": 0.348,
+        "endSec": 0.673,
+        "peakSec": 0.46175
+      },
+      {
+        "index": 2,
+        "word": "a",
+        "charStart": 11,
+        "charEnd": 11,
+        "startSec": 0.72,
+        "endSec": 0.755,
+        "peakSec": 0.73225
+      },
+      {
+        "index": 3,
+        "word": "fractured",
+        "charStart": 13,
+        "charEnd": 21,
+        "startSec": 0.848,
+        "endSec": 1.312,
+        "peakSec": 1.0104
+      },
+      {
+        "index": 4,
+        "word": "world",
+        "charStart": 23,
+        "charEnd": 27,
+        "startSec": 1.37,
+        "endSec": 1.765,
+        "peakSec": 1.50825
+      },
+      {
+        "index": 5,
+        "word": "sits",
+        "charStart": 29,
+        "charEnd": 32,
+        "startSec": 1.834,
+        "endSec": 2.078,
+        "peakSec": 1.9194
+      },
+      {
+        "index": 6,
+        "word": "an",
+        "charStart": 34,
+        "charEnd": 35,
+        "startSec": 2.101,
+        "endSec": 2.183,
+        "peakSec": 2.1296999999999997
+      },
+      {
+        "index": 7,
+        "word": "iron",
+        "charStart": 37,
+        "charEnd": 40,
+        "startSec": 2.264,
+        "endSec": 2.612,
+        "peakSec": 2.3857999999999997
+      },
+      {
+        "index": 8,
+        "word": "throne.",
+        "charStart": 42,
+        "charEnd": 48,
+        "startSec": 2.682,
+        "endSec": 3.239,
+        "peakSec": 2.87695
+      },
+      {
+        "index": 9,
+        "word": "On",
+        "charStart": 50,
+        "charEnd": 51,
+        "startSec": 3.332,
+        "endSec": 3.518,
+        "peakSec": 3.3971
+      },
+      {
+        "index": 10,
+        "word": "it",
+        "charStart": 53,
+        "charEnd": 54,
+        "startSec": 3.564,
+        "endSec": 3.657,
+        "peakSec": 3.59655
+      },
+      {
+        "index": 11,
+        "word": "sits",
+        "charStart": 56,
+        "charEnd": 59,
+        "startSec": 3.727,
+        "endSec": 3.936,
+        "peakSec": 3.80015
+      },
+      {
+        "index": 12,
+        "word": "a",
+        "charStart": 61,
+        "charEnd": 61,
+        "startSec": 3.971,
+        "endSec": 3.994,
+        "peakSec": 3.97905
+      },
+      {
+        "index": 13,
+        "word": "man",
+        "charStart": 63,
+        "charEnd": 65,
+        "startSec": 4.063,
+        "endSec": 4.319,
+        "peakSec": 4.1526
+      },
+      {
+        "index": 14,
+        "word": "in",
+        "charStart": 67,
+        "charEnd": 68,
+        "startSec": 4.4,
+        "endSec": 4.481,
+        "peakSec": 4.42835
+      },
+      {
+        "index": 15,
+        "word": "a",
+        "charStart": 70,
+        "charEnd": 70,
+        "startSec": 4.516,
+        "endSec": 4.54,
+        "peakSec": 4.5244
+      },
+      {
+        "index": 16,
+        "word": "green",
+        "charStart": 72,
+        "charEnd": 76,
+        "startSec": 4.598,
+        "endSec": 4.899,
+        "peakSec": 4.70335
+      },
+      {
+        "index": 17,
+        "word": "cloak",
+        "charStart": 78,
+        "charEnd": 82,
+        "startSec": 4.992,
+        "endSec": 5.341,
+        "peakSec": 5.11415
+      },
+      {
+        "index": 18,
+        "word": "and",
+        "charStart": 84,
+        "charEnd": 86,
+        "startSec": 5.422,
+        "endSec": 5.55,
+        "peakSec": 5.4668
+      },
+      {
+        "index": 19,
+        "word": "a",
+        "charStart": 88,
+        "charEnd": 88,
+        "startSec": 5.596,
+        "endSec": 5.619,
+        "peakSec": 5.60405
+      },
+      {
+        "index": 20,
+        "word": "cold",
+        "charStart": 90,
+        "charEnd": 93,
+        "startSec": 5.689,
+        "endSec": 6.06,
+        "peakSec": 5.81885
+      },
+      {
+        "index": 21,
+        "word": "steel",
+        "charStart": 95,
+        "charEnd": 99,
+        "startSec": 6.177,
+        "endSec": 6.525,
+        "peakSec": 6.2988
+      },
+      {
+        "index": 22,
+        "word": "mask.",
+        "charStart": 101,
+        "charEnd": 105,
+        "startSec": 6.606,
+        "endSec": 7.14,
+        "peakSec": 6.7928999999999995
+      },
+      {
+        "index": 23,
+        "word": "His",
+        "charStart": 107,
+        "charEnd": 109,
+        "startSec": 7.175,
+        "endSec": 7.338,
+        "peakSec": 7.23205
+      },
+      {
+        "index": 24,
+        "word": "name",
+        "charStart": 111,
+        "charEnd": 114,
+        "startSec": 7.407,
+        "endSec": 7.663,
+        "peakSec": 7.4966
+      },
+      {
+        "index": 25,
+        "word": "is",
+        "charStart": 116,
+        "charEnd": 117,
+        "startSec": 7.721,
+        "endSec": 7.837,
+        "peakSec": 7.7616
+      },
+      {
+        "index": 26,
+        "word": "Doctor",
+        "charStart": 119,
+        "charEnd": 124,
+        "startSec": 7.906,
+        "endSec": 8.266,
+        "peakSec": 8.032
+      },
+      {
+        "index": 27,
+        "word": "Doom.",
+        "charStart": 126,
+        "charEnd": 130,
+        "startSec": 8.382,
+        "endSec": 8.94,
+        "peakSec": 8.5773
+      },
+      {
+        "index": 28,
+        "word": "He",
+        "charStart": 132,
+        "charEnd": 133,
+        "startSec": 9.172,
+        "endSec": 9.265,
+        "peakSec": 9.204550000000001
+      },
+      {
+        "index": 29,
+        "word": "commands",
+        "charStart": 135,
+        "charEnd": 142,
+        "startSec": 9.311,
+        "endSec": 9.741,
+        "peakSec": 9.4615
+      },
+      {
+        "index": 30,
+        "word": "armies",
+        "charStart": 144,
+        "charEnd": 149,
+        "startSec": 9.81,
+        "endSec": 10.217,
+        "peakSec": 9.95245
+      },
+      {
+        "index": 31,
+        "word": "of",
+        "charStart": 151,
+        "charEnd": 152,
+        "startSec": 10.275,
+        "endSec": 10.344,
+        "peakSec": 10.299150000000001
+      },
+      {
+        "index": 32,
+        "word": "iron",
+        "charStart": 154,
+        "charEnd": 157,
+        "startSec": 10.461,
+        "endSec": 10.797,
+        "peakSec": 10.5786
+      },
+      {
+        "index": 33,
+        "word": "robots,",
+        "charStart": 159,
+        "charEnd": 165,
+        "startSec": 10.879,
+        "endSec": 11.459,
+        "peakSec": 11.081999999999999
+      },
+      {
+        "index": 34,
+        "word": "bends",
+        "charStart": 167,
+        "charEnd": 171,
+        "startSec": 11.54,
+        "endSec": 11.947,
+        "peakSec": 11.68245
+      },
+      {
+        "index": 35,
+        "word": "ancient",
+        "charStart": 173,
+        "charEnd": 179,
+        "startSec": 12.028,
+        "endSec": 12.458,
+        "peakSec": 12.1785
+      },
+      {
+        "index": 36,
+        "word": "magic,",
+        "charStart": 181,
+        "charEnd": 186,
+        "startSec": 12.55,
+        "endSec": 13.015,
+        "peakSec": 12.71275
+      },
+      {
+        "index": 37,
+        "word": "and",
+        "charStart": 188,
+        "charEnd": 190,
+        "startSec": 13.038,
+        "endSec": 13.177,
+        "peakSec": 13.08665
+      },
+      {
+        "index": 38,
+        "word": "rules",
+        "charStart": 192,
+        "charEnd": 196,
+        "startSec": 13.27,
+        "endSec": 13.677,
+        "peakSec": 13.41245
+      },
+      {
+        "index": 39,
+        "word": "an",
+        "charStart": 198,
+        "charEnd": 199,
+        "startSec": 13.723,
+        "endSec": 13.793,
+        "peakSec": 13.7475
+      },
+      {
+        "index": 40,
+        "word": "entire",
+        "charStart": 201,
+        "charEnd": 206,
+        "startSec": 13.851,
+        "endSec": 14.327,
+        "peakSec": 14.0176
+      },
+      {
+        "index": 41,
+        "word": "kingdom",
+        "charStart": 208,
+        "charEnd": 214,
+        "startSec": 14.385,
+        "endSec": 14.803,
+        "peakSec": 14.5313
+      },
+      {
+        "index": 42,
+        "word": "without",
+        "charStart": 216,
+        "charEnd": 222,
+        "startSec": 14.919,
+        "endSec": 15.256,
+        "peakSec": 15.036950000000001
+      },
+      {
+        "index": 43,
+        "word": "mercy.",
+        "charStart": 224,
+        "charEnd": 229,
+        "startSec": 15.337,
+        "endSec": 15.883,
+        "peakSec": 15.5281
+      },
+      {
+        "index": 44,
+        "word": "With",
+        "charStart": 231,
+        "charEnd": 234,
+        "startSec": 16.08,
+        "endSec": 16.243,
+        "peakSec": 16.13705
+      },
+      {
+        "index": 45,
+        "word": "a",
+        "charStart": 236,
+        "charEnd": 236,
+        "startSec": 16.278,
+        "endSec": 16.301,
+        "peakSec": 16.28605
+      },
+      {
+        "index": 46,
+        "word": "single",
+        "charStart": 238,
+        "charEnd": 243,
+        "startSec": 16.37,
+        "endSec": 16.742,
+        "peakSec": 16.5002
+      },
+      {
+        "index": 47,
+        "word": "snap",
+        "charStart": 245,
+        "charEnd": 248,
+        "startSec": 16.8,
+        "endSec": 17.125,
+        "peakSec": 16.91375
+      },
+      {
+        "index": 48,
+        "word": "of",
+        "charStart": 250,
+        "charEnd": 251,
+        "startSec": 17.171,
+        "endSec": 17.23,
+        "peakSec": 17.19165
+      },
+      {
+        "index": 49,
+        "word": "his",
+        "charStart": 253,
+        "charEnd": 255,
+        "startSec": 17.299,
+        "endSec": 17.404,
+        "peakSec": 17.33575
+      },
+      {
+        "index": 50,
+        "word": "fingers,",
+        "charStart": 257,
+        "charEnd": 264,
+        "startSec": 17.473,
+        "endSec": 17.926,
+        "peakSec": 17.631549999999997
+      },
+      {
+        "index": 51,
+        "word": "he",
+        "charStart": 266,
+        "charEnd": 267,
+        "startSec": 18.007,
+        "endSec": 18.077,
+        "peakSec": 18.0315
+      },
+      {
+        "index": 52,
+        "word": "could",
+        "charStart": 269,
+        "charEnd": 273,
+        "startSec": 18.112,
+        "endSec": 18.251,
+        "peakSec": 18.16065
+      },
+      {
+        "index": 53,
+        "word": "erase",
+        "charStart": 275,
+        "charEnd": 279,
+        "startSec": 18.286,
+        "endSec": 18.681,
+        "peakSec": 18.42425
+      },
+      {
+        "index": 54,
+        "word": "the",
+        "charStart": 281,
+        "charEnd": 283,
+        "startSec": 18.739,
+        "endSec": 18.832,
+        "peakSec": 18.77155
+      },
+      {
+        "index": 55,
+        "word": "hideous",
+        "charStart": 285,
+        "charEnd": 291,
+        "startSec": 18.913,
+        "endSec": 19.319,
+        "peakSec": 19.0551
+      },
+      {
+        "index": 56,
+        "word": "scar",
+        "charStart": 293,
+        "charEnd": 296,
+        "startSec": 19.366,
+        "endSec": 19.691,
+        "peakSec": 19.47975
+      },
+      {
+        "index": 57,
+        "word": "beneath",
+        "charStart": 298,
+        "charEnd": 304,
+        "startSec": 19.761,
+        "endSec": 20.109,
+        "peakSec": 19.8828
+      },
+      {
+        "index": 58,
+        "word": "that",
+        "charStart": 306,
+        "charEnd": 309,
+        "startSec": 20.155,
+        "endSec": 20.318,
+        "peakSec": 20.21205
+      },
+      {
+        "index": 59,
+        "word": "mask.",
+        "charStart": 311,
+        "charEnd": 315,
+        "startSec": 20.387,
+        "endSec": 20.91,
+        "peakSec": 20.570050000000002
+      },
+      {
+        "index": 60,
+        "word": "But",
+        "charStart": 317,
+        "charEnd": 319,
+        "startSec": 21.072,
+        "endSec": 21.212,
+        "peakSec": 21.121
+      },
+      {
+        "index": 61,
+        "word": "he",
+        "charStart": 321,
+        "charEnd": 322,
+        "startSec": 21.258,
+        "endSec": 21.316,
+        "peakSec": 21.278299999999998
+      },
+      {
+        "index": 62,
+        "word": "won't.",
+        "charStart": 324,
+        "charEnd": 329,
+        "startSec": 21.386,
+        "endSec": 21.85,
+        "peakSec": 21.5484
+      },
+      {
+        "index": 63,
+        "word": "To",
+        "charStart": 331,
+        "charEnd": 332,
+        "startSec": 21.943,
+        "endSec": 22.059,
+        "peakSec": 21.983600000000003
+      },
+      {
+        "index": 64,
+        "word": "understand",
+        "charStart": 334,
+        "charEnd": 343,
+        "startSec": 22.141,
+        "endSec": 22.605,
+        "peakSec": 22.3034
+      },
+      {
+        "index": 65,
+        "word": "why,",
+        "charStart": 345,
+        "charEnd": 348,
+        "startSec": 22.686,
+        "endSec": 23.197,
+        "peakSec": 22.86485
+      },
+      {
+        "index": 66,
+        "word": "you",
+        "charStart": 350,
+        "charEnd": 352,
+        "startSec": 23.325,
+        "endSec": 23.429,
+        "peakSec": 23.3614
+      },
+      {
+        "index": 67,
+        "word": "have",
+        "charStart": 354,
+        "charEnd": 357,
+        "startSec": 23.499,
+        "endSec": 23.638,
+        "peakSec": 23.54765
+      },
+      {
+        "index": 68,
+        "word": "to",
+        "charStart": 359,
+        "charEnd": 360,
+        "startSec": 23.661,
+        "endSec": 23.708,
+        "peakSec": 23.67745
+      },
+      {
+        "index": 69,
+        "word": "go",
+        "charStart": 362,
+        "charEnd": 363,
+        "startSec": 23.754,
+        "endSec": 23.87,
+        "peakSec": 23.794600000000003
+      },
+      {
+        "index": 70,
+        "word": "back",
+        "charStart": 365,
+        "charEnd": 368,
+        "startSec": 23.952,
+        "endSec": 24.161,
+        "peakSec": 24.02515
+      },
+      {
+        "index": 71,
+        "word": "to",
+        "charStart": 370,
+        "charEnd": 371,
+        "startSec": 24.219,
+        "endSec": 24.3,
+        "peakSec": 24.24735
+      },
+      {
+        "index": 72,
+        "word": "a",
+        "charStart": 373,
+        "charEnd": 373,
+        "startSec": 24.381,
+        "endSec": 24.404,
+        "peakSec": 24.38905
+      },
+      {
+        "index": 73,
+        "word": "snowy",
+        "charStart": 375,
+        "charEnd": 379,
+        "startSec": 24.486,
+        "endSec": 24.88,
+        "peakSec": 24.6239
+      },
+      {
+        "index": 74,
+        "word": "mountain",
+        "charStart": 381,
+        "charEnd": 388,
+        "startSec": 24.997,
+        "endSec": 25.368,
+        "peakSec": 25.12685
+      },
+      {
+        "index": 75,
+        "word": "camp",
+        "charStart": 390,
+        "charEnd": 393,
+        "startSec": 25.438,
+        "endSec": 25.716,
+        "peakSec": 25.5353
+      },
+      {
+        "index": 76,
+        "word": "in",
+        "charStart": 395,
+        "charEnd": 396,
+        "startSec": 25.786,
+        "endSec": 25.879,
+        "peakSec": 25.818550000000002
+      },
+      {
+        "index": 77,
+        "word": "Latveria.",
+        "charStart": 398,
+        "charEnd": 406,
+        "startSec": 25.949,
+        "endSec": 26.726,
+        "peakSec": 26.220950000000002
+      },
+      {
+        "index": 78,
+        "word": "Victor",
+        "charStart": 408,
+        "charEnd": 413,
+        "startSec": 26.959,
+        "endSec": 27.284,
+        "peakSec": 27.07275
+      },
+      {
+        "index": 79,
+        "word": "von",
+        "charStart": 415,
+        "charEnd": 417,
+        "startSec": 27.342,
+        "endSec": 27.551,
+        "peakSec": 27.415149999999997
+      },
+      {
+        "index": 80,
+        "word": "Doom",
+        "charStart": 419,
+        "charEnd": 422,
+        "startSec": 27.632,
+        "endSec": 27.899,
+        "peakSec": 27.725450000000002
+      },
+      {
+        "index": 81,
+        "word": "was",
+        "charStart": 424,
+        "charEnd": 426,
+        "startSec": 27.98,
+        "endSec": 28.12,
+        "peakSec": 28.029
+      },
+      {
+        "index": 82,
+        "word": "not",
+        "charStart": 428,
+        "charEnd": 430,
+        "startSec": 28.201,
+        "endSec": 28.422,
+        "peakSec": 28.27835
+      },
+      {
+        "index": 83,
+        "word": "born",
+        "charStart": 432,
+        "charEnd": 435,
+        "startSec": 28.503,
+        "endSec": 28.874,
+        "peakSec": 28.63285
+      },
+      {
+        "index": 84,
+        "word": "in",
+        "charStart": 437,
+        "charEnd": 438,
+        "startSec": 28.944,
+        "endSec": 29.025,
+        "peakSec": 28.97235
+      },
+      {
+        "index": 85,
+        "word": "a",
+        "charStart": 440,
+        "charEnd": 440,
+        "startSec": 29.06,
+        "endSec": 29.083,
+        "peakSec": 29.06805
+      },
+      {
+        "index": 86,
+        "word": "castle.",
+        "charStart": 442,
+        "charEnd": 448,
+        "startSec": 29.141,
+        "endSec": 29.652,
+        "peakSec": 29.31985
+      },
+      {
+        "index": 87,
+        "word": "He",
+        "charStart": 450,
+        "charEnd": 451,
+        "startSec": 29.768,
+        "endSec": 29.861,
+        "peakSec": 29.80055
+      },
+      {
+        "index": 88,
+        "word": "was",
+        "charStart": 453,
+        "charEnd": 455,
+        "startSec": 29.907,
+        "endSec": 30,
+        "peakSec": 29.93955
+      },
+      {
+        "index": 89,
+        "word": "born",
+        "charStart": 457,
+        "charEnd": 460,
+        "startSec": 30.058,
+        "endSec": 30.349,
+        "peakSec": 30.15985
+      },
+      {
+        "index": 90,
+        "word": "in",
+        "charStart": 462,
+        "charEnd": 463,
+        "startSec": 30.407,
+        "endSec": 30.488,
+        "peakSec": 30.43535
+      },
+      {
+        "index": 91,
+        "word": "a",
+        "charStart": 465,
+        "charEnd": 465,
+        "startSec": 30.523,
+        "endSec": 30.546,
+        "peakSec": 30.53105
+      },
+      {
+        "index": 92,
+        "word": "freezing",
+        "charStart": 467,
+        "charEnd": 474,
+        "startSec": 30.616,
+        "endSec": 31.068,
+        "peakSec": 30.7742
+      },
+      {
+        "index": 93,
+        "word": "tent.",
+        "charStart": 476,
+        "charEnd": 480,
+        "startSec": 31.15,
+        "endSec": 31.614,
+        "peakSec": 31.3124
+      },
+      {
+        "index": 94,
+        "word": "His",
+        "charStart": 482,
+        "charEnd": 484,
+        "startSec": 31.753,
+        "endSec": 31.904,
+        "peakSec": 31.80585
+      },
+      {
+        "index": 95,
+        "word": "father,",
+        "charStart": 486,
+        "charEnd": 492,
+        "startSec": 31.962,
+        "endSec": 32.45,
+        "peakSec": 32.1328
+      },
+      {
+        "index": 96,
+        "word": "Werner,",
+        "charStart": 494,
+        "charEnd": 500,
+        "startSec": 32.566,
+        "endSec": 33.054,
+        "peakSec": 32.7368
+      },
+      {
+        "index": 97,
+        "word": "was",
+        "charStart": 502,
+        "charEnd": 504,
+        "startSec": 33.089,
+        "endSec": 33.228,
+        "peakSec": 33.13765
+      },
+      {
+        "index": 98,
+        "word": "a",
+        "charStart": 506,
+        "charEnd": 506,
+        "startSec": 33.274,
+        "endSec": 33.298,
+        "peakSec": 33.2824
+      },
+      {
+        "index": 99,
+        "word": "gentle",
+        "charStart": 508,
+        "charEnd": 513,
+        "startSec": 33.367,
+        "endSec": 33.681,
+        "peakSec": 33.4769
+      },
+      {
+        "index": 100,
+        "word": "healer",
+        "charStart": 515,
+        "charEnd": 520,
+        "startSec": 33.739,
+        "endSec": 34.122,
+        "peakSec": 33.87305
+      },
+      {
+        "index": 101,
+        "word": "who",
+        "charStart": 522,
+        "charEnd": 524,
+        "startSec": 34.18,
+        "endSec": 34.308,
+        "peakSec": 34.2248
+      },
+      {
+        "index": 102,
+        "word": "carried",
+        "charStart": 526,
+        "charEnd": 532,
+        "startSec": 34.366,
+        "endSec": 34.668,
+        "peakSec": 34.4717
+      },
+      {
+        "index": 103,
+        "word": "nothing",
+        "charStart": 534,
+        "charEnd": 540,
+        "startSec": 34.737,
+        "endSec": 35.085,
+        "peakSec": 34.8588
+      },
+      {
+        "index": 104,
+        "word": "but",
+        "charStart": 542,
+        "charEnd": 544,
+        "startSec": 35.155,
+        "endSec": 35.271,
+        "peakSec": 35.1956
+      },
+      {
+        "index": 105,
+        "word": "a",
+        "charStart": 546,
+        "charEnd": 546,
+        "startSec": 35.294,
+        "endSec": 35.318,
+        "peakSec": 35.3024
+      },
+      {
+        "index": 106,
+        "word": "wooden",
+        "charStart": 548,
+        "charEnd": 553,
+        "startSec": 35.376,
+        "endSec": 35.643,
+        "peakSec": 35.46945
+      },
+      {
+        "index": 107,
+        "word": "medicine",
+        "charStart": 555,
+        "charEnd": 562,
+        "startSec": 35.701,
+        "endSec": 36.072,
+        "peakSec": 35.83085
+      },
+      {
+        "index": 108,
+        "word": "box.",
+        "charStart": 564,
+        "charEnd": 567,
+        "startSec": 36.119,
+        "endSec": 36.537,
+        "peakSec": 36.265299999999996
+      },
+      {
+        "index": 109,
+        "word": "His",
+        "charStart": 569,
+        "charEnd": 571,
+        "startSec": 36.734,
+        "endSec": 36.897,
+        "peakSec": 36.79105
+      },
+      {
+        "index": 110,
+        "word": "mother,",
+        "charStart": 573,
+        "charEnd": 579,
+        "startSec": 36.966,
+        "endSec": 37.303,
+        "peakSec": 37.08395
+      },
+      {
+        "index": 111,
+        "word": "Cynthia,",
+        "charStart": 581,
+        "charEnd": 588,
+        "startSec": 37.349,
+        "endSec": 37.93,
+        "peakSec": 37.55235
+      },
+      {
+        "index": 112,
+        "word": "was",
+        "charStart": 590,
+        "charEnd": 592,
+        "startSec": 37.988,
+        "endSec": 38.139,
+        "peakSec": 38.04085
+      },
+      {
+        "index": 113,
+        "word": "not",
+        "charStart": 594,
+        "charEnd": 596,
+        "startSec": 38.185,
+        "endSec": 38.336,
+        "peakSec": 38.23785
+      },
+      {
+        "index": 114,
+        "word": "gentle",
+        "charStart": 598,
+        "charEnd": 603,
+        "startSec": 38.394,
+        "endSec": 38.801,
+        "peakSec": 38.53645
+      },
+      {
+        "index": 115,
+        "word": "she",
+        "charStart": 605,
+        "charEnd": 607,
+        "startSec": 38.963,
+        "endSec": 39.103,
+        "peakSec": 39.012
+      },
+      {
+        "index": 116,
+        "word": "struck",
+        "charStart": 609,
+        "charEnd": 614,
+        "startSec": 39.172,
+        "endSec": 39.428,
+        "peakSec": 39.261599999999994
+      },
+      {
+        "index": 117,
+        "word": "a",
+        "charStart": 616,
+        "charEnd": 616,
+        "startSec": 39.462,
+        "endSec": 39.486,
+        "peakSec": 39.4704
+      },
+      {
+        "index": 118,
+        "word": "dark",
+        "charStart": 618,
+        "charEnd": 621,
+        "startSec": 39.579,
+        "endSec": 39.846,
+        "peakSec": 39.67245
+      },
+      {
+        "index": 119,
+        "word": "bargain",
+        "charStart": 623,
+        "charEnd": 629,
+        "startSec": 39.915,
+        "endSec": 40.264,
+        "peakSec": 40.03715
+      },
+      {
+        "index": 120,
+        "word": "with",
+        "charStart": 631,
+        "charEnd": 634,
+        "startSec": 40.322,
+        "endSec": 40.461,
+        "peakSec": 40.37065
+      },
+      {
+        "index": 121,
+        "word": "a",
+        "charStart": 636,
+        "charEnd": 636,
+        "startSec": 40.496,
+        "endSec": 40.531,
+        "peakSec": 40.508250000000004
+      },
+      {
+        "index": 122,
+        "word": "demon,",
+        "charStart": 638,
+        "charEnd": 643,
+        "startSec": 40.6,
+        "endSec": 41.041,
+        "peakSec": 40.75435
+      },
+      {
+        "index": 123,
+        "word": "and",
+        "charStart": 645,
+        "charEnd": 647,
+        "startSec": 41.065,
+        "endSec": 41.192,
+        "peakSec": 41.109449999999995
+      },
+      {
+        "index": 124,
+        "word": "hellfire",
+        "charStart": 649,
+        "charEnd": 656,
+        "startSec": 41.262,
+        "endSec": 41.784,
+        "peakSec": 41.4447
+      },
+      {
+        "index": 125,
+        "word": "took",
+        "charStart": 658,
+        "charEnd": 661,
+        "startSec": 41.831,
+        "endSec": 42.028,
+        "peakSec": 41.899950000000004
+      },
+      {
+        "index": 126,
+        "word": "her",
+        "charStart": 663,
+        "charEnd": 665,
+        "startSec": 42.086,
+        "endSec": 42.191,
+        "peakSec": 42.122749999999996
+      },
+      {
+        "index": 127,
+        "word": "soul",
+        "charStart": 667,
+        "charEnd": 670,
+        "startSec": 42.284,
+        "endSec": 42.62,
+        "peakSec": 42.401599999999995
+      },
+      {
+        "index": 128,
+        "word": "before",
+        "charStart": 672,
+        "charEnd": 677,
+        "startSec": 42.713,
+        "endSec": 43.015,
+        "peakSec": 42.8187
+      },
+      {
+        "index": 129,
+        "word": "Victor",
+        "charStart": 679,
+        "charEnd": 684,
+        "startSec": 43.073,
+        "endSec": 43.352,
+        "peakSec": 43.17065
+      },
+      {
+        "index": 130,
+        "word": "could",
+        "charStart": 686,
+        "charEnd": 690,
+        "startSec": 43.398,
+        "endSec": 43.537,
+        "peakSec": 43.446650000000005
+      },
+      {
+        "index": 131,
+        "word": "stop",
+        "charStart": 692,
+        "charEnd": 695,
+        "startSec": 43.572,
+        "endSec": 43.862,
+        "peakSec": 43.673500000000004
+      },
+      {
+        "index": 132,
+        "word": "it.",
+        "charStart": 697,
+        "charEnd": 699,
+        "startSec": 43.92,
+        "endSec": 44.187,
+        "peakSec": 44.01345
+      },
+      {
+        "index": 133,
+        "word": "Years",
+        "charStart": 701,
+        "charEnd": 705,
+        "startSec": 44.454,
+        "endSec": 44.768,
+        "peakSec": 44.563900000000004
+      },
+      {
+        "index": 134,
+        "word": "later",
+        "charStart": 707,
+        "charEnd": 711,
+        "startSec": 44.838,
+        "endSec": 45.116,
+        "peakSec": 44.9353
+      },
+      {
+        "index": 135,
+        "word": "in",
+        "charStart": 713,
+        "charEnd": 714,
+        "startSec": 45.209,
+        "endSec": 45.314,
+        "peakSec": 45.24575
+      },
+      {
+        "index": 136,
+        "word": "an",
+        "charStart": 716,
+        "charEnd": 717,
+        "startSec": 45.36,
+        "endSec": 45.406,
+        "peakSec": 45.3761
+      },
+      {
+        "index": 137,
+        "word": "American",
+        "charStart": 719,
+        "charEnd": 726,
+        "startSec": 45.453,
+        "endSec": 45.871,
+        "peakSec": 45.5993
+      },
+      {
+        "index": 138,
+        "word": "university",
+        "charStart": 728,
+        "charEnd": 737,
+        "startSec": 45.952,
+        "endSec": 46.509,
+        "peakSec": 46.14695
+      },
+      {
+        "index": 139,
+        "word": "lab,",
+        "charStart": 739,
+        "charEnd": 742,
+        "startSec": 46.579,
+        "endSec": 46.927,
+        "peakSec": 46.7008
+      },
+      {
+        "index": 140,
+        "word": "Victor",
+        "charStart": 744,
+        "charEnd": 749,
+        "startSec": 47.02,
+        "endSec": 47.322,
+        "peakSec": 47.1257
+      },
+      {
+        "index": 141,
+        "word": "sketched",
+        "charStart": 751,
+        "charEnd": 758,
+        "startSec": 47.38,
+        "endSec": 47.74,
+        "peakSec": 47.506
+      },
+      {
+        "index": 142,
+        "word": "an",
+        "charStart": 760,
+        "charEnd": 761,
+        "startSec": 47.798,
+        "endSec": 47.868,
+        "peakSec": 47.822500000000005
+      },
+      {
+        "index": 143,
+        "word": "impossible",
+        "charStart": 763,
+        "charEnd": 772,
+        "startSec": 47.914,
+        "endSec": 48.611,
+        "peakSec": 48.15795
+      },
+      {
+        "index": 144,
+        "word": "machine",
+        "charStart": 774,
+        "charEnd": 780,
+        "startSec": 48.657,
+        "endSec": 49.098,
+        "peakSec": 48.81135
+      },
+      {
+        "index": 145,
+        "word": "to",
+        "charStart": 782,
+        "charEnd": 783,
+        "startSec": 49.145,
+        "endSec": 49.215,
+        "peakSec": 49.169500000000006
+      },
+      {
+        "index": 146,
+        "word": "bring",
+        "charStart": 785,
+        "charEnd": 789,
+        "startSec": 49.273,
+        "endSec": 49.47,
+        "peakSec": 49.341950000000004
+      },
+      {
+        "index": 147,
+        "word": "her",
+        "charStart": 791,
+        "charEnd": 793,
+        "startSec": 49.54,
+        "endSec": 49.621,
+        "peakSec": 49.56835
+      },
+      {
+        "index": 148,
+        "word": "back.",
+        "charStart": 795,
+        "charEnd": 799,
+        "startSec": 49.691,
+        "endSec": 50.132,
+        "peakSec": 49.84535
+      },
+      {
+        "index": 149,
+        "word": "One",
+        "charStart": 801,
+        "charEnd": 803,
+        "startSec": 50.329,
+        "endSec": 50.573,
+        "peakSec": 50.4144
+      },
+      {
+        "index": 150,
+        "word": "miscalculation",
+        "charStart": 805,
+        "charEnd": 818,
+        "startSec": 50.631,
+        "endSec": 51.432,
+        "peakSec": 50.91135
+      },
+      {
+        "index": 151,
+        "word": "on",
+        "charStart": 820,
+        "charEnd": 821,
+        "startSec": 51.49,
+        "endSec": 51.56,
+        "peakSec": 51.514500000000005
+      },
+      {
+        "index": 152,
+        "word": "his",
+        "charStart": 823,
+        "charEnd": 825,
+        "startSec": 51.606,
+        "endSec": 51.699,
+        "peakSec": 51.63855
+      },
+      {
+        "index": 153,
+        "word": "blueprint",
+        "charStart": 827,
+        "charEnd": 835,
+        "startSec": 51.746,
+        "endSec": 52.256,
+        "peakSec": 51.9245
+      },
+      {
+        "index": 154,
+        "word": "blew",
+        "charStart": 837,
+        "charEnd": 840,
+        "startSec": 52.326,
+        "endSec": 52.581,
+        "peakSec": 52.41525
+      },
+      {
+        "index": 155,
+        "word": "the",
+        "charStart": 842,
+        "charEnd": 844,
+        "startSec": 52.639,
+        "endSec": 52.709,
+        "peakSec": 52.663500000000006
+      },
+      {
+        "index": 156,
+        "word": "lab",
+        "charStart": 846,
+        "charEnd": 848,
+        "startSec": 52.767,
+        "endSec": 52.988,
+        "peakSec": 52.84435
+      },
+      {
+        "index": 157,
+        "word": "apart,",
+        "charStart": 850,
+        "charEnd": 855,
+        "startSec": 53.046,
+        "endSec": 53.522,
+        "peakSec": 53.2126
+      },
+      {
+        "index": 158,
+        "word": "scarred",
+        "charStart": 857,
+        "charEnd": 863,
+        "startSec": 53.661,
+        "endSec": 54.068,
+        "peakSec": 53.80345
+      },
+      {
+        "index": 159,
+        "word": "his",
+        "charStart": 865,
+        "charEnd": 867,
+        "startSec": 54.102,
+        "endSec": 54.207,
+        "peakSec": 54.13875
+      },
+      {
+        "index": 160,
+        "word": "face,",
+        "charStart": 869,
+        "charEnd": 873,
+        "startSec": 54.277,
+        "endSec": 54.671,
+        "peakSec": 54.4149
+      },
+      {
+        "index": 161,
+        "word": "and",
+        "charStart": 875,
+        "charEnd": 877,
+        "startSec": 54.694,
+        "endSec": 54.834,
+        "peakSec": 54.743
+      },
+      {
+        "index": 162,
+        "word": "got",
+        "charStart": 879,
+        "charEnd": 881,
+        "startSec": 54.903,
+        "endSec": 55.089,
+        "peakSec": 54.9681
+      },
+      {
+        "index": 163,
+        "word": "him",
+        "charStart": 883,
+        "charEnd": 885,
+        "startSec": 55.136,
+        "endSec": 55.24,
+        "peakSec": 55.1724
+      },
+      {
+        "index": 164,
+        "word": "stamped",
+        "charStart": 887,
+        "charEnd": 893,
+        "startSec": 55.356,
+        "endSec": 55.855,
+        "peakSec": 55.53065
+      },
+      {
+        "index": 165,
+        "word": "expelled.",
+        "charStart": 895,
+        "charEnd": 903,
+        "startSec": 55.914,
+        "endSec": 56.645,
+        "peakSec": 56.169850000000004
+      },
+      {
+        "index": 166,
+        "word": "So",
+        "charStart": 905,
+        "charEnd": 906,
+        "startSec": 56.877,
+        "endSec": 57.005,
+        "peakSec": 56.921800000000005
+      },
+      {
+        "index": 167,
+        "word": "he",
+        "charStart": 908,
+        "charEnd": 909,
+        "startSec": 57.075,
+        "endSec": 57.144,
+        "peakSec": 57.09915
+      },
+      {
+        "index": 168,
+        "word": "marched",
+        "charStart": 911,
+        "charEnd": 917,
+        "startSec": 57.237,
+        "endSec": 57.586,
+        "peakSec": 57.35915
+      },
+      {
+        "index": 169,
+        "word": "home,",
+        "charStart": 919,
+        "charEnd": 923,
+        "startSec": 57.632,
+        "endSec": 57.957,
+        "peakSec": 57.74575
+      },
+      {
+        "index": 170,
+        "word": "conquered",
+        "charStart": 925,
+        "charEnd": 933,
+        "startSec": 58.12,
+        "endSec": 58.526,
+        "peakSec": 58.2621
+      },
+      {
+        "index": 171,
+        "word": "his",
+        "charStart": 935,
+        "charEnd": 937,
+        "startSec": 58.561,
+        "endSec": 58.665,
+        "peakSec": 58.5974
+      },
+      {
+        "index": 172,
+        "word": "own",
+        "charStart": 939,
+        "charEnd": 941,
+        "startSec": 58.723,
+        "endSec": 58.921,
+        "peakSec": 58.7923
+      },
+      {
+        "index": 173,
+        "word": "country,",
+        "charStart": 943,
+        "charEnd": 950,
+        "startSec": 59.002,
+        "endSec": 59.559,
+        "peakSec": 59.19695
+      },
+      {
+        "index": 174,
+        "word": "renamed",
+        "charStart": 952,
+        "charEnd": 958,
+        "startSec": 59.675,
+        "endSec": 60.128,
+        "peakSec": 59.833549999999995
+      },
+      {
+        "index": 175,
+        "word": "the",
+        "charStart": 960,
+        "charEnd": 962,
+        "startSec": 60.186,
+        "endSec": 60.267,
+        "peakSec": 60.21435
+      },
+      {
+        "index": 176,
+        "word": "capital",
+        "charStart": 964,
+        "charEnd": 970,
+        "startSec": 60.326,
+        "endSec": 60.732,
+        "peakSec": 60.4681
+      },
+      {
+        "index": 177,
+        "word": "Doomstadt,",
+        "charStart": 972,
+        "charEnd": 981,
+        "startSec": 60.825,
+        "endSec": 61.591,
+        "peakSec": 61.0931
+      },
+      {
+        "index": 178,
+        "word": "and",
+        "charStart": 983,
+        "charEnd": 985,
+        "startSec": 61.626,
+        "endSec": 61.765,
+        "peakSec": 61.67465
+      },
+      {
+        "index": 179,
+        "word": "turned",
+        "charStart": 987,
+        "charEnd": 992,
+        "startSec": 61.812,
+        "endSec": 62.102,
+        "peakSec": 61.9135
+      },
+      {
+        "index": 180,
+        "word": "the",
+        "charStart": 994,
+        "charEnd": 996,
+        "startSec": 62.148,
+        "endSec": 62.218,
+        "peakSec": 62.17250000000001
+      },
+      {
+        "index": 181,
+        "word": "world's",
+        "charStart": 998,
+        "charEnd": 1004,
+        "startSec": 62.276,
+        "endSec": 62.636,
+        "peakSec": 62.402
+      },
+      {
+        "index": 182,
+        "word": "most",
+        "charStart": 1006,
+        "charEnd": 1009,
+        "startSec": 62.694,
+        "endSec": 62.891,
+        "peakSec": 62.762950000000004
+      },
+      {
+        "index": 183,
+        "word": "brilliant",
+        "charStart": 1011,
+        "charEnd": 1019,
+        "startSec": 62.961,
+        "endSec": 63.425,
+        "peakSec": 63.1234
+      },
+      {
+        "index": 184,
+        "word": "outcast",
+        "charStart": 1021,
+        "charEnd": 1027,
+        "startSec": 63.483,
+        "endSec": 64.006,
+        "peakSec": 63.66605
+      },
+      {
+        "index": 185,
+        "word": "into",
+        "charStart": 1029,
+        "charEnd": 1032,
+        "startSec": 64.076,
+        "endSec": 64.261,
+        "peakSec": 64.14075
+      },
+      {
+        "index": 186,
+        "word": "its",
+        "charStart": 1034,
+        "charEnd": 1036,
+        "startSec": 64.331,
+        "endSec": 64.435,
+        "peakSec": 64.3674
+      },
+      {
+        "index": 187,
+        "word": "most",
+        "charStart": 1038,
+        "charEnd": 1041,
+        "startSec": 64.493,
+        "endSec": 64.702,
+        "peakSec": 64.56615
+      },
+      {
+        "index": 188,
+        "word": "terrifying",
+        "charStart": 1043,
+        "charEnd": 1052,
+        "startSec": 64.761,
+        "endSec": 65.457,
+        "peakSec": 65.0046
+      },
+      {
+        "index": 189,
+        "word": "king.",
+        "charStart": 1054,
+        "charEnd": 1058,
+        "startSec": 65.55,
+        "endSec": 66.177,
+        "peakSec": 65.76945
+      }
+    ],
+    "anchors": {
+      "s1_start": {
+        "id": "s1_start",
+        "charIndex": 0,
+        "wordIndex": 0,
+        "word": "High",
+        "startSec": 0,
+        "endSec": 0.325,
+        "peakSec": 0.11374999999999999,
+        "prevWordEndSec": null,
+        "leadingGapSec": 0
+      },
+      "s1_throne": {
+        "id": "s1_throne",
+        "charIndex": 37,
+        "wordIndex": 7,
+        "word": "iron",
+        "startSec": 2.264,
+        "endSec": 2.612,
+        "peakSec": 2.3857999999999997,
+        "prevWordEndSec": 2.183,
+        "leadingGapSec": 0.08099999999999996
+      },
+      "s2_start": {
+        "id": "s2_start",
+        "charIndex": 50,
+        "wordIndex": 9,
+        "word": "On",
+        "startSec": 3.332,
+        "endSec": 3.518,
+        "peakSec": 3.3971,
+        "prevWordEndSec": 3.239,
+        "leadingGapSec": 0.09299999999999997
+      },
+      "s2_doom": {
+        "id": "s2_doom",
+        "charIndex": 119,
+        "wordIndex": 26,
+        "word": "Doctor",
+        "startSec": 7.906,
+        "endSec": 8.266,
+        "peakSec": 8.032,
+        "prevWordEndSec": 7.837,
+        "leadingGapSec": 0.06899999999999995
+      },
+      "s3_start": {
+        "id": "s3_start",
+        "charIndex": 132,
+        "wordIndex": 28,
+        "word": "He",
+        "startSec": 9.172,
+        "endSec": 9.265,
+        "peakSec": 9.204550000000001,
+        "prevWordEndSec": 8.94,
+        "leadingGapSec": 0.2320000000000011
+      },
+      "s3_robots": {
+        "id": "s3_robots",
+        "charIndex": 154,
+        "wordIndex": 32,
+        "word": "iron",
+        "startSec": 10.461,
+        "endSec": 10.797,
+        "peakSec": 10.5786,
+        "prevWordEndSec": 10.344,
+        "leadingGapSec": 0.11700000000000088
+      },
+      "s4_start": {
+        "id": "s4_start",
+        "charIndex": 167,
+        "wordIndex": 34,
+        "word": "bends",
+        "startSec": 11.54,
+        "endSec": 11.947,
+        "peakSec": 11.68245,
+        "prevWordEndSec": 11.459,
+        "leadingGapSec": 0.08099999999999952
+      },
+      "s4_magic": {
+        "id": "s4_magic",
+        "charIndex": 173,
+        "wordIndex": 35,
+        "word": "ancient",
+        "startSec": 12.028,
+        "endSec": 12.458,
+        "peakSec": 12.1785,
+        "prevWordEndSec": 11.947,
+        "leadingGapSec": 0.0810000000000013
+      },
+      "s5_start": {
+        "id": "s5_start",
+        "charIndex": 188,
+        "wordIndex": 37,
+        "word": "and",
+        "startSec": 13.038,
+        "endSec": 13.177,
+        "peakSec": 13.08665,
+        "prevWordEndSec": 13.015,
+        "leadingGapSec": 0.022999999999999687
+      },
+      "s5_kingdom": {
+        "id": "s5_kingdom",
+        "charIndex": 208,
+        "wordIndex": 41,
+        "word": "kingdom",
+        "startSec": 14.385,
+        "endSec": 14.803,
+        "peakSec": 14.5313,
+        "prevWordEndSec": 14.327,
+        "leadingGapSec": 0.05799999999999983
+      },
+      "s6_start": {
+        "id": "s6_start",
+        "charIndex": 231,
+        "wordIndex": 44,
+        "word": "With",
+        "startSec": 16.08,
+        "endSec": 16.243,
+        "peakSec": 16.13705,
+        "prevWordEndSec": 15.883,
+        "leadingGapSec": 0.19699999999999918
+      },
+      "s6_snap": {
+        "id": "s6_snap",
+        "charIndex": 245,
+        "wordIndex": 47,
+        "word": "snap",
+        "startSec": 16.8,
+        "endSec": 17.125,
+        "peakSec": 16.91375,
+        "prevWordEndSec": 16.742,
+        "leadingGapSec": 0.05799999999999983
+      },
+      "s6_erase": {
+        "id": "s6_erase",
+        "charIndex": 275,
+        "wordIndex": 53,
+        "word": "erase",
+        "startSec": 18.286,
+        "endSec": 18.681,
+        "peakSec": 18.42425,
+        "prevWordEndSec": 18.251,
+        "leadingGapSec": 0.03500000000000014
+      },
+      "s7_start": {
+        "id": "s7_start",
+        "charIndex": 317,
+        "wordIndex": 60,
+        "word": "But",
+        "startSec": 21.072,
+        "endSec": 21.212,
+        "peakSec": 21.121,
+        "prevWordEndSec": 20.91,
+        "leadingGapSec": 0.16199999999999903
+      },
+      "s8_start": {
+        "id": "s8_start",
+        "charIndex": 331,
+        "wordIndex": 63,
+        "word": "To",
+        "startSec": 21.943,
+        "endSec": 22.059,
+        "peakSec": 21.983600000000003,
+        "prevWordEndSec": 21.85,
+        "leadingGapSec": 0.09299999999999997
+      },
+      "s8_latveria": {
+        "id": "s8_latveria",
+        "charIndex": 398,
+        "wordIndex": 77,
+        "word": "Latveria.",
+        "startSec": 25.949,
+        "endSec": 26.726,
+        "peakSec": 26.220950000000002,
+        "prevWordEndSec": 25.879,
+        "leadingGapSec": 0.07000000000000028
+      },
+      "s9_start": {
+        "id": "s9_start",
+        "charIndex": 408,
+        "wordIndex": 78,
+        "word": "Victor",
+        "startSec": 26.959,
+        "endSec": 27.284,
+        "peakSec": 27.07275,
+        "prevWordEndSec": 26.726,
+        "leadingGapSec": 0.23300000000000054
+      },
+      "s9_castle": {
+        "id": "s9_castle",
+        "charIndex": 442,
+        "wordIndex": 86,
+        "word": "castle.",
+        "startSec": 29.141,
+        "endSec": 29.652,
+        "peakSec": 29.31985,
+        "prevWordEndSec": 29.083,
+        "leadingGapSec": 0.05799999999999983
+      },
+      "s9_tent": {
+        "id": "s9_tent",
+        "charIndex": 467,
+        "wordIndex": 92,
+        "word": "freezing",
+        "startSec": 30.616,
+        "endSec": 31.068,
+        "peakSec": 30.7742,
+        "prevWordEndSec": 30.546,
+        "leadingGapSec": 0.07000000000000028
+      },
+      "s10_start": {
+        "id": "s10_start",
+        "charIndex": 482,
+        "wordIndex": 94,
+        "word": "His",
+        "startSec": 31.753,
+        "endSec": 31.904,
+        "peakSec": 31.80585,
+        "prevWordEndSec": 31.614,
+        "leadingGapSec": 0.13899999999999935
+      },
+      "s10_werner": {
+        "id": "s10_werner",
+        "charIndex": 494,
+        "wordIndex": 96,
+        "word": "Werner,",
+        "startSec": 32.566,
+        "endSec": 33.054,
+        "peakSec": 32.7368,
+        "prevWordEndSec": 32.45,
+        "leadingGapSec": 0.11599999999999966
+      },
+      "s10_box": {
+        "id": "s10_box",
+        "charIndex": 548,
+        "wordIndex": 106,
+        "word": "wooden",
+        "startSec": 35.376,
+        "endSec": 35.643,
+        "peakSec": 35.46945,
+        "prevWordEndSec": 35.318,
+        "leadingGapSec": 0.05799999999999983
+      },
+      "s11_start": {
+        "id": "s11_start",
+        "charIndex": 569,
+        "wordIndex": 109,
+        "word": "His",
+        "startSec": 36.734,
+        "endSec": 36.897,
+        "peakSec": 36.79105,
+        "prevWordEndSec": 36.537,
+        "leadingGapSec": 0.19700000000000273
+      },
+      "s11_cynthia": {
+        "id": "s11_cynthia",
+        "charIndex": 581,
+        "wordIndex": 111,
+        "word": "Cynthia,",
+        "startSec": 37.349,
+        "endSec": 37.93,
+        "peakSec": 37.55235,
+        "prevWordEndSec": 37.303,
+        "leadingGapSec": 0.045999999999999375
+      },
+      "s11_demon": {
+        "id": "s11_demon",
+        "charIndex": 638,
+        "wordIndex": 122,
+        "word": "demon,",
+        "startSec": 40.6,
+        "endSec": 41.041,
+        "peakSec": 40.75435,
+        "prevWordEndSec": 40.531,
+        "leadingGapSec": 0.06900000000000261
+      },
+      "s12_start": {
+        "id": "s12_start",
+        "charIndex": 645,
+        "wordIndex": 123,
+        "word": "and",
+        "startSec": 41.065,
+        "endSec": 41.192,
+        "peakSec": 41.109449999999995,
+        "prevWordEndSec": 41.041,
+        "leadingGapSec": 0.02400000000000091
+      },
+      "s12_hellfire": {
+        "id": "s12_hellfire",
+        "charIndex": 649,
+        "wordIndex": 124,
+        "word": "hellfire",
+        "startSec": 41.262,
+        "endSec": 41.784,
+        "peakSec": 41.4447,
+        "prevWordEndSec": 41.192,
+        "leadingGapSec": 0.07000000000000028
+      },
+      "s13_start": {
+        "id": "s13_start",
+        "charIndex": 701,
+        "wordIndex": 133,
+        "word": "Years",
+        "startSec": 44.454,
+        "endSec": 44.768,
+        "peakSec": 44.563900000000004,
+        "prevWordEndSec": 44.187,
+        "leadingGapSec": 0.267000000000003
+      },
+      "s13_machine": {
+        "id": "s13_machine",
+        "charIndex": 763,
+        "wordIndex": 143,
+        "word": "impossible",
+        "startSec": 47.914,
+        "endSec": 48.611,
+        "peakSec": 48.15795,
+        "prevWordEndSec": 47.868,
+        "leadingGapSec": 0.045999999999999375
+      },
+      "s14_start": {
+        "id": "s14_start",
+        "charIndex": 801,
+        "wordIndex": 149,
+        "word": "One",
+        "startSec": 50.329,
+        "endSec": 50.573,
+        "peakSec": 50.4144,
+        "prevWordEndSec": 50.132,
+        "leadingGapSec": 0.19700000000000273
+      },
+      "s14_c1": {
+        "id": "s14_c1",
+        "charIndex": 801,
+        "wordIndex": 149,
+        "word": "One",
+        "startSec": 50.329,
+        "endSec": 50.573,
+        "peakSec": 50.4144,
+        "prevWordEndSec": 50.132,
+        "leadingGapSec": 0.19700000000000273
+      },
+      "s14_c2": {
+        "id": "s14_c2",
+        "charIndex": 805,
+        "wordIndex": 150,
+        "word": "miscalculation",
+        "startSec": 50.631,
+        "endSec": 51.432,
+        "peakSec": 50.91135,
+        "prevWordEndSec": 50.573,
+        "leadingGapSec": 0.05799999999999983
+      },
+      "s14_c3": {
+        "id": "s14_c3",
+        "charIndex": 827,
+        "wordIndex": 153,
+        "word": "blueprint",
+        "startSec": 51.746,
+        "endSec": 52.256,
+        "peakSec": 51.9245,
+        "prevWordEndSec": 51.699,
+        "leadingGapSec": 0.04700000000000415
+      },
+      "s15_start": {
+        "id": "s15_start",
+        "charIndex": 837,
+        "wordIndex": 154,
+        "word": "blew",
+        "startSec": 52.326,
+        "endSec": 52.581,
+        "peakSec": 52.41525,
+        "prevWordEndSec": 52.256,
+        "leadingGapSec": 0.07000000000000028
+      },
+      "s15_blew": {
+        "id": "s15_blew",
+        "charIndex": 837,
+        "wordIndex": 154,
+        "word": "blew",
+        "startSec": 52.326,
+        "endSec": 52.581,
+        "peakSec": 52.41525,
+        "prevWordEndSec": 52.256,
+        "leadingGapSec": 0.07000000000000028
+      },
+      "s15_scarred": {
+        "id": "s15_scarred",
+        "charIndex": 857,
+        "wordIndex": 158,
+        "word": "scarred",
+        "startSec": 53.661,
+        "endSec": 54.068,
+        "peakSec": 53.80345,
+        "prevWordEndSec": 53.522,
+        "leadingGapSec": 0.1390000000000029
+      },
+      "s16_start": {
+        "id": "s16_start",
+        "charIndex": 875,
+        "wordIndex": 161,
+        "word": "and",
+        "startSec": 54.694,
+        "endSec": 54.834,
+        "peakSec": 54.743,
+        "prevWordEndSec": 54.671,
+        "leadingGapSec": 0.02300000000000324
+      },
+      "s16_expelled": {
+        "id": "s16_expelled",
+        "charIndex": 895,
+        "wordIndex": 165,
+        "word": "expelled.",
+        "startSec": 55.914,
+        "endSec": 56.645,
+        "peakSec": 56.169850000000004,
+        "prevWordEndSec": 55.855,
+        "leadingGapSec": 0.059000000000004604
+      },
+      "s17_start": {
+        "id": "s17_start",
+        "charIndex": 905,
+        "wordIndex": 166,
+        "word": "So",
+        "startSec": 56.877,
+        "endSec": 57.005,
+        "peakSec": 56.921800000000005,
+        "prevWordEndSec": 56.645,
+        "leadingGapSec": 0.23199999999999932
+      },
+      "s17_marched": {
+        "id": "s17_marched",
+        "charIndex": 911,
+        "wordIndex": 168,
+        "word": "marched",
+        "startSec": 57.237,
+        "endSec": 57.586,
+        "peakSec": 57.35915,
+        "prevWordEndSec": 57.144,
+        "leadingGapSec": 0.09300000000000352
+      },
+      "s18_start": {
+        "id": "s18_start",
+        "charIndex": 925,
+        "wordIndex": 170,
+        "word": "conquered",
+        "startSec": 58.12,
+        "endSec": 58.526,
+        "peakSec": 58.2621,
+        "prevWordEndSec": 57.957,
+        "leadingGapSec": 0.1629999999999967
+      },
+      "s18_doomstadt": {
+        "id": "s18_doomstadt",
+        "charIndex": 972,
+        "wordIndex": 177,
+        "word": "Doomstadt,",
+        "startSec": 60.825,
+        "endSec": 61.591,
+        "peakSec": 61.0931,
+        "prevWordEndSec": 60.732,
+        "leadingGapSec": 0.09300000000000352
+      },
+      "s19_start": {
+        "id": "s19_start",
+        "charIndex": 983,
+        "wordIndex": 178,
+        "word": "and",
+        "startSec": 61.626,
+        "endSec": 61.765,
+        "peakSec": 61.67465,
+        "prevWordEndSec": 61.591,
+        "leadingGapSec": 0.03499999999999659
+      },
+      "s19_king": {
+        "id": "s19_king",
+        "charIndex": 1043,
+        "wordIndex": 188,
+        "word": "terrifying",
+        "startSec": 64.761,
+        "endSec": 65.457,
+        "peakSec": 65.0046,
+        "prevWordEndSec": 64.702,
+        "leadingGapSec": 0.0589999999999975
+      }
+    },
+    "silenceCapReport": {
+      "sampleRate": 48000,
+      "originalSamples": 3176490,
+      "cappedSamples": 3176490,
+      "originalDurationSec": 66.1769,
+      "cappedDurationSec": 66.1769,
+      "totalTrimmedSamples": 0,
+      "totalTrimmedMs": 0,
+      "edits": []
+    }
+  },
+  "props": {
+    "brass_headset": {
+      "assetPath": "episodes/vertical-slice/assets/brass_headset.png",
+      "publicPath": "assets/brass_headset.png",
+      "widthMeters": 0.84,
+      "heightMeters": 0.84,
+      "sourceMode": "existing"
+    },
+    "iron_throne": {
+      "assetPath": "assets/props/iron_throne.png",
+      "publicPath": "assets/props/iron_throne.png",
+      "widthMeters": 1.75,
+      "heightMeters": 2.15,
+      "sourceMode": "programmatic_fallback"
+    },
+    "iron_robots": {
+      "assetPath": "assets/props/iron_robots.png",
+      "publicPath": "assets/props/iron_robots.png",
+      "widthMeters": 1.65,
+      "heightMeters": 1.45,
+      "sourceMode": "programmatic_fallback"
+    },
+    "kingdom_crown_banner": {
+      "assetPath": "assets/props/kingdom_crown_banner.png",
+      "publicPath": "assets/props/kingdom_crown_banner.png",
+      "widthMeters": 1.15,
+      "heightMeters": 1.45,
+      "sourceMode": "programmatic_fallback"
+    },
+    "freezing_tent": {
+      "assetPath": "assets/props/freezing_tent.png",
+      "publicPath": "assets/props/freezing_tent.png",
+      "widthMeters": 1.65,
+      "heightMeters": 1.35,
+      "sourceMode": "programmatic_fallback"
+    },
+    "stone_castle": {
+      "assetPath": "assets/props/stone_castle.png",
+      "publicPath": "assets/props/stone_castle.png",
+      "widthMeters": 1.85,
+      "heightMeters": 1.65,
+      "sourceMode": "programmatic_fallback"
+    },
+    "wooden_medicine_box": {
+      "assetPath": "assets/props/wooden_medicine_box.png",
+      "publicPath": "assets/props/wooden_medicine_box.png",
+      "widthMeters": 0.68,
+      "heightMeters": 0.56,
+      "sourceMode": "programmatic_fallback"
+    },
+    "crimson_demon_sigil": {
+      "assetPath": "assets/props/crimson_demon_sigil.png",
+      "publicPath": "assets/props/crimson_demon_sigil.png",
+      "widthMeters": 1.45,
+      "heightMeters": 1.45,
+      "sourceMode": "programmatic_fallback"
+    },
+    "doomstadt_banner": {
+      "assetPath": "assets/props/doomstadt_banner.png",
+      "publicPath": "assets/props/doomstadt_banner.png",
+      "widthMeters": 1.15,
+      "heightMeters": 1.45,
+      "sourceMode": "programmatic_fallback"
+    }
+  },
+  "cast": {
+    "doom": {
+      "id": "doom",
+      "displayName": "doctor doom",
+      "powerColorHex": "#38F288",
+      "variants": {
+        "armored_doom": {
+          "scale": 1.06,
+          "palette": {
+            "skin": "#EAB08A",
+            "hair": "#221A17",
+            "primary": "#236841",
+            "secondary": "#93A2B2",
+            "trousers": "#2D3844",
+            "shoes": "#1D242C",
+            "accent": "#E2B448"
+          },
+          "outfitStyle": "armored_cloak",
+          "hairStyle": "hooded_cloak",
+          "steelMask": true,
+          "scarOverlay": "severe",
+          "sootOverlay": false
+        },
+        "unmasked_scarred": {
+          "scale": 1.04,
+          "palette": {
+            "skin": "#EAB08A",
+            "hair": "#241B18",
+            "primary": "#236841",
+            "secondary": "#93A2B2",
+            "trousers": "#2D3844",
+            "shoes": "#1D242C",
+            "accent": "#E2B448"
+          },
+          "outfitStyle": "armored_cloak",
+          "hairStyle": "victor_swept",
+          "steelMask": false,
+          "scarOverlay": "severe",
+          "sootOverlay": false
+        },
+        "healed_fantasy": {
+          "scale": 1.04,
+          "palette": {
+            "skin": "#F2BE96",
+            "hair": "#281E1A",
+            "primary": "#236841",
+            "secondary": "#93A2B2",
+            "trousers": "#2D3844",
+            "shoes": "#1D242C",
+            "accent": "#E2B448"
+          },
+          "outfitStyle": "armored_cloak",
+          "hairStyle": "victor_swept",
+          "steelMask": false,
+          "scarOverlay": "none",
+          "sootOverlay": false
+        },
+        "boy_victor": {
+          "scale": 0.78,
+          "palette": {
+            "skin": "#F1BA92",
+            "hair": "#2D211B",
+            "primary": "#3B5240",
+            "secondary": "#6B7D8C",
+            "trousers": "#353C46",
+            "shoes": "#22262C"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "victor_swept",
+          "steelMask": false,
+          "scarOverlay": "none",
+          "sootOverlay": false
+        },
+        "student": {
+          "scale": 1,
+          "palette": {
+            "skin": "#F1BA92",
+            "hair": "#2D211B",
+            "primary": "#4B6349",
+            "secondary": "#6D8594",
+            "trousers": "#37424F",
+            "shoes": "#242930"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "victor_swept",
+          "steelMask": false,
+          "scarOverlay": "none",
+          "sootOverlay": false
+        },
+        "singed_scarred": {
+          "scale": 1,
+          "palette": {
+            "skin": "#EAB08A",
+            "hair": "#221A17",
+            "primary": "#3F523E",
+            "secondary": "#5D707B",
+            "trousers": "#323B46",
+            "shoes": "#20242A"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "singed_tousled",
+          "steelMask": false,
+          "scarOverlay": "severe",
+          "sootOverlay": true
+        }
+      }
+    },
+    "werner": {
+      "id": "werner",
+      "displayName": "werner",
+      "variants": {
+        "healer": {
+          "scale": 1.04,
+          "palette": {
+            "skin": "#EEBA95",
+            "hair": "#5A4636",
+            "primary": "#6E513A",
+            "secondary": "#DFD2BC",
+            "trousers": "#3D352E",
+            "shoes": "#26201B",
+            "accent": "#B88A44"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "reed_parted",
+          "steelMask": false,
+          "scarOverlay": "none",
+          "sootOverlay": false
+        }
+      }
+    },
+    "cynthia": {
+      "id": "cynthia",
+      "displayName": "cynthia",
+      "variants": {
+        "mystic": {
+          "scale": 0.98,
+          "palette": {
+            "skin": "#F0BC98",
+            "hair": "#21191D",
+            "primary": "#5A223A",
+            "secondary": "#2D1A2B",
+            "trousers": "#241B29",
+            "shoes": "#1A131E",
+            "accent": "#D63838"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "long_wavy",
+          "steelMask": false,
+          "scarOverlay": "none",
+          "sootOverlay": false
+        }
+      }
+    }
+  },
+  "worldStateLedger": [
+    {
+      "shotId": "S1",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "presentActors": [],
+      "characters": {},
+      "activeProps": [
+        "iron_throne"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S2",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S3",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S4",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S5",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S6",
+      "timeOfDay": "timeless",
+      "activeSetId": "mind_space",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner"
+      ],
+      "persistentFlags": [
+        "healed"
+      ]
+    },
+    {
+      "shotId": "S7",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change"
+      ]
+    },
+    {
+      "shotId": "S8",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "presentActors": [],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback"
+      ]
+    },
+    {
+      "shotId": "S9",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback"
+      ]
+    },
+    {
+      "shotId": "S10",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "presentActors": [
+        "doom",
+        "werner"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback"
+      ]
+    },
+    {
+      "shotId": "S11",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "presentActors": [
+        "doom",
+        "cynthia"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback"
+      ]
+    },
+    {
+      "shotId": "S12",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "presentActors": [
+        "doom",
+        "cynthia"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback"
+      ]
+    },
+    {
+      "shotId": "S13",
+      "timeOfDay": "day",
+      "activeSetId": "university_dorm_lab",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback",
+        "time_skip"
+      ]
+    },
+    {
+      "shotId": "S14",
+      "timeOfDay": "day",
+      "activeSetId": "university_dorm_lab",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "armored_doom",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback",
+        "time_skip"
+      ]
+    },
+    {
+      "shotId": "S15",
+      "timeOfDay": "night",
+      "activeSetId": "university_dorm_lab",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "singed_scarred",
+          "injuries": [
+            "lab_explosion_face_scar"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback",
+        "time_skip",
+        "doom:lab_explosion_face_scar"
+      ]
+    },
+    {
+      "shotId": "S16",
+      "timeOfDay": "night",
+      "activeSetId": "university_dorm_lab",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "singed_scarred",
+          "injuries": [
+            "lab_explosion_face_scar"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback",
+        "time_skip",
+        "doom:lab_explosion_face_scar"
+      ]
+    },
+    {
+      "shotId": "S17",
+      "timeOfDay": "dusk",
+      "activeSetId": "street_exterior",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "singed_scarred",
+          "injuries": [
+            "lab_explosion_face_scar"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback",
+        "time_skip",
+        "doom:lab_explosion_face_scar"
+      ]
+    },
+    {
+      "shotId": "S18",
+      "timeOfDay": "night",
+      "activeSetId": "street_exterior",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "singed_scarred",
+          "injuries": [
+            "lab_explosion_face_scar"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil",
+        "doomstadt_banner"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback",
+        "time_skip",
+        "doom:lab_explosion_face_scar"
+      ]
+    },
+    {
+      "shotId": "S19",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "presentActors": [
+        "doom"
+      ],
+      "characters": {
+        "doom": {
+          "variant": "singed_scarred",
+          "injuries": [
+            "lab_explosion_face_scar"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        },
+        "werner": {
+          "variant": "healer",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "wooden_medicine_box"
+          ]
+        },
+        "cynthia": {
+          "variant": "mystic",
+          "injuries": [],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "iron_throne",
+        "iron_robots",
+        "kingdom_crown_banner",
+        "freezing_tent",
+        "stone_castle",
+        "wooden_medicine_box",
+        "crimson_demon_sigil",
+        "doomstadt_banner"
+      ],
+      "persistentFlags": [
+        "healed",
+        "costume_change",
+        "flashback",
+        "time_skip",
+        "doom:lab_explosion_face_scar"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "archetype": "T1",
+      "spokenClause": "High above a fractured world sits an iron throne.",
+      "startAnchorId": "s1_start",
+      "cutRule": "EXACT",
+      "transitionIn": "hard_cut",
+      "startFrame": 0,
+      "endFrame": 98,
+      "durationFrames": 98,
+      "startSec": 0,
+      "endSec": 3.2666666666666666,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "throne_chamber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141922",
+          "#0B0F16"
+        ],
+        "wallTintHex": "#2F3842",
+        "ambientIntensity": 0.78,
+        "keyLightHex": "#B6D4E8",
+        "keyLightIntensity": 1.18,
+        "keyLightPos": [
+          2.4,
+          5.8,
+          4.6
+        ],
+        "lampIntensity": 1.2,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [
+          "council_table",
+          "wall_map"
+        ],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.08,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [],
+      "shotProps": [
+        {
+          "id": "S1_iron_throne",
+          "propId": "iron_throne",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            1.15,
+            -0.75
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#BFD8F5",
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s1_throne",
+              "triggerFrame": 68,
+              "localFrame": 68,
+              "durationFrames": 13
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S1",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "presentActors": [],
+        "characters": {},
+        "activeProps": [
+          "iron_throne"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "stage_office_council"
+        ],
+        "requiredProps": [
+          "iron_throne"
+        ],
+        "requiredAction": "Establish the dark jagged iron throne high in Doom’s throne chamber.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S2",
+      "archetype": "T3",
+      "spokenClause": "On it sits a man in a green cloak and a cold steel mask. His name is Doctor Doom.",
+      "startAnchorId": "s2_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 98,
+      "endFrame": 273,
+      "durationFrames": 175,
+      "startSec": 3.2666666666666666,
+      "endSec": 9.1,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "throne_chamber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141922",
+          "#0B0F16"
+        ],
+        "wallTintHex": "#2F3842",
+        "ambientIntensity": 0.78,
+        "keyLightHex": "#B6D4E8",
+        "keyLightIntensity": 1.18,
+        "keyLightPos": [
+          2.4,
+          5.8,
+          4.6
+        ],
+        "lampIntensity": 1.2,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [
+          "council_table",
+          "wall_map"
+        ],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "table_two_shot",
+      "camera": {
+        "pos": [
+          0,
+          1.66,
+          5.35
+        ],
+        "lookAt": [
+          0,
+          1.24,
+          -0.1
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "armored_doom",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0.08,
+            -0.25
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "cross",
+            "armR": "cross",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s2_doom",
+              "triggerFrame": 237,
+              "localFrame": 139,
+              "patchPose": {
+                "armL": "rest",
+                "armR": "raised",
+                "headTiltDeg": -3
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S2_iron_throne",
+          "propId": "iron_throne",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            1.15,
+            -0.78
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#B6D4F2",
+          "behaviors": []
+        }
+      ],
+      "vfx": [],
+      "overlay": {
+        "kind": "intro_callout",
+        "targetActorId": "doom",
+        "text": "doctor doom",
+        "side": "left",
+        "inkHex": "#FFFFFF",
+        "triggerFrame": 236,
+        "localTriggerFrame": 138
+      },
+      "worldStateAfter": {
+        "shotId": "S2",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_armored_doom"
+        ],
+        "requiredProps": [
+          "iron_throne",
+          "callout_doctor_doom"
+        ],
+        "requiredAction": "Reveal armored Doctor Doom in green cloak and cold steel mask with doctor doom callout.",
+        "forbiddenDetails": [
+          "black_callout_ink"
+        ]
+      }
+    },
+    {
+      "id": "S3",
+      "archetype": "T1",
+      "spokenClause": "He commands armies of iron robots,",
+      "startAnchorId": "s3_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 273,
+      "endFrame": 344,
+      "durationFrames": 71,
+      "startSec": 9.1,
+      "endSec": 11.466666666666667,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "throne_chamber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141922",
+          "#0B0F16"
+        ],
+        "wallTintHex": "#2F3842",
+        "ambientIntensity": 0.78,
+        "keyLightHex": "#B6D4E8",
+        "keyLightIntensity": 1.18,
+        "keyLightPos": [
+          2.4,
+          5.8,
+          4.6
+        ],
+        "lampIntensity": 1.2,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [
+          "council_table",
+          "wall_map"
+        ],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "armored_doom",
+          "slot": "actor_left",
+          "pos": [
+            -1.25,
+            0,
+            -0.25
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "rest",
+            "armR": "point",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S3_iron_robots",
+          "propId": "iron_robots",
+          "slot": "actor_right",
+          "pos": [
+            1.35,
+            0.88,
+            -0.15
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": false,
+          "rimGlow": true,
+          "rimColorHex": "#50FF9E",
+          "behaviors": [
+            {
+              "type": "appear",
+              "triggerAnchorId": "s3_robots",
+              "triggerFrame": 314,
+              "localFrame": 41,
+              "durationFrames": 7
+            },
+            {
+              "type": "glint",
+              "triggerAnchorId": "s3_robots",
+              "triggerFrame": 319,
+              "localFrame": 46,
+              "durationFrames": 11
+            }
+          ]
+        },
+        {
+          "id": "S3_iron_throne_bg",
+          "propId": "iron_throne",
+          "slot": "wall_focus",
+          "pos": [
+            -1.45,
+            1.12,
+            -1.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.9,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#9EBCD8",
+          "behaviors": []
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S3",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_armored_doom"
+        ],
+        "requiredProps": [
+          "iron_robots",
+          "iron_throne"
+        ],
+        "requiredAction": "Doctor Doom commands armies of metallic iron robots.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S4",
+      "archetype": "T2",
+      "spokenClause": "bends ancient magic,",
+      "startAnchorId": "s4_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 344,
+      "endFrame": 390,
+      "durationFrames": 46,
+      "startSec": 11.466666666666667,
+      "endSec": 13,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "throne_chamber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141922",
+          "#0B0F16"
+        ],
+        "wallTintHex": "#2F3842",
+        "ambientIntensity": 0.78,
+        "keyLightHex": "#B6D4E8",
+        "keyLightIntensity": 1.18,
+        "keyLightPos": [
+          2.4,
+          5.8,
+          4.6
+        ],
+        "lampIntensity": 1.2,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [
+          "council_table",
+          "wall_map"
+        ],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "table_two_shot",
+      "camera": {
+        "pos": [
+          0,
+          1.66,
+          5.35
+        ],
+        "lookAt": [
+          0,
+          1.24,
+          -0.1
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "axial_punch",
+        "amount": 0.05,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchTriggerAnchorId": "s4_magic",
+        "punchScale": 1.12,
+        "shakeDurationFrames": 14,
+        "punchLocalFrame": 17
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "armored_doom",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "magic_palm",
+            "armR": "magic_palm",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [],
+      "vfx": [
+        {
+          "id": "S4_emerald_flare",
+          "preset": "emerald_flare",
+          "triggerAnchorId": "s4_magic",
+          "triggerFrame": 361,
+          "localFrame": 17,
+          "durationFrames": 29,
+          "colorHex": "#38F288",
+          "pos": [
+            0.55,
+            1.15,
+            0.25
+          ],
+          "scale": 1.15
+        },
+        {
+          "id": "S4_lightning_arc",
+          "preset": "lightning_arc",
+          "triggerAnchorId": "s4_magic",
+          "triggerFrame": 362,
+          "localFrame": 18,
+          "durationFrames": 23,
+          "colorHex": "#38F288",
+          "pos": [
+            0,
+            1.22,
+            0.28
+          ],
+          "scale": 1.1
+        }
+      ],
+      "worldStateAfter": {
+        "shotId": "S4",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_armored_doom"
+        ],
+        "requiredProps": [
+          "emerald_flare",
+          "lightning_arc"
+        ],
+        "requiredAction": "Doctor Doom bends ancient emerald magic from his gauntleted palms.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "archetype": "T1",
+      "spokenClause": "and rules an entire kingdom without mercy.",
+      "startAnchorId": "s5_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 390,
+      "endFrame": 476,
+      "durationFrames": 86,
+      "startSec": 13,
+      "endSec": 15.866666666666667,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "throne_chamber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141922",
+          "#0B0F16"
+        ],
+        "wallTintHex": "#2F3842",
+        "ambientIntensity": 0.78,
+        "keyLightHex": "#B6D4E8",
+        "keyLightIntensity": 1.18,
+        "keyLightPos": [
+          2.4,
+          5.8,
+          4.6
+        ],
+        "lampIntensity": 1.2,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [
+          "council_table",
+          "wall_map"
+        ],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "armored_doom",
+          "slot": "actor_left",
+          "pos": [
+            -1.25,
+            0,
+            -0.25
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "rest",
+            "armR": "point_up",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S5_kingdom_banner",
+          "propId": "kingdom_crown_banner",
+          "slot": "wall_focus",
+          "pos": [
+            1.15,
+            1.75,
+            -0.85
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": false,
+          "rimGlow": true,
+          "rimColorHex": "#FFE08A",
+          "behaviors": [
+            {
+              "type": "appear",
+              "triggerAnchorId": "s5_kingdom",
+              "triggerFrame": 432,
+              "localFrame": 42,
+              "durationFrames": 7
+            },
+            {
+              "type": "glint",
+              "triggerAnchorId": "s5_kingdom",
+              "triggerFrame": 438,
+              "localFrame": 48,
+              "durationFrames": 11
+            }
+          ]
+        },
+        {
+          "id": "S5_iron_throne",
+          "propId": "iron_throne",
+          "slot": "actor_left",
+          "pos": [
+            -1.4,
+            1.12,
+            -1.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.9,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#A6C4E0",
+          "behaviors": []
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S5",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner"
+        ],
+        "persistentFlags": []
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_armored_doom"
+        ],
+        "requiredProps": [
+          "kingdom_crown_banner",
+          "iron_throne"
+        ],
+        "requiredAction": "Doctor Doom points up toward the royal kingdom crown banner he rules without mercy.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S6",
+      "archetype": "T5",
+      "spokenClause": "With a single snap of his fingers, he could erase the hideous scar beneath that mask.",
+      "startAnchorId": "s6_start",
+      "cutRule": "CUT_LEAD",
+      "transitionIn": "dissolve_6f",
+      "startFrame": 476,
+      "endFrame": 632,
+      "durationFrames": 156,
+      "startSec": 15.866666666666667,
+      "endSec": 21.066666666666666,
+      "setId": "mind_space",
+      "setKind": "procedural_r3f",
+      "stateName": "lavender_dream",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#DFD2F2",
+          "#C5B3E6"
+        ],
+        "wallTintHex": "#D6C9EC",
+        "ambientIntensity": 1.35,
+        "keyLightHex": "#FFF6FF",
+        "keyLightIntensity": 1.5,
+        "keyLightPos": [
+          2.5,
+          6,
+          4.5
+        ],
+        "lampIntensity": 0.4,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.14,
+        "visibleGroups": [
+          "memory_rings",
+          "dream_clouds"
+        ],
+        "hiddenGroups": [],
+        "weather": "dust_motes",
+        "ambienceMood": "mind_drone"
+      },
+      "cameraPresetName": "mcu_mind",
+      "camera": {
+        "pos": [
+          0,
+          1.5,
+          4.65
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_center",
+          "floor_front",
+          "wall_focus",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "unmasked_scarred",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "sad",
+            "mouth": "frown",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s6_snap",
+              "triggerFrame": 504,
+              "localFrame": 28,
+              "patchPose": {
+                "eyes": "normal",
+                "brows": "raised",
+                "armR": "magic_palm"
+              }
+            },
+            {
+              "triggerAnchorId": "s6_erase",
+              "triggerFrame": 550,
+              "localFrame": 74,
+              "patchPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "smile",
+                "armL": "rest",
+                "armR": "rest"
+              },
+              "swapVariant": "healed_fantasy"
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [
+        {
+          "id": "S6_snap_flare",
+          "preset": "emerald_flare",
+          "triggerAnchorId": "s6_snap",
+          "triggerFrame": 504,
+          "localFrame": 28,
+          "durationFrames": 13,
+          "colorHex": "#B98CFF",
+          "pos": [
+            0.48,
+            1.25,
+            0.25
+          ],
+          "scale": 0.9
+        },
+        {
+          "id": "S6_heal_flash_1f",
+          "preset": "flash_1f",
+          "triggerAnchorId": "s6_erase",
+          "triggerFrame": 549,
+          "localFrame": 73,
+          "durationFrames": 1,
+          "colorHex": "#FFFFFF",
+          "pos": [
+            0,
+            1.15,
+            0
+          ],
+          "scale": 1
+        }
+      ],
+      "worldStateAfter": {
+        "shotId": "S6",
+        "timeOfDay": "timeless",
+        "activeSetId": "mind_space",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner"
+        ],
+        "persistentFlags": [
+          "healed"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_healed_fantasy"
+        ],
+        "requiredProps": [
+          "memory_rings",
+          "emerald_flare"
+        ],
+        "requiredAction": "Pastel dream dissolve where Doom snaps his fingers and 1-frame flashes his scar healed.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S7",
+      "archetype": "T2",
+      "spokenClause": "But he won't.",
+      "startAnchorId": "s7_start",
+      "cutRule": "EXACT",
+      "transitionIn": "hard_cut",
+      "startFrame": 632,
+      "endFrame": 656,
+      "durationFrames": 24,
+      "startSec": 21.066666666666666,
+      "endSec": 21.866666666666667,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "throne_chamber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141922",
+          "#0B0F16"
+        ],
+        "wallTintHex": "#2F3842",
+        "ambientIntensity": 0.78,
+        "keyLightHex": "#B6D4E8",
+        "keyLightIntensity": 1.18,
+        "keyLightPos": [
+          2.4,
+          5.8,
+          4.6
+        ],
+        "lampIntensity": 1.2,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [
+          "council_table",
+          "wall_map"
+        ],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "desk_focus",
+      "camera": {
+        "pos": [
+          0.1,
+          1.64,
+          4.55
+        ],
+        "lookAt": [
+          0.05,
+          1.2,
+          0.15
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "desk_surface",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "static",
+        "amount": 0,
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "armored_doom",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0.08,
+            -0.15
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "cross",
+            "armR": "cross",
+            "headTiltDeg": -3,
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S7_iron_throne",
+          "propId": "iron_throne",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            1.15,
+            -0.78
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#9AB8D6",
+          "behaviors": []
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S7",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_armored_doom"
+        ],
+        "requiredProps": [
+          "iron_throne"
+        ],
+        "requiredAction": "Cold hard-cut rug-pull back to steel-masked Doom with 0f music hard-drop silence.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S8",
+      "archetype": "T1",
+      "spokenClause": "To understand why, you have to go back to a snowy mountain camp in Latveria.",
+      "startAnchorId": "s8_start",
+      "cutRule": "CUT_PRELAP",
+      "transitionIn": "hard_cut",
+      "startFrame": 656,
+      "endFrame": 807,
+      "durationFrames": 151,
+      "startSec": 21.866666666666667,
+      "endSec": 26.9,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "snow_mountain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1F2D42",
+          "#3A4F6B"
+        ],
+        "wallTintHex": "#CAD8E6",
+        "ambientIntensity": 0.92,
+        "keyLightHex": "#DCEBFF",
+        "keyLightIntensity": 1.32,
+        "keyLightPos": [
+          -3.2,
+          6.6,
+          4.8
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [
+          "trail_arch"
+        ],
+        "weather": "snow",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "wide_ridge",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          -0.3
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "dolly",
+        "amount": 0.05,
+        "dollyDelta": [
+          0.35,
+          0.02,
+          -0.35
+        ],
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [],
+      "shotProps": [
+        {
+          "id": "S8_freezing_tent",
+          "propId": "freezing_tent",
+          "slot": "floor_front",
+          "pos": [
+            0.45,
+            0.72,
+            0.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "initiallyVisible": true,
+          "emissiveHex": "#FFAE52",
+          "rimGlow": true,
+          "rimColorHex": "#FFAE52",
+          "behaviors": []
+        }
+      ],
+      "vfx": [],
+      "overlay": {
+        "kind": "diegetic_sign",
+        "style": "street_sign",
+        "title": "LATVERIA",
+        "subtitle": "SNOWY MOUNTAIN CAMP",
+        "position": "top_left",
+        "triggerFrame": 778,
+        "localTriggerFrame": 122
+      },
+      "worldStateAfter": {
+        "shotId": "S8",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "presentActors": [],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "office_council",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "stage_outdoor_terrain"
+        ],
+        "requiredProps": [
+          "freezing_tent",
+          "diegetic_sign_latveria",
+          "snow"
+        ],
+        "requiredAction": "Establish snowy Latverian mountain camp with LATVERIA diegetic sign.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S9",
+      "archetype": "T1",
+      "spokenClause": "Victor von Doom was not born in a castle. He was born in a freezing tent.",
+      "startAnchorId": "s9_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 807,
+      "endFrame": 951,
+      "durationFrames": 144,
+      "startSec": 26.9,
+      "endSec": 31.7,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "snow_mountain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1F2D42",
+          "#3A4F6B"
+        ],
+        "wallTintHex": "#CAD8E6",
+        "ambientIntensity": 0.92,
+        "keyLightHex": "#DCEBFF",
+        "keyLightIntensity": 1.32,
+        "keyLightPos": [
+          -3.2,
+          6.6,
+          4.8
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [
+          "trail_arch"
+        ],
+        "weather": "snow",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "wide_ridge",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          -0.3
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.05,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "boy_victor",
+          "slot": "actor_left",
+          "pos": [
+            -1.4,
+            0,
+            0.15
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "worried",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "point_up",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s9_tent",
+              "triggerFrame": 918,
+              "localFrame": 111,
+              "patchPose": {
+                "brows": "sad",
+                "mouth": "frown",
+                "armL": "cross",
+                "armR": "cross",
+                "lookTarget": "prop"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S9_stone_castle",
+          "propId": "stone_castle",
+          "slot": "wall_focus",
+          "pos": [
+            -1.15,
+            1.92,
+            -1.65
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.92,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#C8DEFF",
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s9_castle",
+              "triggerFrame": 874,
+              "localFrame": 67,
+              "durationFrames": 11
+            }
+          ]
+        },
+        {
+          "id": "S9_freezing_tent",
+          "propId": "freezing_tent",
+          "slot": "floor_front",
+          "pos": [
+            1.05,
+            0.72,
+            0.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "initiallyVisible": false,
+          "emissiveHex": "#FFAF54",
+          "rimGlow": true,
+          "rimColorHex": "#FFAF54",
+          "behaviors": [
+            {
+              "type": "appear",
+              "triggerAnchorId": "s9_tent",
+              "triggerFrame": 918,
+              "localFrame": 111,
+              "durationFrames": 7
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S9",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_boy_victor"
+        ],
+        "requiredProps": [
+          "stone_castle",
+          "freezing_tent"
+        ],
+        "requiredAction": "Contrast distant stone castle with the freezing tent and campfire where Victor was born.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S10",
+      "archetype": "T3",
+      "spokenClause": "His father, Werner, was a gentle healer who carried nothing but a wooden medicine box.",
+      "startAnchorId": "s10_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 951,
+      "endFrame": 1100,
+      "durationFrames": 149,
+      "startSec": 31.7,
+      "endSec": 36.666666666666664,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "snow_mountain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1F2D42",
+          "#3A4F6B"
+        ],
+        "wallTintHex": "#CAD8E6",
+        "ambientIntensity": 0.92,
+        "keyLightHex": "#DCEBFF",
+        "keyLightIntensity": 1.32,
+        "keyLightPos": [
+          -3.2,
+          6.6,
+          4.8
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [
+          "trail_arch"
+        ],
+        "weather": "snow",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "ridge_two_shot",
+      "camera": {
+        "pos": [
+          0,
+          1.66,
+          5.55
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "floor_front",
+          "desk_surface",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.05,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "werner",
+          "variant": "healer",
+          "slot": "actor_center",
+          "pos": [
+            -0.25,
+            0,
+            0.15
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "smile",
+            "armL": "rest",
+            "armR": "hold_box",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "walkOnEntry": {
+            "fromPos": [
+              -1.4,
+              0,
+              0.15
+            ],
+            "toPos": [
+              -0.25,
+              0,
+              0.15
+            ],
+            "durationFrames": 35
+          },
+          "actions": []
+        },
+        {
+          "characterId": "doom",
+          "variant": "boy_victor",
+          "slot": "actor_right",
+          "pos": [
+            1.4,
+            0,
+            0.15
+          ],
+          "facing": "left",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "smile",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "left"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S10_medicine_box",
+          "propId": "wooden_medicine_box",
+          "slot": "hand_prop_R",
+          "attachActorId": "werner",
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#FFE4B0",
+          "behaviors": [
+            {
+              "type": "glint",
+              "triggerAnchorId": "s10_box",
+              "triggerFrame": 1061,
+              "localFrame": 110,
+              "durationFrames": 11
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "overlay": {
+        "kind": "intro_callout",
+        "targetActorId": "werner",
+        "text": "werner",
+        "side": "left",
+        "inkHex": "#FFFFFF",
+        "triggerFrame": 976,
+        "localTriggerFrame": 25
+      },
+      "worldStateAfter": {
+        "shotId": "S10",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "presentActors": [
+          "doom",
+          "werner"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "werner_healer",
+          "doom_boy_victor"
+        ],
+        "requiredProps": [
+          "wooden_medicine_box",
+          "callout_werner"
+        ],
+        "requiredAction": "Werner walk-hops into camp carrying a wooden medicine box with werner callout.",
+        "forbiddenDetails": [
+          "black_callout_ink"
+        ]
+      }
+    },
+    {
+      "id": "S11",
+      "archetype": "T3",
+      "spokenClause": "His mother, Cynthia, was not gentle—she struck a dark bargain with a demon,",
+      "startAnchorId": "s11_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1100,
+      "endFrame": 1231,
+      "durationFrames": 131,
+      "startSec": 36.666666666666664,
+      "endSec": 41.03333333333333,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "snow_mountain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1F2D42",
+          "#3A4F6B"
+        ],
+        "wallTintHex": "#CAD8E6",
+        "ambientIntensity": 0.92,
+        "keyLightHex": "#DCEBFF",
+        "keyLightIntensity": 1.32,
+        "keyLightPos": [
+          -3.2,
+          6.6,
+          4.8
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [
+          "trail_arch"
+        ],
+        "weather": "snow",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "ridge_two_shot",
+      "camera": {
+        "pos": [
+          0,
+          1.66,
+          5.55
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "floor_front",
+          "desk_surface",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "cynthia",
+          "variant": "mystic",
+          "slot": "actor_center",
+          "pos": [
+            -0.35,
+            0,
+            0.1
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s11_demon",
+              "triggerFrame": 1218,
+              "localFrame": 118,
+              "patchPose": {
+                "mouth": "gritted",
+                "armL": "raised",
+                "armR": "raised",
+                "lookTarget": "prop"
+              }
+            }
+          ]
+        },
+        {
+          "characterId": "doom",
+          "variant": "boy_victor",
+          "slot": "actor_right",
+          "pos": [
+            1.4,
+            0,
+            0.15
+          ],
+          "facing": "left",
+          "initialPose": {
+            "eyes": "wide",
+            "brows": "worried",
+            "mouth": "frown",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "left"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S11_demon_sigil",
+          "propId": "crimson_demon_sigil",
+          "slot": "wall_focus",
+          "pos": [
+            0.65,
+            2.02,
+            -1.05
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1,
+          "initiallyVisible": false,
+          "emissiveHex": "#FF453A",
+          "rimGlow": true,
+          "rimColorHex": "#FF453A",
+          "behaviors": [
+            {
+              "type": "appear",
+              "triggerAnchorId": "s11_demon",
+              "triggerFrame": 1218,
+              "localFrame": 118,
+              "durationFrames": 7
+            },
+            {
+              "type": "levitate",
+              "triggerAnchorId": "s11_demon",
+              "triggerFrame": 1222,
+              "localFrame": 122,
+              "durationFrames": 27
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "id": "S11_crimson_flare",
+          "preset": "emerald_flare",
+          "triggerAnchorId": "s11_demon",
+          "triggerFrame": 1218,
+          "localFrame": 118,
+          "durationFrames": 27,
+          "colorHex": "#FF453A",
+          "pos": [
+            0.65,
+            2.02,
+            -0.85
+          ],
+          "scale": 1.15
+        }
+      ],
+      "overlay": {
+        "kind": "intro_callout",
+        "targetActorId": "cynthia",
+        "text": "cynthia",
+        "side": "left",
+        "inkHex": "#FFFFFF",
+        "triggerFrame": 1119,
+        "localTriggerFrame": 19
+      },
+      "worldStateAfter": {
+        "shotId": "S11",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "presentActors": [
+          "doom",
+          "cynthia"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "cynthia_mystic",
+          "doom_boy_victor"
+        ],
+        "requiredProps": [
+          "crimson_demon_sigil",
+          "callout_cynthia"
+        ],
+        "requiredAction": "Introduce Cynthia with callout and summon glowing crimson demon sigil.",
+        "forbiddenDetails": [
+          "black_callout_ink"
+        ]
+      }
+    },
+    {
+      "id": "S12",
+      "archetype": "T6",
+      "spokenClause": "and hellfire took her soul before Victor could stop it.",
+      "startAnchorId": "s12_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1231,
+      "endFrame": 1332,
+      "durationFrames": 101,
+      "startSec": 41.03333333333333,
+      "endSec": 44.4,
+      "setId": "outdoor_terrain",
+      "setKind": "procedural_r3f",
+      "stateName": "snow_mountain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1F2D42",
+          "#3A4F6B"
+        ],
+        "wallTintHex": "#CAD8E6",
+        "ambientIntensity": 0.92,
+        "keyLightHex": "#DCEBFF",
+        "keyLightIntensity": 1.32,
+        "keyLightPos": [
+          -3.2,
+          6.6,
+          4.8
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "cliff_rocks",
+          "coastal_vista"
+        ],
+        "hiddenGroups": [
+          "trail_arch"
+        ],
+        "weather": "snow",
+        "ambienceMood": "outdoor_breeze"
+      },
+      "cameraPresetName": "wide_ridge",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          -0.3
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "shake",
+        "amount": 0.06,
+        "easing": "dampedShake",
+        "shakeTriggerAnchorId": "s12_hellfire",
+        "shakeDurationMs": 520,
+        "shakeIntensity": 0.25,
+        "punchScale": 1.14,
+        "shakeLocalFrame": 7,
+        "shakeDurationFrames": 16
+      },
+      "actors": [
+        {
+          "characterId": "cynthia",
+          "variant": "mystic",
+          "slot": "actor_left",
+          "pos": [
+            -1.4,
+            0,
+            0.15
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "wide",
+            "brows": "worried",
+            "mouth": "open_gasp",
+            "armL": "raised",
+            "armR": "raised",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        },
+        {
+          "characterId": "doom",
+          "variant": "boy_victor",
+          "slot": "actor_right",
+          "pos": [
+            1.4,
+            0,
+            0.15
+          ],
+          "facing": "left",
+          "initialPose": {
+            "eyes": "wide",
+            "brows": "worried",
+            "mouth": "shout",
+            "armL": "raised",
+            "armR": "raised",
+            "lookTarget": "left"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S12_demon_sigil",
+          "propId": "crimson_demon_sigil",
+          "slot": "actor_left",
+          "pos": [
+            -1.25,
+            1.55,
+            -0.55
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.15,
+          "initiallyVisible": true,
+          "emissiveHex": "#FF453A",
+          "rimGlow": true,
+          "rimColorHex": "#FF453A",
+          "behaviors": []
+        }
+      ],
+      "vfx": [
+        {
+          "id": "S12_hellfire_flash",
+          "preset": "flash_1f",
+          "triggerAnchorId": "s12_hellfire",
+          "triggerFrame": 1238,
+          "localFrame": 7,
+          "durationFrames": 1,
+          "colorHex": "#FFAA70",
+          "pos": [
+            -1.4,
+            1.15,
+            0.15
+          ],
+          "scale": 1
+        },
+        {
+          "id": "S12_hellfire_starburst",
+          "preset": "starburst",
+          "triggerAnchorId": "s12_hellfire",
+          "triggerFrame": 1238,
+          "localFrame": 7,
+          "durationFrames": 11,
+          "colorHex": "#FF4824",
+          "pos": [
+            -1.4,
+            1.15,
+            0.15
+          ],
+          "scale": 0.88
+        },
+        {
+          "id": "S12_hellfire_smoke",
+          "preset": "smoke_dust_burst",
+          "triggerAnchorId": "s12_hellfire",
+          "triggerFrame": 1239,
+          "localFrame": 8,
+          "durationFrames": 87,
+          "colorHex": "#FF5E2B",
+          "pos": [
+            -1.15,
+            1.05,
+            -0.15
+          ],
+          "scale": 0.95
+        }
+      ],
+      "worldStateAfter": {
+        "shotId": "S12",
+        "timeOfDay": "night",
+        "activeSetId": "outdoor_terrain",
+        "presentActors": [
+          "doom",
+          "cynthia"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "cynthia_mystic",
+          "doom_boy_victor"
+        ],
+        "requiredProps": [
+          "crimson_demon_sigil",
+          "smoke_burst",
+          "starburst"
+        ],
+        "requiredAction": "Hellfire starburst and billowing fiery smoke burst engulf Cynthia as young Victor tries to stop it.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S13",
+      "archetype": "T1",
+      "spokenClause": "Years later in an American university lab, Victor sketched an impossible machine to bring her back.",
+      "startAnchorId": "s13_start",
+      "cutRule": "CUT_PRELAP",
+      "transitionIn": "hard_cut",
+      "startFrame": 1332,
+      "endFrame": 1504,
+      "durationFrames": 172,
+      "startSec": 44.4,
+      "endSec": 50.13333333333333,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "study_day",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#D5CCB8",
+          "#B8AF9B"
+        ],
+        "wallTintHex": "#D8D0BE",
+        "ambientIntensity": 1.25,
+        "keyLightHex": "#FFF2D6",
+        "keyLightIntensity": 1.8,
+        "keyLightPos": [
+          3.2,
+          6.2,
+          4.4
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.22,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "dust_motes",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "mcu_victor_desk",
+      "camera": {
+        "pos": [
+          0.42,
+          1.56,
+          3.65
+        ],
+        "lookAt": [
+          0.68,
+          1.38,
+          -0.65
+        ],
+        "fov": 34,
+        "framesSlots": [
+          "actor_right",
+          "desk_surface",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "headsetGlintLocalFrame": 105,
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "student",
+          "slot": "actor_right",
+          "pos": [
+            0.22,
+            0,
+            -0.35
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "angry",
+            "mouth": "neutral",
+            "armL": "chin",
+            "armR": "point",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s13_machine",
+              "triggerFrame": 1437,
+              "localFrame": 105,
+              "patchPose": {
+                "eyes": "normal",
+                "brows": "raised",
+                "armR": "raised",
+                "lookTarget": "prop"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S13",
+        "timeOfDay": "day",
+        "activeSetId": "university_dorm_lab",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback",
+          "time_skip"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_student"
+        ],
+        "requiredProps": [
+          "mahogany_workbench",
+          "brass_headset"
+        ],
+        "requiredAction": "Young student Victor sketches his impossible machine at the university lab workbench.",
+        "forbiddenDetails": [
+          "scar_overlay"
+        ]
+      }
+    },
+    {
+      "id": "S14",
+      "archetype": "T4",
+      "spokenClause": "One miscalculation on his blueprint",
+      "startAnchorId": "s14_start",
+      "cutRule": "CUT_LEAD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1504,
+      "endFrame": 1570,
+      "durationFrames": 66,
+      "startSec": 50.13333333333333,
+      "endSec": 52.333333333333336,
+      "setId": "doc_2d_stage",
+      "setKind": "2d_document",
+      "stateName": "parchment_light",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#FCECC8",
+          "#EBD3A7"
+        ],
+        "wallTintHex": "#FCECC8",
+        "ambientIntensity": 1,
+        "keyLightHex": "#FFFFFF",
+        "keyLightIntensity": 1,
+        "keyLightPos": [
+          0,
+          5,
+          5
+        ],
+        "lampIntensity": 0,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0,
+        "visibleGroups": [],
+        "hiddenGroups": [],
+        "weather": "none",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "flat_doc",
+      "camera": {
+        "pos": [
+          0,
+          0,
+          5
+        ],
+        "lookAt": [
+          0,
+          0,
+          0
+        ],
+        "fov": 35,
+        "framesSlots": [
+          "actor_center",
+          "desk_surface",
+          "wall_focus"
+        ]
+      },
+      "actors": [],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "kinetic_doc",
+        "template": "parchment",
+        "title": "portal blueprint",
+        "circleLocalFrames": [
+          6,
+          15,
+          48
+        ],
+        "circleDurationFrames": 5,
+        "punchInLocalFrame": 57,
+        "punchInScale": 1.16
+      },
+      "worldStateAfter": {
+        "shotId": "S14",
+        "timeOfDay": "day",
+        "activeSetId": "university_dorm_lab",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "armored_doom",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback",
+          "time_skip"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "parchment_equations"
+        ],
+        "requiredProps": [
+          "machine_notes",
+          "red_circles"
+        ],
+        "requiredAction": "Red-pen SVG circles highlight the fatal miscalculation on Victor’s blueprint.",
+        "forbiddenDetails": [
+          "puppet_actors"
+        ]
+      }
+    },
+    {
+      "id": "S15",
+      "archetype": "T6",
+      "spokenClause": "blew the lab apart, scarred his face,",
+      "startAnchorId": "s15_start",
+      "cutRule": "EXACT",
+      "transitionIn": "hard_cut",
+      "startFrame": 1570,
+      "endFrame": 1635,
+      "durationFrames": 65,
+      "startSec": 52.333333333333336,
+      "endSec": 54.5,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "surge_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A212C",
+          "#11161F"
+        ],
+        "wallTintHex": "#66695C",
+        "ambientIntensity": 0.62,
+        "keyLightHex": "#B2CCE8",
+        "keyLightIntensity": 0.85,
+        "keyLightPos": [
+          2.5,
+          5.2,
+          3.6
+        ],
+        "lampIntensity": 0.85,
+        "emeraldCoilIntensity": 2.15,
+        "godRayOpacity": 0,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "sparks",
+        "ambienceMood": "coil_surge"
+      },
+      "cameraPresetName": "two_shot_warn",
+      "camera": {
+        "pos": [
+          -0.1,
+          1.56,
+          4.7
+        ],
+        "lookAt": [
+          0.15,
+          1.32,
+          -0.4
+        ],
+        "fov": 35,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "desk_surface",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "shake",
+        "amount": 0.06,
+        "easing": "dampedShake",
+        "shakeTriggerAnchorId": "s15_blew",
+        "shakeDurationMs": 520,
+        "shakeIntensity": 0.26,
+        "punchScale": 1.14,
+        "shakeLocalFrame": 0,
+        "shakeDurationFrames": 16
+      },
+      "emeraldSurgeLocalFrame": 0,
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "student",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            -0.25
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "wide",
+            "brows": "worried",
+            "mouth": "open_gasp",
+            "armL": "raised",
+            "armR": "raised",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s15_blew",
+              "triggerFrame": 1571,
+              "localFrame": 1,
+              "patchPose": {
+                "eyes": "wide",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "armL": "raised",
+                "armR": "raised",
+                "headTiltDeg": -6
+              },
+              "swapVariant": "singed_scarred"
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [
+        {
+          "id": "S15_detonation_flash",
+          "preset": "flash_1f",
+          "triggerAnchorId": "s15_blew",
+          "triggerFrame": 1570,
+          "localFrame": 0,
+          "durationFrames": 1,
+          "colorHex": "#FFFFFF",
+          "pos": [
+            0,
+            1.15,
+            -0.25
+          ],
+          "scale": 1
+        },
+        {
+          "id": "S15_detonation_starburst",
+          "preset": "starburst",
+          "triggerAnchorId": "s15_blew",
+          "triggerFrame": 1570,
+          "localFrame": 0,
+          "durationFrames": 10,
+          "colorHex": "#38D878",
+          "pos": [
+            0,
+            1.15,
+            -0.25
+          ],
+          "scale": 1.05
+        },
+        {
+          "id": "S15_detonation_lightning",
+          "preset": "lightning_arc",
+          "triggerAnchorId": "s15_blew",
+          "triggerFrame": 1571,
+          "localFrame": 1,
+          "durationFrames": 21,
+          "colorHex": "#38D878",
+          "pos": [
+            0.35,
+            1.35,
+            0.2
+          ],
+          "scale": 1.15
+        },
+        {
+          "id": "S15_detonation_smoke",
+          "preset": "smoke_dust_burst",
+          "triggerAnchorId": "s15_blew",
+          "triggerFrame": 1571,
+          "localFrame": 1,
+          "durationFrames": 66,
+          "colorHex": "#DCE3E8",
+          "pos": [
+            1.05,
+            1.12,
+            -0.35
+          ],
+          "scale": 0.88
+        }
+      ],
+      "worldStateAfter": {
+        "shotId": "S15",
+        "timeOfDay": "night",
+        "activeSetId": "university_dorm_lab",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "singed_scarred",
+            "injuries": [
+              "lab_explosion_face_scar"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback",
+          "time_skip",
+          "doom:lab_explosion_face_scar"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_singed_scarred"
+        ],
+        "requiredProps": [
+          "starburst",
+          "smoke_burst",
+          "lightning_arc"
+        ],
+        "requiredAction": "Lab detonates in flash + starburst + billowing smoke and 1-frame swaps Victor to singed_scarred.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    },
+    {
+      "id": "S16",
+      "archetype": "T4",
+      "spokenClause": "and got him stamped expelled.",
+      "startAnchorId": "s16_start",
+      "cutRule": "CUT_LEAD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1635,
+      "endFrame": 1704,
+      "durationFrames": 69,
+      "startSec": 54.5,
+      "endSec": 56.8,
+      "setId": "doc_2d_stage",
+      "setKind": "2d_document",
+      "stateName": "diploma_light",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#FFF4DC",
+          "#E8D6B4"
+        ],
+        "wallTintHex": "#FFF4DC",
+        "ambientIntensity": 1,
+        "keyLightHex": "#FFFFFF",
+        "keyLightIntensity": 1,
+        "keyLightPos": [
+          0,
+          5,
+          5
+        ],
+        "lampIntensity": 0,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0,
+        "visibleGroups": [],
+        "hiddenGroups": [],
+        "weather": "none",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "flat_doc",
+      "camera": {
+        "pos": [
+          0,
+          0,
+          5
+        ],
+        "lookAt": [
+          0,
+          0,
+          0
+        ],
+        "fov": 35,
+        "framesSlots": [
+          "actor_center",
+          "desk_surface",
+          "wall_focus"
+        ]
+      },
+      "actors": [],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "kinetic_doc",
+        "template": "diploma",
+        "institution": "EMPIRE STATE UNIVERSITY",
+        "degreeTop": "DOCTOR",
+        "degreeBottom": "OF SCIENCE",
+        "recipient": "Victor von Doom",
+        "deanSignature": "H. Albrecht",
+        "stampText": "EXPELLED",
+        "stampAngleDeg": -7,
+        "stampLocalFrame": 42,
+        "stampDownFrames": 2,
+        "stampDwellFrames": 6,
+        "stampRetractFrames": 2
+      },
+      "worldStateAfter": {
+        "shotId": "S16",
+        "timeOfDay": "night",
+        "activeSetId": "university_dorm_lab",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "singed_scarred",
+            "injuries": [
+              "lab_explosion_face_scar"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback",
+          "time_skip",
+          "doom:lab_explosion_face_scar"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "diploma_document"
+        ],
+        "requiredProps": [
+          "diploma",
+          "expelled_stamp"
+        ],
+        "requiredAction": "Wooden rubber stamp slams crimson EXPELLED onto Victor von Doom’s diploma.",
+        "forbiddenDetails": [
+          "puppet_actors"
+        ]
+      }
+    },
+    {
+      "id": "S17",
+      "archetype": "T1",
+      "spokenClause": "So he marched home,",
+      "startAnchorId": "s17_start",
+      "cutRule": "CUT_PRELAP",
+      "transitionIn": "hard_cut",
+      "startFrame": 1704,
+      "endFrame": 1742,
+      "durationFrames": 38,
+      "startSec": 56.8,
+      "endSec": 58.06666666666667,
+      "setId": "street_exterior",
+      "setKind": "procedural_r3f",
+      "stateName": "dusk_amber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#3A3252",
+          "#C26C52"
+        ],
+        "wallTintHex": "#7E5449",
+        "ambientIntensity": 0.9,
+        "keyLightHex": "#FFBA86",
+        "keyLightIntensity": 1.35,
+        "keyLightPos": [
+          -4.5,
+          4.8,
+          4.4
+        ],
+        "lampIntensity": 1.6,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.1,
+        "visibleGroups": [
+          "street_lamp",
+          "newsstand_crate",
+          "archway_door",
+          "skyline_facade"
+        ],
+        "hiddenGroups": [],
+        "weather": "dust_motes",
+        "ambienceMood": "street_wind"
+      },
+      "cameraPresetName": "wide_street",
+      "camera": {
+        "pos": [
+          0,
+          1.92,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.5
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "dolly",
+        "amount": 0.05,
+        "dollyDelta": [
+          0.35,
+          0,
+          -0.25
+        ],
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "singed_scarred",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0,
+            0.15
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "gritted",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "walkOnEntry": {
+            "fromPos": [
+              -1.45,
+              0,
+              0.2
+            ],
+            "toPos": [
+              0,
+              0,
+              0.15
+            ],
+            "durationFrames": 29
+          },
+          "actions": []
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "worldStateAfter": {
+        "shotId": "S17",
+        "timeOfDay": "dusk",
+        "activeSetId": "street_exterior",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "singed_scarred",
+            "injuries": [
+              "lab_explosion_face_scar"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback",
+          "time_skip",
+          "doom:lab_explosion_face_scar"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_singed_scarred"
+        ],
+        "requiredProps": [
+          "cobblestones",
+          "streetlamp"
+        ],
+        "requiredAction": "Scarred Victor marches home down the dusk cobblestone street with grim resolve.",
+        "forbiddenDetails": [
+          "unscarred_doom"
+        ]
+      }
+    },
+    {
+      "id": "S18",
+      "archetype": "T1",
+      "spokenClause": "conquered his own country, renamed the capital Doomstadt,",
+      "startAnchorId": "s18_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1742,
+      "endFrame": 1847,
+      "durationFrames": 105,
+      "startSec": 58.06666666666667,
+      "endSec": 61.56666666666667,
+      "setId": "street_exterior",
+      "setKind": "procedural_r3f",
+      "stateName": "midnight_rain",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141D2E",
+          "#0C1220"
+        ],
+        "wallTintHex": "#4C5566",
+        "ambientIntensity": 0.68,
+        "keyLightHex": "#9EC0E6",
+        "keyLightIntensity": 0.95,
+        "keyLightPos": [
+          -3,
+          6.2,
+          4.5
+        ],
+        "lampIntensity": 2.25,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.14,
+        "visibleGroups": [
+          "street_lamp",
+          "newsstand_crate",
+          "archway_door",
+          "skyline_facade"
+        ],
+        "hiddenGroups": [],
+        "weather": "rain",
+        "ambienceMood": "street_wind"
+      },
+      "cameraPresetName": "two_shot_street",
+      "camera": {
+        "pos": [
+          0,
+          1.62,
+          5.55
+        ],
+        "lookAt": [
+          0,
+          1.24,
+          0
+        ],
+        "fov": 37,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "floor_front",
+          "wall_focus",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "singed_scarred",
+          "slot": "actor_left",
+          "pos": [
+            -1.45,
+            0,
+            0.2
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "gritted",
+            "armL": "rest",
+            "armR": "point_up",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S18_doomstadt_banner",
+          "propId": "doomstadt_banner",
+          "slot": "wall_focus",
+          "pos": [
+            1.15,
+            1.78,
+            -0.85
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.05,
+          "initiallyVisible": false,
+          "rimGlow": true,
+          "rimColorHex": "#52FF9C",
+          "behaviors": [
+            {
+              "type": "appear",
+              "triggerAnchorId": "s18_doomstadt",
+              "triggerFrame": 1825,
+              "localFrame": 83,
+              "durationFrames": 7
+            },
+            {
+              "type": "glint",
+              "triggerAnchorId": "s18_doomstadt",
+              "triggerFrame": 1831,
+              "localFrame": 89,
+              "durationFrames": 11
+            }
+          ]
+        }
+      ],
+      "vfx": [],
+      "overlay": {
+        "kind": "diegetic_sign",
+        "style": "brass_plaque",
+        "title": "DOOMSTADT",
+        "subtitle": "CAPITAL OF LATVERIA",
+        "position": "top_right",
+        "triggerFrame": 1825,
+        "localTriggerFrame": 83
+      },
+      "worldStateAfter": {
+        "shotId": "S18",
+        "timeOfDay": "night",
+        "activeSetId": "street_exterior",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "singed_scarred",
+            "injuries": [
+              "lab_explosion_face_scar"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil",
+          "doomstadt_banner"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback",
+          "time_skip",
+          "doom:lab_explosion_face_scar"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_singed_scarred"
+        ],
+        "requiredProps": [
+          "doomstadt_banner",
+          "diegetic_sign_doomstadt"
+        ],
+        "requiredAction": "Victor points up to the raised Doomstadt banner as the DOOMSTADT plaque locks in.",
+        "forbiddenDetails": [
+          "unscarred_doom"
+        ]
+      }
+    },
+    {
+      "id": "S19",
+      "archetype": "T1",
+      "spokenClause": "and turned the world's most brilliant outcast into its most terrifying king.",
+      "startAnchorId": "s19_start",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 1847,
+      "endFrame": 2030,
+      "durationFrames": 183,
+      "startSec": 61.56666666666667,
+      "endSec": 67.66666666666667,
+      "setId": "office_council",
+      "setKind": "procedural_r3f",
+      "stateName": "throne_chamber",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#141922",
+          "#0B0F16"
+        ],
+        "wallTintHex": "#2F3842",
+        "ambientIntensity": 0.78,
+        "keyLightHex": "#B6D4E8",
+        "keyLightIntensity": 1.18,
+        "keyLightPos": [
+          2.4,
+          5.8,
+          4.6
+        ],
+        "lampIntensity": 1.2,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "council_window",
+          "council_door"
+        ],
+        "hiddenGroups": [
+          "council_table",
+          "wall_map"
+        ],
+        "weather": "ash",
+        "ambienceMood": "office_hum"
+      },
+      "cameraPresetName": "wide_council",
+      "camera": {
+        "pos": [
+          0,
+          1.96,
+          6.85
+        ],
+        "lookAt": [
+          0,
+          1.28,
+          -0.35
+        ],
+        "fov": 38,
+        "framesSlots": [
+          "actor_left",
+          "actor_center",
+          "actor_right",
+          "doorway",
+          "desk_surface",
+          "floor_front",
+          "wall_focus",
+          "window_vista",
+          "hand_prop_R"
+        ]
+      },
+      "cameraMotion": {
+        "type": "pull_out",
+        "amount": 0.12,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.22,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "doom",
+          "variant": "armored_doom",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            0.08,
+            -0.22
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "frown",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s19_king",
+              "triggerFrame": 1943,
+              "localFrame": 96,
+              "patchPose": {
+                "armL": "rest",
+                "armR": "magic_palm",
+                "headTiltDeg": -2
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [
+        {
+          "id": "S19_iron_throne",
+          "propId": "iron_throne",
+          "slot": "actor_center",
+          "pos": [
+            0,
+            1.15,
+            -0.78
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.08,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#A6D8FF",
+          "behaviors": []
+        },
+        {
+          "id": "S19_kingdom_banner",
+          "propId": "kingdom_crown_banner",
+          "slot": "wall_focus",
+          "pos": [
+            1.75,
+            1.85,
+            -1.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 0.92,
+          "initiallyVisible": true,
+          "rimGlow": true,
+          "rimColorHex": "#FFE08A",
+          "behaviors": []
+        }
+      ],
+      "vfx": [
+        {
+          "id": "S19_king_flare",
+          "preset": "emerald_flare",
+          "triggerAnchorId": "s19_king",
+          "triggerFrame": 1943,
+          "localFrame": 96,
+          "durationFrames": 33,
+          "colorHex": "#38F288",
+          "pos": [
+            0.55,
+            1.18,
+            0.25
+          ],
+          "scale": 1.15
+        }
+      ],
+      "worldStateAfter": {
+        "shotId": "S19",
+        "timeOfDay": "night",
+        "activeSetId": "office_council",
+        "presentActors": [
+          "doom"
+        ],
+        "characters": {
+          "doom": {
+            "variant": "singed_scarred",
+            "injuries": [
+              "lab_explosion_face_scar"
+            ],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          },
+          "werner": {
+            "variant": "healer",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": [
+              "wooden_medicine_box"
+            ]
+          },
+          "cynthia": {
+            "variant": "mystic",
+            "injuries": [],
+            "locationSetId": "outdoor_terrain",
+            "carriedProps": []
+          }
+        },
+        "activeProps": [
+          "iron_throne",
+          "iron_robots",
+          "kingdom_crown_banner",
+          "freezing_tent",
+          "stone_castle",
+          "wooden_medicine_box",
+          "crimson_demon_sigil",
+          "doomstadt_banner"
+        ],
+        "persistentFlags": [
+          "healed",
+          "costume_change",
+          "flashback",
+          "time_skip",
+          "doom:lab_explosion_face_scar"
+        ]
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "doom_armored_doom"
+        ],
+        "requiredProps": [
+          "iron_throne",
+          "kingdom_crown_banner",
+          "emerald_flare"
+        ],
+        "requiredAction": "Final CAM_PULL_FINALE holding on armored Doctor Doom commanding his throne chamber.",
+        "forbiddenDetails": [
+          "unrelated_filler_props"
+        ]
+      }
+    }
+  ],
+  "audioPlan": {
+    "musicCues": [
+      {
+        "shotId": "S1",
+        "mood": "M6",
+        "trackId": "m6_iron_throne",
+        "transition": "start",
+        "startFrame": 0,
+        "startSec": 0,
+        "fadeMs": 180,
+        "gainDb": -18
+      },
+      {
+        "shotId": "S6",
+        "mood": "M1",
+        "trackId": "m1_lavender_dream",
+        "transition": "crossfade",
+        "startFrame": 476,
+        "startSec": 15.866666666666667,
+        "fadeMs": 280,
+        "gainDb": -18
+      },
+      {
+        "shotId": "S7",
+        "mood": "SILENCE",
+        "trackId": "silence_hard_drop",
+        "transition": "hard_drop",
+        "startFrame": 632,
+        "startSec": 21.066666666666666,
+        "fadeMs": 15,
+        "gainDb": -60
+      },
+      {
+        "shotId": "S8",
+        "mood": "M2",
+        "trackId": "m2_latveria_winter",
+        "transition": "start",
+        "startFrame": 656,
+        "startSec": 21.866666666666667,
+        "fadeMs": 260,
+        "gainDb": -19
+      },
+      {
+        "shotId": "S11",
+        "mood": "M4",
+        "trackId": "m4_demon_bargain",
+        "transition": "crossfade",
+        "startFrame": 1100,
+        "startSec": 36.666666666666664,
+        "fadeMs": 260,
+        "gainDb": -18
+      },
+      {
+        "shotId": "S13",
+        "mood": "M3",
+        "trackId": "m3_university_lab",
+        "transition": "crossfade",
+        "startFrame": 1332,
+        "startSec": 44.4,
+        "fadeMs": 300,
+        "gainDb": -19
+      },
+      {
+        "shotId": "S15",
+        "mood": "M4",
+        "trackId": "m4_lab_catastrophe",
+        "transition": "crossfade",
+        "startFrame": 1570,
+        "startSec": 52.333333333333336,
+        "fadeMs": 200,
+        "gainDb": -18
+      },
+      {
+        "shotId": "S18",
+        "mood": "M6",
+        "trackId": "m6_doom_coronation",
+        "transition": "crossfade",
+        "startFrame": 1742,
+        "startSec": 58.06666666666667,
+        "fadeMs": 280,
+        "gainDb": -18
+      }
+    ],
+    "sfxEvents": [
+      {
+        "shotId": "S1",
+        "id": "metal_clink",
+        "triggerAnchorId": "s1_throne",
+        "triggerFrame": 68,
+        "triggerSec": 2.2666666666666666,
+        "gainDb": -13,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S2",
+        "id": "ui_pop",
+        "triggerAnchorId": "s2_doom",
+        "triggerFrame": 237,
+        "triggerSec": 7.9,
+        "gainDb": -13,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S3",
+        "id": "metal_clink",
+        "triggerAnchorId": "s3_robots",
+        "triggerFrame": 314,
+        "triggerSec": 10.466666666666667,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S4",
+        "id": "emerald_blast",
+        "triggerAnchorId": "s4_magic",
+        "triggerFrame": 361,
+        "triggerSec": 12.033333333333333,
+        "gainDb": -14,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S5",
+        "id": "cloth_whoosh",
+        "triggerAnchorId": "s5_kingdom",
+        "triggerFrame": 432,
+        "triggerSec": 14.4,
+        "gainDb": -14,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S6",
+        "id": "ui_pop",
+        "triggerAnchorId": "s6_snap",
+        "triggerFrame": 504,
+        "triggerSec": 16.8,
+        "gainDb": -10,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S6",
+        "id": "metal_clink",
+        "triggerAnchorId": "s6_erase",
+        "triggerFrame": 549,
+        "triggerSec": 18.3,
+        "gainDb": -14,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S8",
+        "id": "ui_pop",
+        "triggerAnchorId": "s8_latveria",
+        "triggerFrame": 778,
+        "triggerSec": 25.933333333333334,
+        "gainDb": -15,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S9",
+        "id": "cloth_whoosh",
+        "triggerAnchorId": "s9_tent",
+        "triggerFrame": 918,
+        "triggerSec": 30.6,
+        "gainDb": -15,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S10",
+        "id": "cloth_whoosh",
+        "triggerAnchorId": "s10_start",
+        "triggerFrame": 956,
+        "triggerSec": 31.866666666666667,
+        "gainDb": -16,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S10",
+        "id": "ui_pop",
+        "triggerAnchorId": "s10_werner",
+        "triggerFrame": 977,
+        "triggerSec": 32.56666666666667,
+        "gainDb": -13,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S11",
+        "id": "ui_pop",
+        "triggerAnchorId": "s11_cynthia",
+        "triggerFrame": 1120,
+        "triggerSec": 37.333333333333336,
+        "gainDb": -13,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S12",
+        "id": "emerald_blast",
+        "triggerAnchorId": "s12_hellfire",
+        "triggerFrame": 1238,
+        "triggerSec": 41.266666666666666,
+        "gainDb": -10,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S13",
+        "id": "pen_scratch",
+        "triggerAnchorId": "s13_machine",
+        "triggerFrame": 1437,
+        "triggerSec": 47.9,
+        "gainDb": -12,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S14",
+        "id": "pen_scratch",
+        "triggerAnchorId": "s14_c1",
+        "triggerFrame": 1510,
+        "triggerSec": 50.333333333333336,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S14",
+        "id": "pen_scratch",
+        "triggerAnchorId": "s14_c2",
+        "triggerFrame": 1519,
+        "triggerSec": 50.63333333333333,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S14",
+        "id": "pen_scratch",
+        "triggerAnchorId": "s14_c3",
+        "triggerFrame": 1552,
+        "triggerSec": 51.733333333333334,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S15",
+        "id": "emerald_blast",
+        "triggerAnchorId": "s15_blew",
+        "triggerFrame": 1570,
+        "triggerSec": 52.333333333333336,
+        "gainDb": -8,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S16",
+        "id": "stamp_thunk",
+        "triggerAnchorId": "s16_expelled",
+        "triggerFrame": 1677,
+        "triggerSec": 55.9,
+        "gainDb": -9,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S17",
+        "id": "cloth_whoosh",
+        "triggerAnchorId": "s17_marched",
+        "triggerFrame": 1717,
+        "triggerSec": 57.233333333333334,
+        "gainDb": -15,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S18",
+        "id": "stamp_thunk",
+        "triggerAnchorId": "s18_doomstadt",
+        "triggerFrame": 1825,
+        "triggerSec": 60.833333333333336,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      }
+    ],
+    "ambienceSpans": [
+      {
+        "shotId": "S1",
+        "mood": "office_hum",
+        "startSec": 0,
+        "endSec": 3.2666666666666666
+      },
+      {
+        "shotId": "S2",
+        "mood": "office_hum",
+        "startSec": 3.2666666666666666,
+        "endSec": 9.1
+      },
+      {
+        "shotId": "S3",
+        "mood": "office_hum",
+        "startSec": 9.1,
+        "endSec": 11.466666666666667
+      },
+      {
+        "shotId": "S4",
+        "mood": "office_hum",
+        "startSec": 11.466666666666667,
+        "endSec": 13
+      },
+      {
+        "shotId": "S5",
+        "mood": "office_hum",
+        "startSec": 13,
+        "endSec": 15.866666666666667
+      },
+      {
+        "shotId": "S6",
+        "mood": "mind_drone",
+        "startSec": 15.866666666666667,
+        "endSec": 21.066666666666666
+      },
+      {
+        "shotId": "S7",
+        "mood": "office_hum",
+        "startSec": 21.066666666666666,
+        "endSec": 21.866666666666667
+      },
+      {
+        "shotId": "S8",
+        "mood": "outdoor_breeze",
+        "startSec": 21.866666666666667,
+        "endSec": 26.9
+      },
+      {
+        "shotId": "S9",
+        "mood": "outdoor_breeze",
+        "startSec": 26.9,
+        "endSec": 31.7
+      },
+      {
+        "shotId": "S10",
+        "mood": "outdoor_breeze",
+        "startSec": 31.7,
+        "endSec": 36.666666666666664
+      },
+      {
+        "shotId": "S11",
+        "mood": "outdoor_breeze",
+        "startSec": 36.666666666666664,
+        "endSec": 41.03333333333333
+      },
+      {
+        "shotId": "S12",
+        "mood": "outdoor_breeze",
+        "startSec": 41.03333333333333,
+        "endSec": 44.4
+      },
+      {
+        "shotId": "S13",
+        "mood": "dorm_day",
+        "startSec": 44.4,
+        "endSec": 50.13333333333333
+      },
+      {
+        "shotId": "S14",
+        "mood": "dorm_day",
+        "startSec": 50.13333333333333,
+        "endSec": 52.333333333333336
+      },
+      {
+        "shotId": "S15",
+        "mood": "coil_surge",
+        "startSec": 52.333333333333336,
+        "endSec": 54.5
+      },
+      {
+        "shotId": "S16",
+        "mood": "dorm_day",
+        "startSec": 54.5,
+        "endSec": 56.8
+      },
+      {
+        "shotId": "S17",
+        "mood": "street_wind",
+        "startSec": 56.8,
+        "endSec": 58.06666666666667
+      },
+      {
+        "shotId": "S18",
+        "mood": "street_wind",
+        "startSec": 58.06666666666667,
+        "endSec": 61.56666666666667
+      },
+      {
+        "shotId": "S19",
+        "mood": "office_hum",
+        "startSec": 61.56666666666667,
+        "endSec": 67.66666666666667
+      }
+    ],
+    "zeroSfxVacuumSpans": [
+      {
+        "shotId": "S7",
+        "startSec": 21.066666666666666,
+        "endSec": 21.866666666666667
+      },
+      {
+        "shotId": "S19",
+        "startSec": 66.16666666666667,
+        "endSec": 67.66666666666667
+      }
+    ]
+  },
+  "preflightWarnings": []
+}

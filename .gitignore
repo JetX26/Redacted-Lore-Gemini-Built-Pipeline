@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Video files (never commit videos)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+research/*.mp4
+output/*.mp4
+
+# Heavy build, temp, and audio caches
+node_modules/
+dist/
+.remotion/
+scratch/
+*.tsbuildinfo
+episodes/**/cache/*.wav
+episodes/**/cache/**/*.wav
+episodes/**/cache/*.mp3
+episodes/**/cache/**/*.mp3

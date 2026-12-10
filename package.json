@@ -1,0 +1,36 @@
+{
+  "name": "narrative-cartoon-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic 1080p30 React + Remotion + Three.js Living-World narrative cartoon engine",
+  "scripts": {
+    "benchmark:gpu": "tsx scripts/benchmark-gpu.ts",
+    "compile": "tsx scripts/compile.ts",
+    "direct:test": "tsx scripts/direct-from-script.ts --offline",
+    "render:doom:v2": "tsx scripts/run-doom-60s-v2.ts",
+    "render:slice": "tsx scripts/render-slice.ts",
+    "qa:parity": "tsx scripts/qa-parity.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.117.3",
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.242",
+    "@remotion/renderer": "^4.0.242",
+    "@remotion/three": "^4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.242",
+    "three": "^0.169.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "18.3.1",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "^0.169.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

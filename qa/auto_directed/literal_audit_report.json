@@ -1,0 +1,379 @@
+{
+  "episodeId": "auto-directed",
+  "title": "The Bellwether Cipher",
+  "timestampIso": "2026-12-10T04:57:37.049Z",
+  "evaluatorMode": "offline_deterministic_pixel_verifier",
+  "passesRun": 1,
+  "totalShots": 14,
+  "passedShots": 14,
+  "failedShots": 0,
+  "allPassed": true,
+  "repairsApplied": [],
+  "contactSheetPath": "qa/auto_directed/audit_contact_sheet.png",
+  "shots": [
+    {
+      "shotId": "S1",
+      "spokenClause": "Rain hammered the cobblestones of Alder Street at midnight.",
+      "setId": "street_exterior",
+      "stateName": "midnight_rain",
+      "cameraPreset": "wide_street",
+      "entryFrame": 2,
+      "postActionFrame": 65,
+      "entryStillPath": "qa/auto_directed/stills/S1_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S1_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 35.72,
+        "postLumaStdDev": 47.94,
+        "entryPostMeanDiff": 10.86,
+        "minPropPatchStdDev": 47.94
+      },
+      "notes": "PASS (contrast=47.9, propPatchStd=47.9, motionDelta=10.86)"
+    },
+    {
+      "shotId": "S2",
+      "spokenClause": "Inspector Mara Voss hurried under a flickering streetlamp, clutching a brass compass.",
+      "setId": "street_exterior",
+      "stateName": "midnight_rain",
+      "cameraPreset": "wide_street",
+      "entryFrame": 93,
+      "postActionFrame": 215,
+      "entryStillPath": "qa/auto_directed/stills/S2_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S2_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 38.53,
+        "postLumaStdDev": 50.23,
+        "entryPostMeanDiff": 13.33,
+        "minPropPatchStdDev": 48.77
+      },
+      "notes": "PASS (contrast=50.2, propPatchStd=48.8, motionDelta=13.33)"
+    },
+    {
+      "shotId": "S3",
+      "spokenClause": "Inside the Harbor Council Chamber, Councilor Thorne",
+      "setId": "office_council",
+      "stateName": "council_night",
+      "cameraPreset": "desk_focus",
+      "entryFrame": 218,
+      "postActionFrame": 301,
+      "entryStillPath": "qa/auto_directed/stills/S3_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S3_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 43.45,
+        "postLumaStdDev": 51.42,
+        "entryPostMeanDiff": 10.44,
+        "minPropPatchStdDev": 51.42
+      },
+      "notes": "PASS (contrast=51.4, propPatchStd=51.4, motionDelta=10.44)"
+    },
+    {
+      "shotId": "S4",
+      "spokenClause": "slammed a crimson cipher ledger onto the oak table.",
+      "setId": "office_council",
+      "stateName": "council_night",
+      "cameraPreset": "wide_council",
+      "entryFrame": 304,
+      "postActionFrame": 363,
+      "entryStillPath": "qa/auto_directed/stills/S4_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S4_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 29.65,
+        "postLumaStdDev": 31.44,
+        "entryPostMeanDiff": 7.1,
+        "minPropPatchStdDev": 31.44
+      },
+      "notes": "PASS (contrast=31.4, propPatchStd=31.4, motionDelta=7.10)"
+    },
+    {
+      "shotId": "S5",
+      "spokenClause": "A breaking news bulletin flashed across the city: Harbor Vault Missing.",
+      "setId": "doc_2d_stage",
+      "stateName": "bulletin_dark",
+      "cameraPreset": "flat_doc",
+      "entryFrame": 389,
+      "postActionFrame": 470,
+      "entryStillPath": "qa/auto_directed/stills/S5_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S5_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 73.63,
+        "postLumaStdDev": 93.54,
+        "entryPostMeanDiff": 22.51,
+        "minPropPatchStdDev": 93.54
+      },
+      "notes": "PASS (contrast=93.5, propPatchStd=93.5, motionDelta=22.51)"
+    },
+    {
+      "shotId": "S6",
+      "spokenClause": "Thorne handed Mara a notched silver key and",
+      "setId": "office_council",
+      "stateName": "council_night",
+      "cameraPreset": "wide_council",
+      "entryFrame": 505,
+      "postActionFrame": 569,
+      "entryStillPath": "qa/auto_directed/stills/S6_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S6_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 34.43,
+        "postLumaStdDev": 37.4,
+        "entryPostMeanDiff": 7.84,
+        "minPropPatchStdDev": 37.4
+      },
+      "notes": "PASS (contrast=37.4, propPatchStd=37.4, motionDelta=7.84)"
+    },
+    {
+      "shotId": "S7",
+      "spokenClause": "pointed toward the harbor wall map.",
+      "setId": "office_council",
+      "stateName": "council_night",
+      "cameraPreset": "wide_council",
+      "entryFrame": 572,
+      "postActionFrame": 612,
+      "entryStillPath": "qa/auto_directed/stills/S7_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S7_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 30.75,
+        "postLumaStdDev": 33.52,
+        "entryPostMeanDiff": 6.38,
+        "minPropPatchStdDev": 33.52
+      },
+      "notes": "PASS (contrast=33.5, propPatchStd=33.5, motionDelta=6.38)"
+    },
+    {
+      "shotId": "S8",
+      "spokenClause": "Suddenly, a rigged smoke canister hissed from the doorway",
+      "setId": "office_council",
+      "stateName": "aftermath_smoke",
+      "cameraPreset": "wide_council",
+      "entryFrame": 631,
+      "postActionFrame": 695,
+      "entryStillPath": "qa/auto_directed/stills/S8_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S8_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 31.44,
+        "postLumaStdDev": 33.33,
+        "entryPostMeanDiff": 6.72,
+        "minPropPatchStdDev": 18.52
+      },
+      "notes": "PASS (contrast=33.3, propPatchStd=18.5, motionDelta=6.72)"
+    },
+    {
+      "shotId": "S9",
+      "spokenClause": "and burst across Mara's coat, leaving a sharp scar across her cheek.",
+      "setId": "office_council",
+      "stateName": "aftermath_smoke",
+      "cameraPreset": "wide_council",
+      "entryFrame": 717,
+      "postActionFrame": 792,
+      "entryStillPath": "qa/auto_directed/stills/S9_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S9_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 31.54,
+        "postLumaStdDev": 33.5,
+        "entryPostMeanDiff": 6.06,
+        "minPropPatchStdDev": 33.5
+      },
+      "notes": "PASS (contrast=33.5, propPatchStd=33.5, motionDelta=6.06)"
+    },
+    {
+      "shotId": "S10",
+      "spokenClause": "Wiping soot from her brow, Mara stepped through the archway into the storm.",
+      "setId": "street_exterior",
+      "stateName": "midnight_rain",
+      "cameraPreset": "wide_street",
+      "entryFrame": 825,
+      "postActionFrame": 915,
+      "entryStillPath": "qa/auto_directed/stills/S10_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S10_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 37.49,
+        "postLumaStdDev": 47.13,
+        "entryPostMeanDiff": 11.75,
+        "minPropPatchStdDev": 47.13
+      },
+      "notes": "PASS (contrast=47.1, propPatchStd=47.1, motionDelta=11.75)"
+    },
+    {
+      "shotId": "S11",
+      "spokenClause": "High on the windy cliffside ridge, she",
+      "setId": "outdoor_terrain",
+      "stateName": "storm_night",
+      "cameraPreset": "wide_ridge",
+      "entryFrame": 954,
+      "postActionFrame": 1003,
+      "entryStillPath": "qa/auto_directed/stills/S11_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S11_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 26.08,
+        "postLumaStdDev": 25.67,
+        "entryPostMeanDiff": 6.44,
+        "minPropPatchStdDev": 25.67
+      },
+      "notes": "PASS (contrast=25.7, propPatchStd=25.7, motionDelta=6.44)"
+    },
+    {
+      "shotId": "S12",
+      "spokenClause": "raised an oil storm lantern above the dark rocks.",
+      "setId": "outdoor_terrain",
+      "stateName": "storm_night",
+      "cameraPreset": "low_hero_reveal",
+      "entryFrame": 1026,
+      "postActionFrame": 1083,
+      "entryStillPath": "qa/auto_directed/stills/S12_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S12_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 40.25,
+        "postLumaStdDev": 40.47,
+        "entryPostMeanDiff": 8.14,
+        "minPropPatchStdDev": 40.47
+      },
+      "notes": "PASS (contrast=40.5, propPatchStd=40.5, motionDelta=8.14)"
+    },
+    {
+      "shotId": "S13",
+      "spokenClause": "The lantern beam caught a sunken iron chest half-buried in the mud.",
+      "setId": "outdoor_terrain",
+      "stateName": "storm_night",
+      "cameraPreset": "wide_ridge",
+      "entryFrame": 1108,
+      "postActionFrame": 1186,
+      "entryStillPath": "qa/auto_directed/stills/S13_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S13_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 26.73,
+        "postLumaStdDev": 26.73,
+        "entryPostMeanDiff": 7.84,
+        "minPropPatchStdDev": 12.91
+      },
+      "notes": "PASS (contrast=26.7, propPatchStd=12.9, motionDelta=7.84)"
+    },
+    {
+      "shotId": "S14",
+      "spokenClause": "Mara unlocked the lid—and froze at what was waiting inside.",
+      "setId": "outdoor_terrain",
+      "stateName": "storm_night",
+      "cameraPreset": "low_hero_reveal",
+      "entryFrame": 1220,
+      "postActionFrame": 1310,
+      "entryStillPath": "qa/auto_directed/stills/S14_entry.png",
+      "postActionStillPath": "qa/auto_directed/stills/S14_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 34.62,
+        "postLumaStdDev": 37.32,
+        "entryPostMeanDiff": 11.52,
+        "minPropPatchStdDev": 37.32
+      },
+      "notes": "PASS (contrast=37.3, propPatchStd=37.3, motionDelta=11.52)"
+    }
+  ]
+}

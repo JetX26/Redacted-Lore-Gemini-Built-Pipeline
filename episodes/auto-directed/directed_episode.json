@@ -1,0 +1,3708 @@
+{
+  "id": "auto-directed",
+  "title": "The Bellwether Cipher",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "local_narrator_baritone",
+    "modelId": "eleven_multilingual_v2",
+    "speed": 1.05,
+    "stability": 0.6,
+    "style": 0.15
+  },
+  "props": {
+    "brass_compass": {
+      "assetPath": "assets/props/brass_compass.png",
+      "publicPath": "assets/props/brass_compass.png",
+      "widthMeters": 0.58,
+      "heightMeters": 0.58,
+      "sourceMode": "existing"
+    },
+    "crimson_cipher_ledger": {
+      "assetPath": "assets/props/crimson_cipher_ledger.png",
+      "publicPath": "assets/props/crimson_cipher_ledger.png",
+      "widthMeters": 0.72,
+      "heightMeters": 0.78,
+      "sourceMode": "existing"
+    },
+    "silver_key": {
+      "assetPath": "assets/props/silver_key.png",
+      "publicPath": "assets/props/silver_key.png",
+      "widthMeters": 0.58,
+      "heightMeters": 0.58,
+      "sourceMode": "existing"
+    },
+    "smoke_canister": {
+      "assetPath": "assets/props/smoke_canister.png",
+      "publicPath": "assets/props/smoke_canister.png",
+      "widthMeters": 0.56,
+      "heightMeters": 0.64,
+      "sourceMode": "existing"
+    },
+    "storm_lantern": {
+      "assetPath": "assets/props/storm_lantern.png",
+      "publicPath": "assets/props/storm_lantern.png",
+      "widthMeters": 0.68,
+      "heightMeters": 0.78,
+      "sourceMode": "existing"
+    },
+    "iron_chest": {
+      "assetPath": "assets/props/iron_chest.png",
+      "publicPath": "assets/props/iron_chest.png",
+      "widthMeters": 0.96,
+      "heightMeters": 0.82,
+      "sourceMode": "existing"
+    }
+  },
+  "cast": {
+    "mara_voss": {
+      "id": "mara_voss",
+      "displayName": "mara voss",
+      "variants": {
+        "investigator": {
+          "scale": 1,
+          "palette": {
+            "skin": "#D69B74",
+            "hair": "#201B19",
+            "primary": "#496352",
+            "secondary": "#DCE3DE",
+            "trousers": "#313C3B",
+            "shoes": "#202426",
+            "accent": "#D4A03D"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "victor_swept",
+          "scarOverlay": "none",
+          "sootOverlay": false
+        },
+        "scarred_soot": {
+          "scale": 1,
+          "palette": {
+            "skin": "#D69B74",
+            "hair": "#201B19",
+            "primary": "#496352",
+            "secondary": "#DCE3DE",
+            "trousers": "#313C3B",
+            "shoes": "#202426",
+            "accent": "#D4A03D"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "singed_tousled",
+          "scarOverlay": "thin",
+          "sootOverlay": true
+        }
+      }
+    },
+    "thorne": {
+      "id": "thorne",
+      "displayName": "councilor thorne",
+      "variants": {
+        "official": {
+          "scale": 1,
+          "palette": {
+            "skin": "#EBB48E",
+            "hair": "#58504A",
+            "primary": "#5C4438",
+            "secondary": "#E6DEC8",
+            "trousers": "#3A3533",
+            "shoes": "#241E1B",
+            "accent": "#8C2D36"
+          },
+          "outfitStyle": "dress_shirt_tie",
+          "hairStyle": "reed_parted",
+          "scarOverlay": "none",
+          "sootOverlay": false
+        }
+      }
+    }
+  },
+  "sets": {
+    "university_dorm_lab": {
+      "id": "university_dorm_lab",
+      "kind": "procedural_r3f",
+      "states": {
+        "study_day": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#D5CCB8",
+            "#B8AF9B"
+          ],
+          "wallTintHex": "#D8D0BE",
+          "ambientIntensity": 1.25,
+          "keyLightHex": "#FFF2D6",
+          "keyLightIntensity": 1.8,
+          "keyLightPos": [
+            3.2,
+            6.2,
+            4.4
+          ],
+          "lampIntensity": 1.55,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.22,
+          "visibleGroups": [
+            "corkboard_and_lamp",
+            "dorm_window",
+            "workbench_and_machine"
+          ],
+          "hiddenGroups": [
+            "chalkboard_wall"
+          ],
+          "weather": "dust_motes",
+          "ambienceMood": "dorm_day"
+        },
+        "chalkboard_angle": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#2B4536",
+            "#21362B"
+          ],
+          "wallTintHex": "#596356",
+          "ambientIntensity": 1.05,
+          "keyLightHex": "#FFEED0",
+          "keyLightIntensity": 1.55,
+          "keyLightPos": [
+            3.8,
+            5.8,
+            4.8
+          ],
+          "lampIntensity": 0.65,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.08,
+          "visibleGroups": [
+            "chalkboard_wall"
+          ],
+          "hiddenGroups": [
+            "corkboard_and_lamp",
+            "dorm_window",
+            "workbench_and_machine"
+          ],
+          "weather": "dust_motes",
+          "ambienceMood": "dorm_day"
+        },
+        "surge_night": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#1A212C",
+            "#11161F"
+          ],
+          "wallTintHex": "#66695C",
+          "ambientIntensity": 0.62,
+          "keyLightHex": "#B2CCE8",
+          "keyLightIntensity": 0.85,
+          "keyLightPos": [
+            2.5,
+            5.2,
+            3.6
+          ],
+          "lampIntensity": 0.85,
+          "emeraldCoilIntensity": 2.15,
+          "godRayOpacity": 0,
+          "visibleGroups": [
+            "corkboard_and_lamp",
+            "dorm_window",
+            "workbench_and_machine"
+          ],
+          "hiddenGroups": [
+            "chalkboard_wall"
+          ],
+          "weather": "sparks",
+          "ambienceMood": "coil_surge"
+        },
+        "aftermath_dim": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#2A303C",
+            "#1D222B"
+          ],
+          "wallTintHex": "#868478",
+          "ambientIntensity": 0.72,
+          "keyLightHex": "#CEDBEF",
+          "keyLightIntensity": 1.05,
+          "keyLightPos": [
+            -2.8,
+            5.4,
+            3.8
+          ],
+          "lampIntensity": 0.45,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.06,
+          "visibleGroups": [
+            "corkboard_and_lamp",
+            "dorm_window",
+            "workbench_and_machine"
+          ],
+          "hiddenGroups": [
+            "chalkboard_wall"
+          ],
+          "weather": "ash",
+          "ambienceMood": "aftermath_breeze"
+        }
+      },
+      "cameras": {
+        "wide_dorm": {
+          "pos": [
+            -0.25,
+            1.95,
+            6.75
+          ],
+          "lookAt": [
+            0.35,
+            1.38,
+            -0.75
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "doorway",
+            "desk_surface",
+            "floor_front",
+            "window_vista",
+            "hand_prop_R"
+          ]
+        },
+        "mcu_victor_desk": {
+          "pos": [
+            0.42,
+            1.56,
+            3.65
+          ],
+          "lookAt": [
+            0.68,
+            1.38,
+            -0.65
+          ],
+          "fov": 34,
+          "framesSlots": [
+            "actor_right",
+            "desk_surface",
+            "hand_prop_R"
+          ]
+        },
+        "chalkboard_medium": {
+          "pos": [
+            -0.45,
+            1.52,
+            4.55
+          ],
+          "lookAt": [
+            -0.45,
+            1.35,
+            -0.45
+          ],
+          "fov": 35,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "wall_focus",
+            "hand_prop_R"
+          ]
+        },
+        "two_shot_warn": {
+          "pos": [
+            -0.1,
+            1.56,
+            4.7
+          ],
+          "lookAt": [
+            0.15,
+            1.32,
+            -0.4
+          ],
+          "fov": 35,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "desk_surface",
+            "hand_prop_R"
+          ]
+        },
+        "doorway_finale": {
+          "pos": [
+            -3.15,
+            1.55,
+            3.65
+          ],
+          "lookAt": [
+            -3.15,
+            1.36,
+            -1.2
+          ],
+          "fov": 36,
+          "framesSlots": [
+            "doorway",
+            "hand_prop_R"
+          ]
+        }
+      },
+      "slots": {
+        "actor_left": {
+          "pos": [
+            -0.85,
+            0,
+            -0.15
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "actor_center": {
+          "pos": [
+            0,
+            0,
+            -0.25
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "front",
+          "mountType": "world"
+        },
+        "actor_right": {
+          "pos": [
+            0.68,
+            0,
+            -0.25
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "left",
+          "mountType": "world"
+        },
+        "doorway": {
+          "pos": [
+            -3.15,
+            0,
+            -1.2
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "front",
+          "mountType": "world"
+        },
+        "desk_surface": {
+          "pos": [
+            1.6,
+            1.38,
+            -1.07
+          ],
+          "defaultScale": 0.84,
+          "mountType": "world"
+        },
+        "floor_front": {
+          "pos": [
+            0,
+            0.42,
+            0.65
+          ],
+          "defaultScale": 0.72,
+          "mountType": "world"
+        },
+        "wall_focus": {
+          "pos": [
+            -0.55,
+            2.15,
+            -2.25
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "hand_prop_R": {
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "defaultScale": 0.56,
+          "mountType": "actor_hand_R"
+        },
+        "window_vista": {
+          "pos": [
+            0.35,
+            2.35,
+            -2.35
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        }
+      },
+      "baseProps": [
+        "dorm_doorway",
+        "crimson_rug",
+        "oak_floor"
+      ],
+      "groupProps": {
+        "corkboard_and_lamp": [
+          "banker_lamp",
+          "corkboard_blueprints",
+          "credenza"
+        ],
+        "dorm_window": [
+          "dorm_window",
+          "campus_view"
+        ],
+        "workbench_and_machine": [
+          "brass_headset",
+          "mahogany_workbench",
+          "knife_switch_console",
+          "copper_coils",
+          "tesla_tower"
+        ],
+        "chalkboard_wall": [
+          "chalkboard_equations",
+          "chalkboard"
+        ]
+      }
+    },
+    "street_exterior": {
+      "id": "street_exterior",
+      "kind": "procedural_r3f",
+      "states": {
+        "day_clear": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#A6CBE8",
+            "#D9E8F5"
+          ],
+          "wallTintHex": "#B67B62",
+          "ambientIntensity": 1.35,
+          "keyLightHex": "#FFF5DD",
+          "keyLightIntensity": 1.85,
+          "keyLightPos": [
+            4,
+            7.2,
+            5.2
+          ],
+          "lampIntensity": 0.15,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.16,
+          "visibleGroups": [
+            "street_lamp",
+            "newsstand_crate",
+            "archway_door",
+            "skyline_facade"
+          ],
+          "hiddenGroups": [],
+          "weather": "dust_motes",
+          "ambienceMood": "street_wind"
+        },
+        "dusk_amber": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#3A3252",
+            "#C26C52"
+          ],
+          "wallTintHex": "#7E5449",
+          "ambientIntensity": 0.9,
+          "keyLightHex": "#FFBA86",
+          "keyLightIntensity": 1.35,
+          "keyLightPos": [
+            -4.5,
+            4.8,
+            4.4
+          ],
+          "lampIntensity": 1.6,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.1,
+          "visibleGroups": [
+            "street_lamp",
+            "newsstand_crate",
+            "archway_door",
+            "skyline_facade"
+          ],
+          "hiddenGroups": [],
+          "weather": "dust_motes",
+          "ambienceMood": "street_wind"
+        },
+        "midnight_rain": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#141D2E",
+            "#0C1220"
+          ],
+          "wallTintHex": "#4C5566",
+          "ambientIntensity": 0.68,
+          "keyLightHex": "#9EC0E6",
+          "keyLightIntensity": 0.95,
+          "keyLightPos": [
+            -3,
+            6.2,
+            4.5
+          ],
+          "lampIntensity": 2.25,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.14,
+          "visibleGroups": [
+            "street_lamp",
+            "newsstand_crate",
+            "archway_door",
+            "skyline_facade"
+          ],
+          "hiddenGroups": [],
+          "weather": "rain",
+          "ambienceMood": "street_wind"
+        }
+      },
+      "cameras": {
+        "wide_street": {
+          "pos": [
+            0,
+            1.92,
+            6.85
+          ],
+          "lookAt": [
+            0,
+            1.28,
+            -0.5
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "doorway",
+            "desk_surface",
+            "floor_front",
+            "wall_focus",
+            "window_vista",
+            "hand_prop_R"
+          ]
+        },
+        "mcu_center": {
+          "pos": [
+            0.05,
+            1.48,
+            4.75
+          ],
+          "lookAt": [
+            0.05,
+            1.16,
+            0.1
+          ],
+          "fov": 37,
+          "framesSlots": [
+            "actor_center",
+            "floor_front",
+            "wall_focus",
+            "hand_prop_R"
+          ]
+        },
+        "two_shot_street": {
+          "pos": [
+            0,
+            1.62,
+            5.55
+          ],
+          "lookAt": [
+            0,
+            1.24,
+            0
+          ],
+          "fov": 37,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "floor_front",
+            "wall_focus",
+            "hand_prop_R"
+          ]
+        },
+        "doorway_angle": {
+          "pos": [
+            -1.45,
+            1.62,
+            5.35
+          ],
+          "lookAt": [
+            -1.65,
+            1.22,
+            -0.65
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "doorway",
+            "actor_left",
+            "actor_center",
+            "floor_front",
+            "hand_prop_R"
+          ]
+        }
+      },
+      "slots": {
+        "actor_left": {
+          "pos": [
+            -1.45,
+            0,
+            0.2
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "actor_center": {
+          "pos": [
+            0,
+            0,
+            0.15
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "front",
+          "mountType": "world"
+        },
+        "actor_right": {
+          "pos": [
+            1.45,
+            0,
+            0.2
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "left",
+          "mountType": "world"
+        },
+        "doorway": {
+          "pos": [
+            -2.75,
+            0,
+            -1.25
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "desk_surface": {
+          "pos": [
+            1.85,
+            1.15,
+            -0.6
+          ],
+          "defaultScale": 0.72,
+          "mountType": "world"
+        },
+        "floor_front": {
+          "pos": [
+            0.2,
+            0.42,
+            0.85
+          ],
+          "defaultScale": 0.68,
+          "mountType": "world"
+        },
+        "wall_focus": {
+          "pos": [
+            0,
+            2.05,
+            -2.32
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "hand_prop_R": {
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "defaultScale": 0.56,
+          "mountType": "actor_hand_R"
+        },
+        "window_vista": {
+          "pos": [
+            2.25,
+            2.05,
+            -2.28
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        }
+      },
+      "baseProps": [
+        "cobblestones",
+        "streetlamp",
+        "storefront_archway",
+        "brick_facade",
+        "street_sidewalk"
+      ],
+      "groupProps": {
+        "street_lamp": [
+          "streetlamp",
+          "lamp_cone"
+        ],
+        "newsstand_crate": [
+          "street_crate",
+          "newspaper_rack"
+        ],
+        "archway_door": [
+          "storefront_archway",
+          "street_doorway"
+        ],
+        "skyline_facade": [
+          "brick_facade",
+          "lit_windows"
+        ]
+      }
+    },
+    "office_council": {
+      "id": "office_council",
+      "kind": "procedural_r3f",
+      "states": {
+        "council_day": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#D5CEBF",
+            "#BCB4A4"
+          ],
+          "wallTintHex": "#C7BDA9",
+          "ambientIntensity": 1.22,
+          "keyLightHex": "#FFF2DA",
+          "keyLightIntensity": 1.65,
+          "keyLightPos": [
+            3.2,
+            6,
+            4.6
+          ],
+          "lampIntensity": 1.15,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.16,
+          "visibleGroups": [
+            "council_table",
+            "wall_map",
+            "council_window",
+            "council_door"
+          ],
+          "hiddenGroups": [],
+          "weather": "dust_motes",
+          "ambienceMood": "office_hum"
+        },
+        "council_night": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#1A2332",
+            "#101622"
+          ],
+          "wallTintHex": "#4E5758",
+          "ambientIntensity": 0.76,
+          "keyLightHex": "#C7DDF5",
+          "keyLightIntensity": 1.05,
+          "keyLightPos": [
+            2.6,
+            5.4,
+            4.4
+          ],
+          "lampIntensity": 2.1,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.04,
+          "visibleGroups": [
+            "council_table",
+            "wall_map",
+            "council_window",
+            "council_door"
+          ],
+          "hiddenGroups": [],
+          "weather": "dust_motes",
+          "ambienceMood": "office_hum"
+        },
+        "aftermath_smoke": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#232730",
+            "#161920"
+          ],
+          "wallTintHex": "#595A5D",
+          "ambientIntensity": 0.72,
+          "keyLightHex": "#FFE0B5",
+          "keyLightIntensity": 1.05,
+          "keyLightPos": [
+            -2.4,
+            5.2,
+            4.2
+          ],
+          "lampIntensity": 1.75,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.05,
+          "visibleGroups": [
+            "council_table",
+            "wall_map",
+            "council_window",
+            "council_door"
+          ],
+          "hiddenGroups": [],
+          "weather": "ash",
+          "ambienceMood": "office_hum"
+        }
+      },
+      "cameras": {
+        "wide_council": {
+          "pos": [
+            0,
+            1.96,
+            6.85
+          ],
+          "lookAt": [
+            0,
+            1.28,
+            -0.35
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "doorway",
+            "desk_surface",
+            "floor_front",
+            "wall_focus",
+            "window_vista",
+            "hand_prop_R"
+          ]
+        },
+        "table_two_shot": {
+          "pos": [
+            0,
+            1.66,
+            5.35
+          ],
+          "lookAt": [
+            0,
+            1.24,
+            -0.1
+          ],
+          "fov": 37,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "desk_surface",
+            "floor_front",
+            "wall_focus",
+            "hand_prop_R"
+          ]
+        },
+        "desk_focus": {
+          "pos": [
+            0.1,
+            1.64,
+            4.55
+          ],
+          "lookAt": [
+            0.05,
+            1.2,
+            0.15
+          ],
+          "fov": 37,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "desk_surface",
+            "hand_prop_R"
+          ]
+        },
+        "doorway_ambush": {
+          "pos": [
+            -0.85,
+            1.72,
+            6.15
+          ],
+          "lookAt": [
+            -0.85,
+            1.22,
+            -0.45
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "doorway",
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "floor_front",
+            "desk_surface",
+            "hand_prop_R"
+          ]
+        }
+      },
+      "slots": {
+        "actor_left": {
+          "pos": [
+            -1.25,
+            0,
+            -0.25
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "actor_center": {
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "front",
+          "mountType": "world"
+        },
+        "actor_right": {
+          "pos": [
+            1.25,
+            0,
+            -0.25
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "left",
+          "mountType": "world"
+        },
+        "doorway": {
+          "pos": [
+            -2.85,
+            0,
+            -1.45
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "desk_surface": {
+          "pos": [
+            0.05,
+            1.24,
+            0.42
+          ],
+          "defaultScale": 0.72,
+          "mountType": "world"
+        },
+        "floor_front": {
+          "pos": [
+            -0.85,
+            0.4,
+            0.92
+          ],
+          "defaultScale": 0.65,
+          "mountType": "world"
+        },
+        "wall_focus": {
+          "pos": [
+            0.05,
+            2.25,
+            -2.3
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "hand_prop_R": {
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "defaultScale": 0.56,
+          "mountType": "actor_hand_R"
+        },
+        "window_vista": {
+          "pos": [
+            2.75,
+            2.2,
+            -2.3
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        }
+      },
+      "baseProps": [
+        "oak_table",
+        "council_doorway",
+        "wood_paneling",
+        "brass_sconces"
+      ],
+      "groupProps": {
+        "council_table": [
+          "oak_table",
+          "desk_lamp"
+        ],
+        "wall_map": [
+          "harbor_wall_map",
+          "wall_map",
+          "framed_crest"
+        ],
+        "council_window": [
+          "arched_window",
+          "harbor_skyline"
+        ],
+        "council_door": [
+          "council_doorway",
+          "archway"
+        ]
+      }
+    },
+    "outdoor_terrain": {
+      "id": "outdoor_terrain",
+      "kind": "procedural_r3f",
+      "states": {
+        "clear_day": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#9AC8EA",
+            "#D4E9F7"
+          ],
+          "wallTintHex": "#6F8B5C",
+          "ambientIntensity": 1.32,
+          "keyLightHex": "#FFF6DE",
+          "keyLightIntensity": 1.9,
+          "keyLightPos": [
+            4.2,
+            7.5,
+            4.5
+          ],
+          "lampIntensity": 0,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.18,
+          "visibleGroups": [
+            "cliff_rocks",
+            "trail_arch",
+            "coastal_vista"
+          ],
+          "hiddenGroups": [],
+          "weather": "dust_motes",
+          "ambienceMood": "outdoor_breeze"
+        },
+        "dusk_ridge": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#342F4D",
+            "#B66A4E"
+          ],
+          "wallTintHex": "#4E584A",
+          "ambientIntensity": 0.88,
+          "keyLightHex": "#FFC28A",
+          "keyLightIntensity": 1.4,
+          "keyLightPos": [
+            -4.5,
+            4.8,
+            3.8
+          ],
+          "lampIntensity": 0.6,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.12,
+          "visibleGroups": [
+            "cliff_rocks",
+            "trail_arch",
+            "coastal_vista"
+          ],
+          "hiddenGroups": [],
+          "weather": "dust_motes",
+          "ambienceMood": "outdoor_breeze"
+        },
+        "storm_night": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#111B2B",
+            "#1C2C42"
+          ],
+          "wallTintHex": "#35404D",
+          "ambientIntensity": 0.7,
+          "keyLightHex": "#9EC5EB",
+          "keyLightIntensity": 1.05,
+          "keyLightPos": [
+            -2.8,
+            6.4,
+            4.6
+          ],
+          "lampIntensity": 1.45,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.1,
+          "visibleGroups": [
+            "cliff_rocks",
+            "trail_arch",
+            "coastal_vista"
+          ],
+          "hiddenGroups": [],
+          "weather": "rain",
+          "ambienceMood": "outdoor_breeze"
+        }
+      },
+      "cameras": {
+        "wide_ridge": {
+          "pos": [
+            0,
+            1.92,
+            6.85
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            -0.3
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "doorway",
+            "desk_surface",
+            "floor_front",
+            "wall_focus",
+            "window_vista",
+            "hand_prop_R"
+          ]
+        },
+        "mcu_explorer": {
+          "pos": [
+            0.1,
+            1.48,
+            4.85
+          ],
+          "lookAt": [
+            0.1,
+            1.12,
+            0.25
+          ],
+          "fov": 37,
+          "framesSlots": [
+            "actor_center",
+            "floor_front",
+            "wall_focus",
+            "hand_prop_R"
+          ]
+        },
+        "low_hero_reveal": {
+          "pos": [
+            0.2,
+            1.38,
+            4.55
+          ],
+          "lookAt": [
+            0.2,
+            1.05,
+            0.35
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "actor_center",
+            "floor_front",
+            "hand_prop_R"
+          ]
+        },
+        "ridge_two_shot": {
+          "pos": [
+            0,
+            1.66,
+            5.55
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 37,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "floor_front",
+            "desk_surface",
+            "hand_prop_R"
+          ]
+        }
+      },
+      "slots": {
+        "actor_left": {
+          "pos": [
+            -1.4,
+            0,
+            0.15
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "actor_center": {
+          "pos": [
+            -0.25,
+            0,
+            0.15
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "actor_right": {
+          "pos": [
+            1.4,
+            0,
+            0.15
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "left",
+          "mountType": "world"
+        },
+        "doorway": {
+          "pos": [
+            -2.85,
+            0,
+            -1.05
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "desk_surface": {
+          "pos": [
+            1.55,
+            1,
+            -0.45
+          ],
+          "defaultScale": 0.72,
+          "mountType": "world"
+        },
+        "floor_front": {
+          "pos": [
+            0.65,
+            0.44,
+            0.65
+          ],
+          "defaultScale": 0.78,
+          "mountType": "world"
+        },
+        "wall_focus": {
+          "pos": [
+            0,
+            2.2,
+            -2.5
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "hand_prop_R": {
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "defaultScale": 0.56,
+          "mountType": "actor_hand_R"
+        },
+        "window_vista": {
+          "pos": [
+            2.2,
+            2.2,
+            -3.2
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        }
+      },
+      "baseProps": [
+        "dark_rocks",
+        "muddy_ground",
+        "cliff_ridge",
+        "distant_pines",
+        "lighthouse_beacon"
+      ],
+      "groupProps": {
+        "cliff_rocks": [
+          "dark_rocks",
+          "boulder_slab",
+          "cliff_ridge"
+        ],
+        "trail_arch": [
+          "stone_arch",
+          "trail_gate"
+        ],
+        "coastal_vista": [
+          "lighthouse_beacon",
+          "mountain_peaks",
+          "distant_pines"
+        ]
+      }
+    },
+    "mind_space": {
+      "id": "mind_space",
+      "kind": "procedural_r3f",
+      "states": {
+        "lavender_dream": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#DFD2F2",
+            "#C5B3E6"
+          ],
+          "wallTintHex": "#D6C9EC",
+          "ambientIntensity": 1.35,
+          "keyLightHex": "#FFF6FF",
+          "keyLightIntensity": 1.5,
+          "keyLightPos": [
+            2.5,
+            6,
+            4.5
+          ],
+          "lampIntensity": 0.4,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.14,
+          "visibleGroups": [
+            "memory_rings",
+            "dream_clouds"
+          ],
+          "hiddenGroups": [],
+          "weather": "dust_motes",
+          "ambienceMood": "mind_drone"
+        },
+        "obsidian_memory": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#17152B",
+            "#28234A"
+          ],
+          "wallTintHex": "#252142",
+          "ambientIntensity": 0.82,
+          "keyLightHex": "#B6C4FF",
+          "keyLightIntensity": 1.2,
+          "keyLightPos": [
+            -2,
+            5.5,
+            4.2
+          ],
+          "lampIntensity": 0.9,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0.08,
+          "visibleGroups": [
+            "memory_rings",
+            "dream_clouds"
+          ],
+          "hiddenGroups": [],
+          "weather": "sparks",
+          "ambienceMood": "mind_drone"
+        }
+      },
+      "cameras": {
+        "wide_mind": {
+          "pos": [
+            0,
+            1.85,
+            6.5
+          ],
+          "lookAt": [
+            0,
+            1.3,
+            -0.3
+          ],
+          "fov": 38,
+          "framesSlots": [
+            "actor_left",
+            "actor_center",
+            "actor_right",
+            "doorway",
+            "desk_surface",
+            "floor_front",
+            "wall_focus",
+            "window_vista",
+            "hand_prop_R"
+          ]
+        },
+        "mcu_mind": {
+          "pos": [
+            0,
+            1.5,
+            4.65
+          ],
+          "lookAt": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 37,
+          "framesSlots": [
+            "actor_center",
+            "floor_front",
+            "wall_focus",
+            "hand_prop_R"
+          ]
+        }
+      },
+      "slots": {
+        "actor_left": {
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "actor_center": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "front",
+          "mountType": "world"
+        },
+        "actor_right": {
+          "pos": [
+            1.35,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "left",
+          "mountType": "world"
+        },
+        "doorway": {
+          "pos": [
+            -2.65,
+            0,
+            -1.2
+          ],
+          "defaultScale": 1,
+          "defaultFacing": "right",
+          "mountType": "world"
+        },
+        "desk_surface": {
+          "pos": [
+            1.2,
+            1.18,
+            0
+          ],
+          "defaultScale": 0.78,
+          "mountType": "world"
+        },
+        "floor_front": {
+          "pos": [
+            0,
+            0.55,
+            0.85
+          ],
+          "defaultScale": 0.78,
+          "mountType": "world"
+        },
+        "wall_focus": {
+          "pos": [
+            0,
+            2.25,
+            -2.2
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "hand_prop_R": {
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "defaultScale": 0.56,
+          "mountType": "actor_hand_R"
+        },
+        "window_vista": {
+          "pos": [
+            0,
+            2.4,
+            -3.2
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        }
+      },
+      "baseProps": [
+        "memory_rings",
+        "dream_clouds",
+        "horizon_plane"
+      ],
+      "groupProps": {
+        "memory_rings": [
+          "memory_rings",
+          "floating_monoliths"
+        ],
+        "dream_clouds": [
+          "dream_clouds"
+        ]
+      }
+    },
+    "doc_2d_stage": {
+      "id": "doc_2d_stage",
+      "kind": "2d_document",
+      "states": {
+        "parchment_light": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#FCECC8",
+            "#EBD3A7"
+          ],
+          "wallTintHex": "#FCECC8",
+          "ambientIntensity": 1,
+          "keyLightHex": "#FFFFFF",
+          "keyLightIntensity": 1,
+          "keyLightPos": [
+            0,
+            5,
+            5
+          ],
+          "lampIntensity": 0,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0,
+          "visibleGroups": [],
+          "hiddenGroups": [],
+          "weather": "none",
+          "ambienceMood": "dorm_day"
+        },
+        "diploma_light": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#FFF4DC",
+            "#E8D6B4"
+          ],
+          "wallTintHex": "#FFF4DC",
+          "ambientIntensity": 1,
+          "keyLightHex": "#FFFFFF",
+          "keyLightIntensity": 1,
+          "keyLightPos": [
+            0,
+            5,
+            5
+          ],
+          "lampIntensity": 0,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0,
+          "visibleGroups": [],
+          "hiddenGroups": [],
+          "weather": "none",
+          "ambienceMood": "dorm_day"
+        },
+        "bulletin_dark": {
+          "backdropLuminance": "dark",
+          "skyHex": [
+            "#1A2130",
+            "#101520"
+          ],
+          "wallTintHex": "#1A2130",
+          "ambientIntensity": 1,
+          "keyLightHex": "#FFFFFF",
+          "keyLightIntensity": 1,
+          "keyLightPos": [
+            0,
+            5,
+            5
+          ],
+          "lampIntensity": 0,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0,
+          "visibleGroups": [],
+          "hiddenGroups": [],
+          "weather": "none",
+          "ambienceMood": "office_hum"
+        },
+        "dossier_light": {
+          "backdropLuminance": "light",
+          "skyHex": [
+            "#F2E6CE",
+            "#DED0B4"
+          ],
+          "wallTintHex": "#F2E6CE",
+          "ambientIntensity": 1,
+          "keyLightHex": "#FFFFFF",
+          "keyLightIntensity": 1,
+          "keyLightPos": [
+            0,
+            5,
+            5
+          ],
+          "lampIntensity": 0,
+          "emeraldCoilIntensity": 0,
+          "godRayOpacity": 0,
+          "visibleGroups": [],
+          "hiddenGroups": [],
+          "weather": "none",
+          "ambienceMood": "office_hum"
+        }
+      },
+      "cameras": {
+        "flat_doc": {
+          "pos": [
+            0,
+            0,
+            5
+          ],
+          "lookAt": [
+            0,
+            0,
+            0
+          ],
+          "fov": 35,
+          "framesSlots": [
+            "actor_center",
+            "desk_surface",
+            "wall_focus"
+          ]
+        }
+      },
+      "slots": {
+        "actor_left": {
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "actor_center": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "actor_right": {
+          "pos": [
+            1,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "doorway": {
+          "pos": [
+            -2,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "desk_surface": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "floor_front": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "wall_focus": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        },
+        "hand_prop_R": {
+          "pos": [
+            0.36,
+            1.05,
+            0.14
+          ],
+          "defaultScale": 0.56,
+          "mountType": "actor_hand_R"
+        },
+        "window_vista": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "defaultScale": 1,
+          "mountType": "world"
+        }
+      },
+      "baseProps": [
+        "kinetic_document"
+      ],
+      "groupProps": {}
+    }
+  },
+  "worldStateLedger": [
+    {
+      "shotId": "S1",
+      "timeOfDay": "night",
+      "activeSetId": "street_exterior",
+      "characters": {},
+      "activeProps": [],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S2",
+      "timeOfDay": "night",
+      "activeSetId": "street_exterior",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        }
+      },
+      "activeProps": [
+        "brass_compass"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S3",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S4",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S5",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S6",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S7",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S8",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "investigator",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": []
+    },
+    {
+      "shotId": "S9",
+      "timeOfDay": "night",
+      "activeSetId": "office_council",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "office_council",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S10",
+      "timeOfDay": "night",
+      "activeSetId": "street_exterior",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "street_exterior",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S11",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S12",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key",
+            "storm_lantern"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister",
+        "storm_lantern"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S13",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key",
+            "storm_lantern"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister",
+        "storm_lantern",
+        "iron_chest"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    },
+    {
+      "shotId": "S14",
+      "timeOfDay": "night",
+      "activeSetId": "outdoor_terrain",
+      "characters": {
+        "mara_voss": {
+          "variant": "scarred_soot",
+          "injuries": [
+            "cheek_scar_and_soot"
+          ],
+          "locationSetId": "outdoor_terrain",
+          "carriedProps": [
+            "brass_compass",
+            "silver_key",
+            "storm_lantern"
+          ]
+        },
+        "thorne": {
+          "variant": "official",
+          "injuries": [],
+          "locationSetId": "office_council",
+          "carriedProps": []
+        }
+      },
+      "activeProps": [
+        "brass_compass",
+        "crimson_cipher_ledger",
+        "silver_key",
+        "smoke_canister",
+        "storm_lantern",
+        "iron_chest"
+      ],
+      "persistentFlags": [
+        "mara_voss:cheek_scar_and_soot"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1_auto",
+      "title": "The Bellwether Cipher",
+      "annotatedScript": "[[a:s1_start]] Rain hammered the cobblestones of Alder Street at midnight. [[a:s2_start]] Inspector [[a:s2_intro_mara_voss]] Mara Voss hurried under a flickering streetlamp, clutching a brass [[a:s2_prop_brass_compass]] compass. [[a:s3_start]] Inside the Harbor Council Chamber, Councilor [[a:s3_intro_thorne]] Thorne [[a:s4_start]] slammed a crimson cipher [[a:s4_prop_crimson_cipher_ledger]] ledger onto the oak table. [[a:s5_start]] A breaking news bulletin flashed across the city: [[a:s5_headline]] Harbor Vault Missing. [[a:s6_start]] Thorne handed Mara a notched silver [[a:s6_prop_silver_key]] key and [[a:s7_start]] pointed toward [[a:s7_point]] the harbor wall map. [[a:s8_start]] Suddenly, a rigged smoke [[a:s8_prop_smoke_canister]] canister hissed from the doorway [[a:s9_start]] and [[a:s9_blast]] burst across Mara's coat, leaving a sharp scar across her cheek. [[a:s10_start]] Wiping soot from her brow, Mara stepped through the archway into the storm. [[a:s11_start]] High on the windy cliffside ridge, she [[a:s12_start]] raised an oil storm [[a:s12_prop_storm_lantern]] lantern above the dark rocks. [[a:s13_start]] The [[a:s13_prop_storm_lantern]] lantern beam caught a sunken iron [[a:s13_prop_iron_chest]] chest half-buried in the mud. [[a:s14_start]] Mara [[a:s14_unlock]] unlocked the lid—and [[a:s14_froze]] froze at what was waiting inside.",
+      "endHoldSec": 1,
+      "shots": [
+        {
+          "id": "S1",
+          "archetype": "T1",
+          "spokenClause": "Rain hammered the cobblestones of Alder Street at midnight.",
+          "sync": {
+            "startAnchorId": "s1_start",
+            "cutRule": "EXACT",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "street_exterior",
+            "state": "midnight_rain",
+            "cameraPreset": "wide_street",
+            "cameraMotion": {
+              "type": "dolly",
+              "amount": 0.05,
+              "dollyDelta": [
+                0.35,
+                0.01,
+                -0.35
+              ],
+              "easing": "linear",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [],
+          "shotProps": [],
+          "vfx": [],
+          "overlay": {
+            "kind": "diegetic_sign",
+            "style": "street_sign",
+            "title": "Alder Street",
+            "subtitle": "MIDNIGHT",
+            "position": "top_left",
+            "triggerAnchorId": "s1_start",
+            "offsetMs": 0
+          },
+          "audio": {
+            "musicCue": {
+              "mood": "M3",
+              "trackId": "m3_noir_chamber",
+              "transition": "start",
+              "fadeMs": 140,
+              "gainDb": -19
+            },
+            "sfx": [],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S1",
+            "timeOfDay": "night",
+            "activeSetId": "street_exterior",
+            "characters": {},
+            "activeProps": [],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "stage_street_exterior"
+            ],
+            "requiredProps": [
+              "diegetic_sign_alder_street",
+              "cobblestones"
+            ],
+            "requiredAction": "Rain hammered the cobblestones of Alder Street at midnight.",
+            "forbiddenDetails": [
+              "unrelated_filler_props"
+            ]
+          }
+        },
+        {
+          "id": "S2",
+          "archetype": "T3",
+          "spokenClause": "Inspector Mara Voss hurried under a flickering streetlamp, clutching a brass compass.",
+          "sync": {
+            "startAnchorId": "s2_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "street_exterior",
+            "state": "midnight_rain",
+            "cameraPreset": "wide_street",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "mara_voss",
+              "variant": "investigator",
+              "slot": "actor_center",
+              "facing": "right",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "worried",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "raised",
+                "lookTarget": "right"
+              },
+              "initialCarryProp": "none",
+              "walkOnEntry": {
+                "fromSlot": "actor_left",
+                "toSlot": "actor_center",
+                "durationMs": 1350
+              },
+              "actions": []
+            }
+          ],
+          "shotProps": [
+            {
+              "id": "S2_brass_compass",
+              "propId": "brass_compass",
+              "slot": "hand_prop_R",
+              "attachActorId": "mara_voss",
+              "scale": 0.92,
+              "initiallyVisible": true,
+              "behaviors": [
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s2_prop_brass_compass",
+                  "offsetMs": 0,
+                  "durationMs": 380
+                }
+              ]
+            }
+          ],
+          "vfx": [],
+          "overlay": {
+            "kind": "intro_callout",
+            "targetActorId": "mara_voss",
+            "text": "mara voss",
+            "side": "left",
+            "theme": "auto",
+            "triggerAnchorId": "s2_intro_mara_voss",
+            "offsetMs": 0
+          },
+          "audio": {
+            "sfx": [
+              {
+                "id": "cloth_whoosh",
+                "triggerAnchorId": "s2_start",
+                "offsetMs": 120,
+                "gainDb": -16
+              },
+              {
+                "id": "ui_pop",
+                "triggerAnchorId": "s2_intro_mara_voss",
+                "offsetMs": 0,
+                "gainDb": -14
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S2",
+            "timeOfDay": "night",
+            "activeSetId": "street_exterior",
+            "characters": {
+              "mara_voss": {
+                "variant": "investigator",
+                "injuries": [],
+                "locationSetId": "street_exterior",
+                "carriedProps": [
+                  "brass_compass"
+                ]
+              }
+            },
+            "activeProps": [
+              "brass_compass"
+            ],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "mara_voss"
+            ],
+            "requiredProps": [
+              "callout_mara_voss",
+              "brass_compass",
+              "streetlamp"
+            ],
+            "requiredAction": "Inspector Mara Voss hurried under a flickering streetlamp, clutching a brass compass.",
+            "forbiddenDetails": [
+              "black_callout_ink"
+            ]
+          }
+        },
+        {
+          "id": "S3",
+          "archetype": "T3",
+          "spokenClause": "Inside the Harbor Council Chamber, Councilor Thorne",
+          "sync": {
+            "startAnchorId": "s3_start",
+            "cutRule": "CUT_PRELAP",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "office_council",
+            "state": "council_night",
+            "cameraPreset": "desk_focus",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "thorne",
+              "variant": "official",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "rest",
+                "lookTarget": "camera"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            }
+          ],
+          "shotProps": [],
+          "vfx": [],
+          "overlay": {
+            "kind": "intro_callout",
+            "targetActorId": "thorne",
+            "text": "councilor thorne",
+            "side": "left",
+            "theme": "auto",
+            "triggerAnchorId": "s3_intro_thorne",
+            "offsetMs": 0
+          },
+          "audio": {
+            "sfx": [
+              {
+                "id": "ui_pop",
+                "triggerAnchorId": "s3_intro_thorne",
+                "offsetMs": 0,
+                "gainDb": -14
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S3",
+            "timeOfDay": "night",
+            "activeSetId": "office_council",
+            "characters": {
+              "mara_voss": {
+                "variant": "investigator",
+                "injuries": [],
+                "locationSetId": "street_exterior",
+                "carriedProps": [
+                  "brass_compass"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass"
+            ],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "thorne"
+            ],
+            "requiredProps": [
+              "callout_councilor_thorne"
+            ],
+            "requiredAction": "Inside the Harbor Council Chamber, Councilor Thorne",
+            "forbiddenDetails": [
+              "black_callout_ink"
+            ]
+          }
+        },
+        {
+          "id": "S4",
+          "archetype": "T2",
+          "spokenClause": "slammed a crimson cipher ledger onto the oak table.",
+          "sync": {
+            "startAnchorId": "s4_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "office_council",
+            "state": "council_night",
+            "cameraPreset": "wide_council",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "thorne",
+              "variant": "official",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "half_lidded",
+                "brows": "angry",
+                "mouth": "frown",
+                "armL": "cross",
+                "armR": "rest",
+                "lookTarget": "prop"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            }
+          ],
+          "shotProps": [
+            {
+              "id": "S4_crimson_cipher_ledger",
+              "propId": "crimson_cipher_ledger",
+              "slot": "desk_surface",
+              "scale": 1,
+              "initiallyVisible": false,
+              "behaviors": [
+                {
+                  "type": "appear",
+                  "triggerAnchorId": "s4_prop_crimson_cipher_ledger",
+                  "offsetMs": 0,
+                  "durationMs": 180
+                },
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s4_prop_crimson_cipher_ledger",
+                  "offsetMs": 180,
+                  "durationMs": 360
+                }
+              ]
+            }
+          ],
+          "vfx": [],
+          "audio": {
+            "sfx": [
+              {
+                "id": "stamp_thunk",
+                "triggerAnchorId": "s4_prop_crimson_cipher_ledger",
+                "offsetMs": 0,
+                "gainDb": -10
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S4",
+            "timeOfDay": "night",
+            "activeSetId": "office_council",
+            "characters": {
+              "mara_voss": {
+                "variant": "investigator",
+                "injuries": [],
+                "locationSetId": "street_exterior",
+                "carriedProps": [
+                  "brass_compass"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger"
+            ],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "thorne"
+            ],
+            "requiredProps": [
+              "crimson_cipher_ledger",
+              "oak_table"
+            ],
+            "requiredAction": "slammed a crimson cipher ledger onto the oak table.",
+            "forbiddenDetails": [
+              "unrelated_filler_props"
+            ]
+          }
+        },
+        {
+          "id": "S5",
+          "archetype": "T4",
+          "spokenClause": "A breaking news bulletin flashed across the city: Harbor Vault Missing.",
+          "sync": {
+            "startAnchorId": "s5_start",
+            "cutRule": "CUT_LEAD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "doc_2d_stage",
+            "state": "bulletin_dark",
+            "cameraPreset": "flat_doc"
+          },
+          "actors": [],
+          "shotProps": [],
+          "vfx": [],
+          "overlay": {
+            "kind": "broadcast_hud",
+            "channelLabel": "HARBOR CITY WIRE",
+            "badgeText": "BREAKING BULLETIN",
+            "headline": "Harbor Vault Missing",
+            "subheadline": "OFFICIAL COUNCIL EMERGENCY ALERT",
+            "ticker": "HARBOR VAULT MISSING  •  CITYWIDE LOCKDOWN ADVISORY  •  HARBOR COUNCIL DISPATCH",
+            "accentHex": "#D63031",
+            "fullScreenBackdrop": true,
+            "triggerAnchorId": "s5_start",
+            "offsetMs": 0
+          },
+          "audio": {
+            "sfx": [
+              {
+                "id": "alarm_chirp",
+                "triggerAnchorId": "s5_headline",
+                "offsetMs": 0,
+                "gainDb": -11
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S5",
+            "timeOfDay": "night",
+            "activeSetId": "office_council",
+            "characters": {
+              "mara_voss": {
+                "variant": "investigator",
+                "injuries": [],
+                "locationSetId": "street_exterior",
+                "carriedProps": [
+                  "brass_compass"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger"
+            ],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "headline_broadcast"
+            ],
+            "requiredProps": [
+              "broadcast_headline_hud"
+            ],
+            "requiredAction": "Display 2D breaking news bulletin: \"Harbor Vault Missing\"",
+            "forbiddenDetails": [
+              "puppet_actors"
+            ]
+          }
+        },
+        {
+          "id": "S6",
+          "archetype": "T1",
+          "spokenClause": "Thorne handed Mara a notched silver key and",
+          "sync": {
+            "startAnchorId": "s6_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "office_council",
+            "state": "council_night",
+            "cameraPreset": "wide_council",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "thorne",
+              "variant": "official",
+              "slot": "actor_left",
+              "facing": "right",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "rest",
+                "lookTarget": "camera"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            },
+            {
+              "characterId": "mara_voss",
+              "variant": "investigator",
+              "slot": "actor_right",
+              "facing": "left",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "rest",
+                "lookTarget": "camera"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            }
+          ],
+          "shotProps": [
+            {
+              "id": "S6_silver_key",
+              "propId": "silver_key",
+              "slot": "hand_prop_R",
+              "attachActorId": "thorne",
+              "scale": 0.9,
+              "initiallyVisible": true,
+              "behaviors": [
+                {
+                  "type": "move_to_slot",
+                  "triggerAnchorId": "s6_prop_silver_key",
+                  "offsetMs": 0,
+                  "durationMs": 520,
+                  "targetSlot": "hand_prop_R",
+                  "targetActorId": "mara_voss"
+                },
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s6_prop_silver_key",
+                  "offsetMs": 260,
+                  "durationMs": 340
+                }
+              ]
+            }
+          ],
+          "vfx": [],
+          "audio": {
+            "sfx": [
+              {
+                "id": "metal_clink",
+                "triggerAnchorId": "s6_prop_silver_key",
+                "offsetMs": 0,
+                "gainDb": -12
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S6",
+            "timeOfDay": "night",
+            "activeSetId": "office_council",
+            "characters": {
+              "mara_voss": {
+                "variant": "investigator",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key"
+            ],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "thorne",
+              "mara_voss"
+            ],
+            "requiredProps": [
+              "silver_key"
+            ],
+            "requiredAction": "Thorne handed Mara a notched silver key and",
+            "forbiddenDetails": [
+              "unrelated_filler_props"
+            ]
+          }
+        },
+        {
+          "id": "S7",
+          "archetype": "T1",
+          "spokenClause": "pointed toward the harbor wall map.",
+          "sync": {
+            "startAnchorId": "s7_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "office_council",
+            "state": "council_night",
+            "cameraPreset": "wide_council",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "thorne",
+              "variant": "official",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "raised",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "point",
+                "lookTarget": "prop"
+              },
+              "initialCarryProp": "none",
+              "actions": [
+                {
+                  "triggerAnchorId": "s7_point",
+                  "offsetMs": 0,
+                  "patchPose": {
+                    "brows": "raised",
+                    "armR": "point",
+                    "lookTarget": "prop"
+                  }
+                }
+              ]
+            }
+          ],
+          "shotProps": [],
+          "vfx": [],
+          "audio": {
+            "sfx": [],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S7",
+            "timeOfDay": "night",
+            "activeSetId": "office_council",
+            "characters": {
+              "mara_voss": {
+                "variant": "investigator",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key"
+            ],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "thorne"
+            ],
+            "requiredProps": [
+              "harbor_wall_map"
+            ],
+            "requiredAction": "pointed toward the harbor wall map.",
+            "forbiddenDetails": [
+              "unrelated_filler_props"
+            ]
+          }
+        },
+        {
+          "id": "S8",
+          "archetype": "T1",
+          "spokenClause": "Suddenly, a rigged smoke canister hissed from the doorway",
+          "sync": {
+            "startAnchorId": "s8_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "office_council",
+            "state": "aftermath_smoke",
+            "cameraPreset": "wide_council",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "thorne",
+              "variant": "official",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "rest",
+                "lookTarget": "camera"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            }
+          ],
+          "shotProps": [
+            {
+              "id": "S8_smoke_canister",
+              "propId": "smoke_canister",
+              "slot": "doorway",
+              "scale": 0.95,
+              "initiallyVisible": true,
+              "behaviors": [
+                {
+                  "type": "drop_and_roll",
+                  "triggerAnchorId": "s8_prop_smoke_canister",
+                  "offsetMs": 0,
+                  "durationMs": 780,
+                  "targetSlot": "floor_front"
+                }
+              ]
+            }
+          ],
+          "vfx": [],
+          "audio": {
+            "sfx": [
+              {
+                "id": "hiss_canister",
+                "triggerAnchorId": "s8_prop_smoke_canister",
+                "offsetMs": 0,
+                "gainDb": -10
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S8",
+            "timeOfDay": "night",
+            "activeSetId": "office_council",
+            "characters": {
+              "mara_voss": {
+                "variant": "investigator",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key",
+              "smoke_canister"
+            ],
+            "persistentFlags": []
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "thorne"
+            ],
+            "requiredProps": [
+              "smoke_canister",
+              "council_doorway"
+            ],
+            "requiredAction": "Suddenly, a rigged smoke canister hissed from the doorway",
+            "forbiddenDetails": [
+              "unrelated_filler_props"
+            ]
+          }
+        },
+        {
+          "id": "S9",
+          "archetype": "T6",
+          "spokenClause": "and burst across Mara's coat, leaving a sharp scar across her cheek.",
+          "sync": {
+            "startAnchorId": "s9_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "office_council",
+            "state": "aftermath_smoke",
+            "cameraPreset": "wide_council",
+            "cameraMotion": {
+              "type": "shake",
+              "amount": 0.06,
+              "easing": "dampedShake",
+              "shakeTriggerAnchorId": "s9_blast",
+              "shakeDurationMs": 500,
+              "shakeIntensity": 0.24,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "mara_voss",
+              "variant": "investigator",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "wide",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "armL": "raised",
+                "armR": "raised",
+                "lookTarget": "camera"
+              },
+              "initialCarryProp": "none",
+              "actions": [
+                {
+                  "triggerAnchorId": "s9_blast",
+                  "offsetMs": 34,
+                  "patchPose": {
+                    "eyes": "wide",
+                    "brows": "worried",
+                    "mouth": "open_gasp",
+                    "armL": "raised",
+                    "armR": "raised",
+                    "headTiltDeg": -6
+                  },
+                  "swapVariant": "scarred_soot"
+                }
+              ]
+            }
+          ],
+          "shotProps": [],
+          "vfx": [
+            {
+              "id": "S9_flash",
+              "preset": "flash_1f",
+              "triggerAnchorId": "s9_blast",
+              "offsetMs": 0,
+              "durationMs": 34,
+              "colorHex": "#FFFFFF",
+              "slot": "actor_center",
+              "scale": 1
+            },
+            {
+              "id": "S9_smoke",
+              "preset": "smoke_dust_burst",
+              "triggerAnchorId": "s9_blast",
+              "offsetMs": 34,
+              "durationMs": 1100,
+              "slot": "actor_center",
+              "scale": 1.25
+            }
+          ],
+          "audio": {
+            "musicCue": {
+              "mood": "M4",
+              "trackId": "m4_brooding_tension",
+              "transition": "crossfade",
+              "fadeMs": 320,
+              "gainDb": -18
+            },
+            "sfx": [
+              {
+                "id": "emerald_blast",
+                "triggerAnchorId": "s9_blast",
+                "offsetMs": 0,
+                "gainDb": -9
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S9",
+            "timeOfDay": "night",
+            "activeSetId": "office_council",
+            "characters": {
+              "mara_voss": {
+                "variant": "scarred_soot",
+                "injuries": [
+                  "cheek_scar_and_soot"
+                ],
+                "locationSetId": "office_council",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key",
+              "smoke_canister"
+            ],
+            "persistentFlags": [
+              "mara_voss:cheek_scar_and_soot"
+            ]
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "mara_voss"
+            ],
+            "requiredProps": [
+              "oak_table"
+            ],
+            "requiredAction": "and burst across Mara's coat, leaving a sharp scar across her cheek.",
+            "forbiddenDetails": [
+              "unrelated_filler_props"
+            ]
+          }
+        },
+        {
+          "id": "S10",
+          "archetype": "T1",
+          "spokenClause": "Wiping soot from her brow, Mara stepped through the archway into the storm.",
+          "sync": {
+            "startAnchorId": "s10_start",
+            "cutRule": "CUT_PRELAP",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "street_exterior",
+            "state": "midnight_rain",
+            "cameraPreset": "wide_street",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "mara_voss",
+              "variant": "scarred_soot",
+              "slot": "actor_center",
+              "facing": "right",
+              "initialPose": {
+                "eyes": "half_lidded",
+                "brows": "angry",
+                "mouth": "frown",
+                "armL": "cross",
+                "armR": "rest",
+                "lookTarget": "prop"
+              },
+              "initialCarryProp": "none",
+              "walkOnEntry": {
+                "fromSlot": "doorway",
+                "toSlot": "actor_center",
+                "durationMs": 1350
+              },
+              "actions": []
+            }
+          ],
+          "shotProps": [],
+          "vfx": [],
+          "audio": {
+            "sfx": [
+              {
+                "id": "cloth_whoosh",
+                "triggerAnchorId": "s10_start",
+                "offsetMs": 120,
+                "gainDb": -16
+              }
+            ],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S10",
+            "timeOfDay": "night",
+            "activeSetId": "street_exterior",
+            "characters": {
+              "mara_voss": {
+                "variant": "scarred_soot",
+                "injuries": [
+                  "cheek_scar_and_soot"
+                ],
+                "locationSetId": "street_exterior",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key",
+              "smoke_canister"
+            ],
+            "persistentFlags": [
+              "mara_voss:cheek_scar_and_soot"
+            ]
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "mara_voss_scarred_soot"
+            ],
+            "requiredProps": [
+              "storefront_archway"
+            ],
+            "requiredAction": "Wiping soot from her brow, Mara stepped through the archway into the storm.",
+            "forbiddenDetails": [
+              "unscarred_mara_voss"
+            ]
+          }
+        },
+        {
+          "id": "S11",
+          "archetype": "T1",
+          "spokenClause": "High on the windy cliffside ridge, she",
+          "sync": {
+            "startAnchorId": "s11_start",
+            "cutRule": "CUT_PRELAP",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "outdoor_terrain",
+            "state": "storm_night",
+            "cameraPreset": "wide_ridge",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "mara_voss",
+              "variant": "scarred_soot",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "rest",
+                "lookTarget": "camera"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            }
+          ],
+          "shotProps": [],
+          "vfx": [],
+          "audio": {
+            "sfx": [],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S11",
+            "timeOfDay": "night",
+            "activeSetId": "outdoor_terrain",
+            "characters": {
+              "mara_voss": {
+                "variant": "scarred_soot",
+                "injuries": [
+                  "cheek_scar_and_soot"
+                ],
+                "locationSetId": "outdoor_terrain",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key",
+              "smoke_canister"
+            ],
+            "persistentFlags": [
+              "mara_voss:cheek_scar_and_soot"
+            ]
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "mara_voss_scarred_soot"
+            ],
+            "requiredProps": [
+              "cliff_ridge"
+            ],
+            "requiredAction": "High on the windy cliffside ridge, she",
+            "forbiddenDetails": [
+              "unscarred_mara_voss"
+            ]
+          }
+        },
+        {
+          "id": "S12",
+          "archetype": "T1",
+          "spokenClause": "raised an oil storm lantern above the dark rocks.",
+          "sync": {
+            "startAnchorId": "s12_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "outdoor_terrain",
+            "state": "storm_night",
+            "cameraPreset": "low_hero_reveal",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "mara_voss",
+              "variant": "scarred_soot",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "raised",
+                "lookTarget": "prop"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            }
+          ],
+          "shotProps": [
+            {
+              "id": "S12_storm_lantern",
+              "propId": "storm_lantern",
+              "slot": "hand_prop_R",
+              "attachActorId": "mara_voss",
+              "scale": 0.92,
+              "initiallyVisible": true,
+              "emissiveHex": "#FFD68A",
+              "behaviors": [
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s12_prop_storm_lantern",
+                  "offsetMs": 0,
+                  "durationMs": 380
+                }
+              ]
+            }
+          ],
+          "vfx": [],
+          "audio": {
+            "sfx": [],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S12",
+            "timeOfDay": "night",
+            "activeSetId": "outdoor_terrain",
+            "characters": {
+              "mara_voss": {
+                "variant": "scarred_soot",
+                "injuries": [
+                  "cheek_scar_and_soot"
+                ],
+                "locationSetId": "outdoor_terrain",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key",
+                  "storm_lantern"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key",
+              "smoke_canister",
+              "storm_lantern"
+            ],
+            "persistentFlags": [
+              "mara_voss:cheek_scar_and_soot"
+            ]
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "mara_voss_scarred_soot"
+            ],
+            "requiredProps": [
+              "storm_lantern",
+              "dark_rocks"
+            ],
+            "requiredAction": "raised an oil storm lantern above the dark rocks.",
+            "forbiddenDetails": [
+              "unscarred_mara_voss"
+            ]
+          }
+        },
+        {
+          "id": "S13",
+          "archetype": "T1",
+          "spokenClause": "The lantern beam caught a sunken iron chest half-buried in the mud.",
+          "sync": {
+            "startAnchorId": "s13_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "outdoor_terrain",
+            "state": "storm_night",
+            "cameraPreset": "wide_ridge",
+            "cameraMotion": {
+              "type": "push_in",
+              "amount": 0.06,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "mara_voss",
+              "variant": "scarred_soot",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "normal",
+                "brows": "neutral",
+                "mouth": "neutral",
+                "armL": "rest",
+                "armR": "rest",
+                "lookTarget": "camera"
+              },
+              "initialCarryProp": "none",
+              "actions": []
+            }
+          ],
+          "shotProps": [
+            {
+              "id": "S13_storm_lantern",
+              "propId": "storm_lantern",
+              "slot": "hand_prop_R",
+              "attachActorId": "mara_voss",
+              "scale": 0.92,
+              "initiallyVisible": true,
+              "emissiveHex": "#FFD68A",
+              "behaviors": [
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s13_prop_storm_lantern",
+                  "offsetMs": 0,
+                  "durationMs": 380
+                }
+              ]
+            },
+            {
+              "id": "S13_iron_chest",
+              "propId": "iron_chest",
+              "slot": "floor_front",
+              "scale": 1.05,
+              "initiallyVisible": true,
+              "behaviors": [
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s13_prop_iron_chest",
+                  "offsetMs": 0,
+                  "durationMs": 420
+                }
+              ]
+            }
+          ],
+          "vfx": [],
+          "audio": {
+            "sfx": [],
+            "zeroSfxVacuum": false
+          },
+          "worldStateAfter": {
+            "shotId": "S13",
+            "timeOfDay": "night",
+            "activeSetId": "outdoor_terrain",
+            "characters": {
+              "mara_voss": {
+                "variant": "scarred_soot",
+                "injuries": [
+                  "cheek_scar_and_soot"
+                ],
+                "locationSetId": "outdoor_terrain",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key",
+                  "storm_lantern"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key",
+              "smoke_canister",
+              "storm_lantern",
+              "iron_chest"
+            ],
+            "persistentFlags": [
+              "mara_voss:cheek_scar_and_soot"
+            ]
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "mara_voss_scarred_soot"
+            ],
+            "requiredProps": [
+              "storm_lantern",
+              "iron_chest"
+            ],
+            "requiredAction": "The lantern beam caught a sunken iron chest half-buried in the mud.",
+            "forbiddenDetails": [
+              "unscarred_mara_voss"
+            ]
+          }
+        },
+        {
+          "id": "S14",
+          "archetype": "T1",
+          "spokenClause": "Mara unlocked the lid—and froze at what was waiting inside.",
+          "sync": {
+            "startAnchorId": "s14_start",
+            "cutRule": "CUT_STD",
+            "transitionIn": "hard_cut"
+          },
+          "stage": {
+            "setId": "outdoor_terrain",
+            "state": "storm_night",
+            "cameraPreset": "low_hero_reveal",
+            "cameraMotion": {
+              "type": "pull_out",
+              "amount": 0.08,
+              "easing": "easeOutQuad",
+              "shakeDurationMs": 460,
+              "shakeIntensity": 0.2,
+              "punchScale": 1.12
+            }
+          },
+          "actors": [
+            {
+              "characterId": "mara_voss",
+              "variant": "scarred_soot",
+              "slot": "actor_center",
+              "facing": "front",
+              "initialPose": {
+                "eyes": "angry_squint",
+                "brows": "angry",
+                "mouth": "gritted",
+                "armL": "rest",
+                "armR": "raised",
+                "lookTarget": "prop"
+              },
+              "initialCarryProp": "none",
+              "actions": [
+                {
+                  "triggerAnchorId": "s14_froze",
+                  "offsetMs": 0,
+                  "patchPose": {
+                    "eyes": "wide",
+                    "brows": "worried",
+                    "mouth": "open_gasp",
+                    "armL": "raised",
+                    "lookTarget": "prop"
+                  }
+                }
+              ]
+            }
+          ],
+          "shotProps": [
+            {
+              "id": "S14_iron_chest",
+              "propId": "iron_chest",
+              "slot": "floor_front",
+              "scale": 1.05,
+              "initiallyVisible": true,
+              "emissiveHex": "#FFD68A",
+              "behaviors": [
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s14_start",
+                  "offsetMs": 180,
+                  "durationMs": 450
+                }
+              ]
+            },
+            {
+              "id": "S14_silver_key",
+              "propId": "silver_key",
+              "slot": "hand_prop_R",
+              "attachActorId": "mara_voss",
+              "scale": 0.85,
+              "initiallyVisible": true,
+              "behaviors": [
+                {
+                  "type": "glint",
+                  "triggerAnchorId": "s14_start",
+                  "offsetMs": 80,
+                  "durationMs": 340
+                }
+              ]
+            }
+          ],
+          "vfx": [],
+          "audio": {
+            "musicCue": {
+              "mood": "M2",
+              "trackId": "m2_solo_piano_coda",
+              "transition": "crossfade",
+              "fadeMs": 320,
+              "gainDb": -21
+            },
+            "sfx": [
+              {
+                "id": "metal_clink",
+                "triggerAnchorId": "s14_unlock",
+                "offsetMs": 0,
+                "gainDb": -11
+              }
+            ],
+            "zeroSfxVacuum": true,
+            "zeroSfxTailSec": 1.5
+          },
+          "worldStateAfter": {
+            "shotId": "S14",
+            "timeOfDay": "night",
+            "activeSetId": "outdoor_terrain",
+            "characters": {
+              "mara_voss": {
+                "variant": "scarred_soot",
+                "injuries": [
+                  "cheek_scar_and_soot"
+                ],
+                "locationSetId": "outdoor_terrain",
+                "carriedProps": [
+                  "brass_compass",
+                  "silver_key",
+                  "storm_lantern"
+                ]
+              },
+              "thorne": {
+                "variant": "official",
+                "injuries": [],
+                "locationSetId": "office_council",
+                "carriedProps": []
+              }
+            },
+            "activeProps": [
+              "brass_compass",
+              "crimson_cipher_ledger",
+              "silver_key",
+              "smoke_canister",
+              "storm_lantern",
+              "iron_chest"
+            ],
+            "persistentFlags": [
+              "mara_voss:cheek_scar_and_soot"
+            ]
+          },
+          "literalChecklist": {
+            "requiredEntities": [
+              "mara_voss_scarred_soot"
+            ],
+            "requiredProps": [
+              "iron_chest",
+              "silver_key"
+            ],
+            "requiredAction": "Mara unlocked the lid—and froze at what was waiting inside.",
+            "forbiddenDetails": [
+              "unscarred_mara_voss"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

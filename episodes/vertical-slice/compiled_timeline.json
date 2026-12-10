@@ -1,0 +1,2914 @@
+{
+  "schemaVersion": "2.0.0",
+  "episodeId": "vertical-slice",
+  "title": "The Machine & Expulsion",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 1053,
+  "totalDurationSec": 35.1,
+  "narration": {
+    "cleanText": "At Empire State University, a student named Victor von Doom built a brass copper-coil headset in his dorm room to speak to the dead. His roommate, Reed Richards, walked in uninvited and glanced at Victor's notes. There were three fatal errors in the math. Reed pointed at the page and warned him the circuit would blow. Victor didn't like being corrected—he threw Reed out of the room and pulled the switch anyway. The brass coils flared emerald and detonated across the desk. The university never gave Victor a doctorate. They gave him a one-way ticket out the door—and a brand-new grudge against Reed Richards.",
+    "providerMode": "local_synth_cached",
+    "rawWavPath": "D:\\Gemini Automation Test\\episodes\\vertical-slice\\cache\\narration_raw.wav",
+    "cappedWavPath": "D:\\Gemini Automation Test\\episodes\\vertical-slice\\cache\\narration_capped_48k.wav",
+    "words": [
+      {
+        "index": 0,
+        "word": "At",
+        "charStart": 0,
+        "charEnd": 1,
+        "startSec": 0.08,
+        "endSec": 0.26679166666666665,
+        "peakSec": 0.14537708333333332
+      },
+      {
+        "index": 1,
+        "word": "Empire",
+        "charStart": 3,
+        "charEnd": 8,
+        "startSec": 0.3186875,
+        "endSec": 0.6167916666666666,
+        "peakSec": 0.42302395833333334
+      },
+      {
+        "index": 2,
+        "word": "State",
+        "charStart": 10,
+        "charEnd": 14,
+        "startSec": 0.6686875,
+        "endSec": 0.8724583333333333,
+        "peakSec": 0.7400072916666667
+      },
+      {
+        "index": 3,
+        "word": "University,",
+        "charStart": 16,
+        "charEnd": 26,
+        "startSec": 0.9243333333333333,
+        "endSec": 1.4885,
+        "peakSec": 1.1217916666666667
+      },
+      {
+        "index": 4,
+        "word": "a",
+        "charStart": 28,
+        "charEnd": 28,
+        "startSec": 1.6394375,
+        "endSec": 1.8205625,
+        "peakSec": 1.70283125
+      },
+      {
+        "index": 5,
+        "word": "student",
+        "charStart": 30,
+        "charEnd": 36,
+        "startSec": 1.8724583333333333,
+        "endSec": 2.1705625,
+        "peakSec": 1.9767947916666666
+      },
+      {
+        "index": 6,
+        "word": "named",
+        "charStart": 38,
+        "charEnd": 42,
+        "startSec": 2.2224583333333334,
+        "endSec": 2.426229166666667,
+        "peakSec": 2.2937781250000002
+      },
+      {
+        "index": 7,
+        "word": "Victor",
+        "charStart": 44,
+        "charEnd": 49,
+        "startSec": 2.4781041666666668,
+        "endSec": 2.8298958333333335,
+        "peakSec": 2.60123125
+      },
+      {
+        "index": 8,
+        "word": "von",
+        "charStart": 51,
+        "charEnd": 53,
+        "startSec": 2.8817708333333334,
+        "endSec": 3.0742291666666666,
+        "peakSec": 2.94913125
+      },
+      {
+        "index": 9,
+        "word": "Doom",
+        "charStart": 55,
+        "charEnd": 58,
+        "startSec": 3.1261041666666665,
+        "endSec": 3.3242291666666666,
+        "peakSec": 3.1954479166666667
+      },
+      {
+        "index": 10,
+        "word": "built",
+        "charStart": 60,
+        "charEnd": 64,
+        "startSec": 3.3761041666666665,
+        "endSec": 3.5798958333333335,
+        "peakSec": 3.4474312499999997
+      },
+      {
+        "index": 11,
+        "word": "a",
+        "charStart": 66,
+        "charEnd": 66,
+        "startSec": 3.6317708333333334,
+        "endSec": 3.812895833333333,
+        "peakSec": 3.6951645833333333
+      },
+      {
+        "index": 12,
+        "word": "brass",
+        "charStart": 68,
+        "charEnd": 72,
+        "startSec": 3.8647916666666666,
+        "endSec": 4.0685625,
+        "peakSec": 3.936111458333333
+      },
+      {
+        "index": 13,
+        "word": "copper-coil",
+        "charStart": 74,
+        "charEnd": 84,
+        "startSec": 4.120458333333334,
+        "endSec": 4.50725,
+        "peakSec": 4.255835416666667
+      },
+      {
+        "index": 14,
+        "word": "headset",
+        "charStart": 86,
+        "charEnd": 92,
+        "startSec": 4.559125,
+        "endSec": 4.85725,
+        "peakSec": 4.66346875
+      },
+      {
+        "index": 15,
+        "word": "in",
+        "charStart": 94,
+        "charEnd": 95,
+        "startSec": 4.909125,
+        "endSec": 5.095916666666667,
+        "peakSec": 4.974502083333333
+      },
+      {
+        "index": 16,
+        "word": "his",
+        "charStart": 97,
+        "charEnd": 99,
+        "startSec": 5.1478125,
+        "endSec": 5.340270833333333,
+        "peakSec": 5.215172916666666
+      },
+      {
+        "index": 17,
+        "word": "dorm",
+        "charStart": 101,
+        "charEnd": 104,
+        "startSec": 5.392145833333333,
+        "endSec": 5.590270833333333,
+        "peakSec": 5.461489583333333
+      },
+      {
+        "index": 18,
+        "word": "room",
+        "charStart": 106,
+        "charEnd": 109,
+        "startSec": 5.642145833333333,
+        "endSec": 5.840270833333333,
+        "peakSec": 5.711489583333333
+      },
+      {
+        "index": 19,
+        "word": "to",
+        "charStart": 111,
+        "charEnd": 112,
+        "startSec": 5.892145833333333,
+        "endSec": 6.0789375,
+        "peakSec": 5.957522916666667
+      },
+      {
+        "index": 20,
+        "word": "speak",
+        "charStart": 114,
+        "charEnd": 118,
+        "startSec": 6.130833333333333,
+        "endSec": 6.334604166666667,
+        "peakSec": 6.202153125
+      },
+      {
+        "index": 21,
+        "word": "to",
+        "charStart": 120,
+        "charEnd": 121,
+        "startSec": 6.3865,
+        "endSec": 6.573291666666667,
+        "peakSec": 6.451877083333334
+      },
+      {
+        "index": 22,
+        "word": "the",
+        "charStart": 123,
+        "charEnd": 125,
+        "startSec": 6.625166666666667,
+        "endSec": 6.817625,
+        "peakSec": 6.692527083333333
+      },
+      {
+        "index": 23,
+        "word": "dead.",
+        "charStart": 127,
+        "charEnd": 131,
+        "startSec": 6.8695,
+        "endSec": 7.067625,
+        "peakSec": 6.93884375
+      },
+      {
+        "index": 24,
+        "word": "His",
+        "charStart": 133,
+        "charEnd": 135,
+        "startSec": 7.627625,
+        "endSec": 7.820083333333334,
+        "peakSec": 7.6949854166666665
+      },
+      {
+        "index": 25,
+        "word": "roommate,",
+        "charStart": 137,
+        "charEnd": 145,
+        "startSec": 7.871958333333334,
+        "endSec": 8.170083333333332,
+        "peakSec": 7.976302083333334
+      },
+      {
+        "index": 26,
+        "word": "Reed",
+        "charStart": 147,
+        "charEnd": 150,
+        "startSec": 8.321020833333334,
+        "endSec": 8.554791666666667,
+        "peakSec": 8.402840625
+      },
+      {
+        "index": 27,
+        "word": "Richards,",
+        "charStart": 152,
+        "charEnd": 160,
+        "startSec": 8.6066875,
+        "endSec": 8.904791666666666,
+        "peakSec": 8.711023958333334
+      },
+      {
+        "index": 28,
+        "word": "walked",
+        "charStart": 162,
+        "charEnd": 167,
+        "startSec": 9.055729166666667,
+        "endSec": 9.265166666666667,
+        "peakSec": 9.129032291666668
+      },
+      {
+        "index": 29,
+        "word": "in",
+        "charStart": 169,
+        "charEnd": 170,
+        "startSec": 9.3170625,
+        "endSec": 9.503854166666667,
+        "peakSec": 9.382439583333333
+      },
+      {
+        "index": 30,
+        "word": "uninvited",
+        "charStart": 172,
+        "charEnd": 180,
+        "startSec": 9.555729166666667,
+        "endSec": 9.942520833333333,
+        "peakSec": 9.69110625
+      },
+      {
+        "index": 31,
+        "word": "and",
+        "charStart": 182,
+        "charEnd": 184,
+        "startSec": 9.994416666666666,
+        "endSec": 10.186875,
+        "peakSec": 10.061777083333332
+      },
+      {
+        "index": 32,
+        "word": "glanced",
+        "charStart": 186,
+        "charEnd": 192,
+        "startSec": 10.23875,
+        "endSec": 10.4481875,
+        "peakSec": 10.312053125
+      },
+      {
+        "index": 33,
+        "word": "at",
+        "charStart": 194,
+        "charEnd": 195,
+        "startSec": 10.500083333333333,
+        "endSec": 10.686875,
+        "peakSec": 10.565460416666667
+      },
+      {
+        "index": 34,
+        "word": "Victor's",
+        "charStart": 197,
+        "charEnd": 204,
+        "startSec": 10.73875,
+        "endSec": 11.036875,
+        "peakSec": 10.84309375
+      },
+      {
+        "index": 35,
+        "word": "notes.",
+        "charStart": 206,
+        "charEnd": 211,
+        "startSec": 11.08875,
+        "endSec": 11.292520833333333,
+        "peakSec": 11.160069791666666
+      },
+      {
+        "index": 36,
+        "word": "There",
+        "charStart": 213,
+        "charEnd": 217,
+        "startSec": 11.612520833333333,
+        "endSec": 11.816291666666666,
+        "peakSec": 11.683840625
+      },
+      {
+        "index": 37,
+        "word": "were",
+        "charStart": 219,
+        "charEnd": 222,
+        "startSec": 11.8681875,
+        "endSec": 12.066291666666666,
+        "peakSec": 11.937523958333333
+      },
+      {
+        "index": 38,
+        "word": "three",
+        "charStart": 224,
+        "charEnd": 228,
+        "startSec": 12.1181875,
+        "endSec": 12.5281875,
+        "peakSec": 12.261687499999999
+      },
+      {
+        "index": 39,
+        "word": "fatal",
+        "charStart": 230,
+        "charEnd": 234,
+        "startSec": 12.580083333333333,
+        "endSec": 12.990083333333333,
+        "peakSec": 12.723583333333332
+      },
+      {
+        "index": 40,
+        "word": "errors",
+        "charStart": 236,
+        "charEnd": 241,
+        "startSec": 13.041958333333334,
+        "endSec": 13.451958333333334,
+        "peakSec": 13.185458333333333
+      },
+      {
+        "index": 41,
+        "word": "in",
+        "charStart": 243,
+        "charEnd": 244,
+        "startSec": 13.503854166666667,
+        "endSec": 13.690645833333333,
+        "peakSec": 13.56923125
+      },
+      {
+        "index": 42,
+        "word": "the",
+        "charStart": 246,
+        "charEnd": 248,
+        "startSec": 13.742520833333334,
+        "endSec": 13.934979166666666,
+        "peakSec": 13.80988125
+      },
+      {
+        "index": 43,
+        "word": "math.",
+        "charStart": 250,
+        "charEnd": 254,
+        "startSec": 13.986875,
+        "endSec": 14.184979166666666,
+        "peakSec": 14.056211458333333
+      },
+      {
+        "index": 44,
+        "word": "Reed",
+        "charStart": 256,
+        "charEnd": 259,
+        "startSec": 14.504979166666667,
+        "endSec": 14.73875,
+        "peakSec": 14.586798958333333
+      },
+      {
+        "index": 45,
+        "word": "pointed",
+        "charStart": 261,
+        "charEnd": 267,
+        "startSec": 14.790645833333333,
+        "endSec": 15.000083333333333,
+        "peakSec": 14.863948958333333
+      },
+      {
+        "index": 46,
+        "word": "at",
+        "charStart": 269,
+        "charEnd": 270,
+        "startSec": 15.051958333333333,
+        "endSec": 15.23875,
+        "peakSec": 15.117335416666666
+      },
+      {
+        "index": 47,
+        "word": "the",
+        "charStart": 272,
+        "charEnd": 274,
+        "startSec": 15.290645833333333,
+        "endSec": 15.483104166666667,
+        "peakSec": 15.358006249999999
+      },
+      {
+        "index": 48,
+        "word": "page",
+        "charStart": 276,
+        "charEnd": 279,
+        "startSec": 15.534979166666666,
+        "endSec": 15.733104166666667,
+        "peakSec": 15.604322916666666
+      },
+      {
+        "index": 49,
+        "word": "and",
+        "charStart": 281,
+        "charEnd": 283,
+        "startSec": 15.784979166666666,
+        "endSec": 15.9774375,
+        "peakSec": 15.852339583333332
+      },
+      {
+        "index": 50,
+        "word": "warned",
+        "charStart": 285,
+        "charEnd": 290,
+        "startSec": 16.0293125,
+        "endSec": 16.23875,
+        "peakSec": 16.102615625
+      },
+      {
+        "index": 51,
+        "word": "him",
+        "charStart": 292,
+        "charEnd": 294,
+        "startSec": 16.290645833333333,
+        "endSec": 16.483104166666667,
+        "peakSec": 16.35800625
+      },
+      {
+        "index": 52,
+        "word": "the",
+        "charStart": 296,
+        "charEnd": 298,
+        "startSec": 16.534979166666666,
+        "endSec": 16.7274375,
+        "peakSec": 16.602339583333332
+      },
+      {
+        "index": 53,
+        "word": "circuit",
+        "charStart": 300,
+        "charEnd": 306,
+        "startSec": 16.7793125,
+        "endSec": 17.0774375,
+        "peakSec": 16.883656249999998
+      },
+      {
+        "index": 54,
+        "word": "would",
+        "charStart": 308,
+        "charEnd": 312,
+        "startSec": 17.1293125,
+        "endSec": 17.333104166666665,
+        "peakSec": 17.200639583333334
+      },
+      {
+        "index": 55,
+        "word": "blow.",
+        "charStart": 314,
+        "charEnd": 318,
+        "startSec": 17.384979166666668,
+        "endSec": 17.583104166666665,
+        "peakSec": 17.454322916666666
+      },
+      {
+        "index": 56,
+        "word": "Victor",
+        "charStart": 320,
+        "charEnd": 325,
+        "startSec": 17.903104166666665,
+        "endSec": 18.254875,
+        "peakSec": 18.026223958333333
+      },
+      {
+        "index": 57,
+        "word": "didn't",
+        "charStart": 327,
+        "charEnd": 332,
+        "startSec": 18.30675,
+        "endSec": 18.510520833333334,
+        "peakSec": 18.378069791666668
+      },
+      {
+        "index": 58,
+        "word": "like",
+        "charStart": 334,
+        "charEnd": 337,
+        "startSec": 18.562416666666667,
+        "endSec": 18.760520833333334,
+        "peakSec": 18.631753125
+      },
+      {
+        "index": 59,
+        "word": "being",
+        "charStart": 339,
+        "charEnd": 343,
+        "startSec": 18.812416666666667,
+        "endSec": 19.0161875,
+        "peakSec": 18.883736458333335
+      },
+      {
+        "index": 60,
+        "word": "corrected",
+        "charStart": 345,
+        "charEnd": 353,
+        "startSec": 19.068083333333334,
+        "endSec": 19.3661875,
+        "peakSec": 19.172419791666666
+      },
+      {
+        "index": 61,
+        "word": "he",
+        "charStart": 355,
+        "charEnd": 356,
+        "startSec": 19.564291666666666,
+        "endSec": 19.751104166666668,
+        "peakSec": 19.629676041666666
+      },
+      {
+        "index": 62,
+        "word": "threw",
+        "charStart": 358,
+        "charEnd": 362,
+        "startSec": 19.802979166666667,
+        "endSec": 20.00675,
+        "peakSec": 19.874298958333334
+      },
+      {
+        "index": 63,
+        "word": "Reed",
+        "charStart": 364,
+        "charEnd": 367,
+        "startSec": 20.058645833333333,
+        "endSec": 20.292416666666668,
+        "peakSec": 20.140465625
+      },
+      {
+        "index": 64,
+        "word": "out",
+        "charStart": 369,
+        "charEnd": 371,
+        "startSec": 20.344291666666667,
+        "endSec": 20.53675,
+        "peakSec": 20.411652083333333
+      },
+      {
+        "index": 65,
+        "word": "of",
+        "charStart": 373,
+        "charEnd": 374,
+        "startSec": 20.588645833333334,
+        "endSec": 20.7754375,
+        "peakSec": 20.654022916666666
+      },
+      {
+        "index": 66,
+        "word": "the",
+        "charStart": 376,
+        "charEnd": 378,
+        "startSec": 20.8273125,
+        "endSec": 21.019770833333332,
+        "peakSec": 20.894672916666668
+      },
+      {
+        "index": 67,
+        "word": "room",
+        "charStart": 380,
+        "charEnd": 383,
+        "startSec": 21.071666666666665,
+        "endSec": 21.269770833333332,
+        "peakSec": 21.141003124999997
+      },
+      {
+        "index": 68,
+        "word": "and",
+        "charStart": 385,
+        "charEnd": 387,
+        "startSec": 21.321666666666665,
+        "endSec": 21.514104166666666,
+        "peakSec": 21.389019791666666
+      },
+      {
+        "index": 69,
+        "word": "pulled",
+        "charStart": 389,
+        "charEnd": 394,
+        "startSec": 21.566,
+        "endSec": 21.7754375,
+        "peakSec": 21.639303124999998
+      },
+      {
+        "index": 70,
+        "word": "the",
+        "charStart": 396,
+        "charEnd": 398,
+        "startSec": 21.8273125,
+        "endSec": 22.019770833333332,
+        "peakSec": 21.894672916666668
+      },
+      {
+        "index": 71,
+        "word": "switch",
+        "charStart": 400,
+        "charEnd": 405,
+        "startSec": 22.071666666666665,
+        "endSec": 22.318791666666666,
+        "peakSec": 22.158160416666664
+      },
+      {
+        "index": 72,
+        "word": "anyway.",
+        "charStart": 407,
+        "charEnd": 413,
+        "startSec": 22.3706875,
+        "endSec": 22.757479166666666,
+        "peakSec": 22.506064583333334
+      },
+      {
+        "index": 73,
+        "word": "The",
+        "charStart": 415,
+        "charEnd": 417,
+        "startSec": 23.077479166666667,
+        "endSec": 23.269916666666667,
+        "peakSec": 23.144832291666667
+      },
+      {
+        "index": 74,
+        "word": "brass",
+        "charStart": 419,
+        "charEnd": 423,
+        "startSec": 23.3218125,
+        "endSec": 23.525583333333334,
+        "peakSec": 23.393132291666667
+      },
+      {
+        "index": 75,
+        "word": "coils",
+        "charStart": 425,
+        "charEnd": 429,
+        "startSec": 23.577479166666667,
+        "endSec": 23.78125,
+        "peakSec": 23.648798958333334
+      },
+      {
+        "index": 76,
+        "word": "flared",
+        "charStart": 431,
+        "charEnd": 436,
+        "startSec": 23.833125,
+        "endSec": 24.0425625,
+        "peakSec": 23.906428124999998
+      },
+      {
+        "index": 77,
+        "word": "emerald",
+        "charStart": 438,
+        "charEnd": 444,
+        "startSec": 24.094458333333332,
+        "endSec": 24.550875,
+        "peakSec": 24.254204166666668
+      },
+      {
+        "index": 78,
+        "word": "and",
+        "charStart": 446,
+        "charEnd": 448,
+        "startSec": 24.60275,
+        "endSec": 24.795208333333335,
+        "peakSec": 24.670110416666667
+      },
+      {
+        "index": 79,
+        "word": "detonated",
+        "charStart": 450,
+        "charEnd": 458,
+        "startSec": 24.847104166666668,
+        "endSec": 25.3035,
+        "peakSec": 25.006842708333334
+      },
+      {
+        "index": 80,
+        "word": "across",
+        "charStart": 460,
+        "charEnd": 465,
+        "startSec": 25.355395833333333,
+        "endSec": 25.6535,
+        "peakSec": 25.45973229166667
+      },
+      {
+        "index": 81,
+        "word": "the",
+        "charStart": 467,
+        "charEnd": 469,
+        "startSec": 25.705395833333334,
+        "endSec": 25.897854166666665,
+        "peakSec": 25.77275625
+      },
+      {
+        "index": 82,
+        "word": "desk.",
+        "charStart": 471,
+        "charEnd": 475,
+        "startSec": 25.949729166666668,
+        "endSec": 26.147854166666665,
+        "peakSec": 26.019072916666666
+      },
+      {
+        "index": 83,
+        "word": "The",
+        "charStart": 477,
+        "charEnd": 479,
+        "startSec": 26.467854166666665,
+        "endSec": 26.660291666666666,
+        "peakSec": 26.535207291666666
+      },
+      {
+        "index": 84,
+        "word": "university",
+        "charStart": 481,
+        "charEnd": 490,
+        "startSec": 26.7121875,
+        "endSec": 27.276333333333334,
+        "peakSec": 26.909638541666666
+      },
+      {
+        "index": 85,
+        "word": "never",
+        "charStart": 492,
+        "charEnd": 496,
+        "startSec": 27.328229166666667,
+        "endSec": 27.668229166666666,
+        "peakSec": 27.447229166666666
+      },
+      {
+        "index": 86,
+        "word": "gave",
+        "charStart": 498,
+        "charEnd": 501,
+        "startSec": 27.720104166666665,
+        "endSec": 27.918229166666666,
+        "peakSec": 27.789447916666667
+      },
+      {
+        "index": 87,
+        "word": "Victor",
+        "charStart": 503,
+        "charEnd": 508,
+        "startSec": 27.970104166666665,
+        "endSec": 28.321895833333333,
+        "peakSec": 28.09323125
+      },
+      {
+        "index": 88,
+        "word": "a",
+        "charStart": 510,
+        "charEnd": 510,
+        "startSec": 28.37377083333333,
+        "endSec": 28.554895833333333,
+        "peakSec": 28.43716458333333
+      },
+      {
+        "index": 89,
+        "word": "doctorate.",
+        "charStart": 512,
+        "charEnd": 521,
+        "startSec": 28.606791666666666,
+        "endSec": 29.063208333333332,
+        "peakSec": 28.7665375
+      },
+      {
+        "index": 90,
+        "word": "They",
+        "charStart": 523,
+        "charEnd": 526,
+        "startSec": 29.383208333333332,
+        "endSec": 29.5813125,
+        "peakSec": 29.452544791666664
+      },
+      {
+        "index": 91,
+        "word": "gave",
+        "charStart": 528,
+        "charEnd": 531,
+        "startSec": 29.633208333333332,
+        "endSec": 29.8313125,
+        "peakSec": 29.702544791666664
+      },
+      {
+        "index": 92,
+        "word": "him",
+        "charStart": 533,
+        "charEnd": 535,
+        "startSec": 29.883208333333332,
+        "endSec": 30.075666666666667,
+        "peakSec": 29.95056875
+      },
+      {
+        "index": 93,
+        "word": "a",
+        "charStart": 537,
+        "charEnd": 537,
+        "startSec": 30.127541666666666,
+        "endSec": 30.3086875,
+        "peakSec": 30.190942708333335
+      },
+      {
+        "index": 94,
+        "word": "one-way",
+        "charStart": 539,
+        "charEnd": 545,
+        "startSec": 30.3605625,
+        "endSec": 30.747354166666668,
+        "peakSec": 30.495939583333335
+      },
+      {
+        "index": 95,
+        "word": "ticket",
+        "charStart": 547,
+        "charEnd": 552,
+        "startSec": 30.79925,
+        "endSec": 31.097354166666666,
+        "peakSec": 30.903586458333333
+      },
+      {
+        "index": 96,
+        "word": "out",
+        "charStart": 554,
+        "charEnd": 556,
+        "startSec": 31.14925,
+        "endSec": 31.341708333333333,
+        "peakSec": 31.216610416666665
+      },
+      {
+        "index": 97,
+        "word": "the",
+        "charStart": 558,
+        "charEnd": 560,
+        "startSec": 31.393583333333332,
+        "endSec": 31.586041666666667,
+        "peakSec": 31.46094375
+      },
+      {
+        "index": 98,
+        "word": "door",
+        "charStart": 562,
+        "charEnd": 565,
+        "startSec": 31.637916666666666,
+        "endSec": 31.836041666666667,
+        "peakSec": 31.707260416666667
+      },
+      {
+        "index": 99,
+        "word": "and",
+        "charStart": 567,
+        "charEnd": 569,
+        "startSec": 32.03414583333333,
+        "endSec": 32.22660416666667,
+        "peakSec": 32.10150625
+      },
+      {
+        "index": 100,
+        "word": "a",
+        "charStart": 571,
+        "charEnd": 571,
+        "startSec": 32.2785,
+        "endSec": 32.459625,
+        "peakSec": 32.341893750000004
+      },
+      {
+        "index": 101,
+        "word": "brand-new",
+        "charStart": 573,
+        "charEnd": 581,
+        "startSec": 32.5115,
+        "endSec": 32.809625,
+        "peakSec": 32.615843749999996
+      },
+      {
+        "index": 102,
+        "word": "grudge",
+        "charStart": 583,
+        "charEnd": 588,
+        "startSec": 32.8615,
+        "endSec": 33.108645833333334,
+        "peakSec": 32.948001041666664
+      },
+      {
+        "index": 103,
+        "word": "against",
+        "charStart": 590,
+        "charEnd": 596,
+        "startSec": 33.16052083333334,
+        "endSec": 33.458645833333335,
+        "peakSec": 33.264864583333335
+      },
+      {
+        "index": 104,
+        "word": "Reed",
+        "charStart": 598,
+        "charEnd": 601,
+        "startSec": 33.51052083333333,
+        "endSec": 33.74429166666667,
+        "peakSec": 33.592340625
+      },
+      {
+        "index": 105,
+        "word": "Richards.",
+        "charStart": 603,
+        "charEnd": 611,
+        "startSec": 33.7961875,
+        "endSec": 34.09429166666666,
+        "peakSec": 33.90052395833333
+      }
+    ],
+    "anchors": {
+      "s1_open": {
+        "id": "s1_open",
+        "charIndex": 0,
+        "wordIndex": 0,
+        "word": "At",
+        "startSec": 0.08,
+        "endSec": 0.26679166666666665,
+        "peakSec": 0.14537708333333332,
+        "prevWordEndSec": null,
+        "leadingGapSec": 0.08
+      },
+      "s2_victor": {
+        "id": "s2_victor",
+        "charIndex": 28,
+        "wordIndex": 4,
+        "word": "a",
+        "startSec": 1.6394375,
+        "endSec": 1.8205625,
+        "peakSec": 1.70283125,
+        "prevWordEndSec": 1.4885,
+        "leadingGapSec": 0.15093750000000017
+      },
+      "s2_headset": {
+        "id": "s2_headset",
+        "charIndex": 68,
+        "wordIndex": 12,
+        "word": "brass",
+        "startSec": 3.8647916666666666,
+        "endSec": 4.0685625,
+        "peakSec": 3.936111458333333,
+        "prevWordEndSec": 3.812895833333333,
+        "leadingGapSec": 0.051895833333333474
+      },
+      "s3_reed_in": {
+        "id": "s3_reed_in",
+        "charIndex": 133,
+        "wordIndex": 24,
+        "word": "His",
+        "startSec": 7.627625,
+        "endSec": 7.820083333333334,
+        "peakSec": 7.6949854166666665,
+        "prevWordEndSec": 7.067625,
+        "leadingGapSec": 0.5600000000000005
+      },
+      "s3_reed_name": {
+        "id": "s3_reed_name",
+        "charIndex": 147,
+        "wordIndex": 26,
+        "word": "Reed",
+        "startSec": 8.321020833333334,
+        "endSec": 8.554791666666667,
+        "peakSec": 8.402840625,
+        "prevWordEndSec": 8.170083333333332,
+        "leadingGapSec": 0.15093750000000128
+      },
+      "s4_parchment": {
+        "id": "s4_parchment",
+        "charIndex": 213,
+        "wordIndex": 36,
+        "word": "There",
+        "startSec": 11.612520833333333,
+        "endSec": 11.816291666666666,
+        "peakSec": 11.683840625,
+        "prevWordEndSec": 11.292520833333333,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s4_c1": {
+        "id": "s4_c1",
+        "charIndex": 224,
+        "wordIndex": 38,
+        "word": "three",
+        "startSec": 12.1181875,
+        "endSec": 12.5281875,
+        "peakSec": 12.261687499999999,
+        "prevWordEndSec": 12.066291666666666,
+        "leadingGapSec": 0.05189583333333303
+      },
+      "s4_c2": {
+        "id": "s4_c2",
+        "charIndex": 230,
+        "wordIndex": 39,
+        "word": "fatal",
+        "startSec": 12.580083333333333,
+        "endSec": 12.990083333333333,
+        "peakSec": 12.723583333333332,
+        "prevWordEndSec": 12.5281875,
+        "leadingGapSec": 0.05189583333333303
+      },
+      "s4_c3": {
+        "id": "s4_c3",
+        "charIndex": 236,
+        "wordIndex": 40,
+        "word": "errors",
+        "startSec": 13.041958333333334,
+        "endSec": 13.451958333333334,
+        "peakSec": 13.185458333333333,
+        "prevWordEndSec": 12.990083333333333,
+        "leadingGapSec": 0.05187500000000078
+      },
+      "s5_warn": {
+        "id": "s5_warn",
+        "charIndex": 256,
+        "wordIndex": 44,
+        "word": "Reed",
+        "startSec": 14.504979166666667,
+        "endSec": 14.73875,
+        "peakSec": 14.586798958333333,
+        "prevWordEndSec": 14.184979166666666,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s5_point": {
+        "id": "s5_point",
+        "charIndex": 261,
+        "wordIndex": 45,
+        "word": "pointed",
+        "startSec": 14.790645833333333,
+        "endSec": 15.000083333333333,
+        "peakSec": 14.863948958333333,
+        "prevWordEndSec": 14.73875,
+        "leadingGapSec": 0.05189583333333303
+      },
+      "s6_angry": {
+        "id": "s6_angry",
+        "charIndex": 320,
+        "wordIndex": 56,
+        "word": "Victor",
+        "startSec": 17.903104166666665,
+        "endSec": 18.254875,
+        "peakSec": 18.026223958333333,
+        "prevWordEndSec": 17.583104166666665,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s6_snap": {
+        "id": "s6_snap",
+        "charIndex": 327,
+        "wordIndex": 57,
+        "word": "didn't",
+        "startSec": 18.30675,
+        "endSec": 18.510520833333334,
+        "peakSec": 18.378069791666668,
+        "prevWordEndSec": 18.254875,
+        "leadingGapSec": 0.05187500000000256
+      },
+      "s6_fling": {
+        "id": "s6_fling",
+        "charIndex": 358,
+        "wordIndex": 62,
+        "word": "threw",
+        "startSec": 19.802979166666667,
+        "endSec": 20.00675,
+        "peakSec": 19.874298958333334,
+        "prevWordEndSec": 19.751104166666668,
+        "leadingGapSec": 0.051874999999999005
+      },
+      "s7_switch": {
+        "id": "s7_switch",
+        "charIndex": 389,
+        "wordIndex": 69,
+        "word": "pulled",
+        "startSec": 21.566,
+        "endSec": 21.7754375,
+        "peakSec": 21.639303124999998,
+        "prevWordEndSec": 21.514104166666666,
+        "leadingGapSec": 0.05189583333333303
+      },
+      "s8_boom": {
+        "id": "s8_boom",
+        "charIndex": 415,
+        "wordIndex": 73,
+        "word": "The",
+        "startSec": 23.077479166666667,
+        "endSec": 23.269916666666667,
+        "peakSec": 23.144832291666667,
+        "prevWordEndSec": 22.757479166666666,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s8_flash": {
+        "id": "s8_flash",
+        "charIndex": 450,
+        "wordIndex": 79,
+        "word": "detonated",
+        "startSec": 24.847104166666668,
+        "endSec": 25.3035,
+        "peakSec": 25.006842708333334,
+        "prevWordEndSec": 24.795208333333335,
+        "leadingGapSec": 0.05189583333333303
+      },
+      "s9_rugpull": {
+        "id": "s9_rugpull",
+        "charIndex": 477,
+        "wordIndex": 83,
+        "word": "The",
+        "startSec": 26.467854166666665,
+        "endSec": 26.660291666666666,
+        "peakSec": 26.535207291666666,
+        "prevWordEndSec": 26.147854166666665,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s9_stamp": {
+        "id": "s9_stamp",
+        "charIndex": 492,
+        "wordIndex": 85,
+        "word": "never",
+        "startSec": 27.328229166666667,
+        "endSec": 27.668229166666666,
+        "peakSec": 27.447229166666666,
+        "prevWordEndSec": 27.276333333333334,
+        "leadingGapSec": 0.05189583333333303
+      },
+      "s10_out": {
+        "id": "s10_out",
+        "charIndex": 523,
+        "wordIndex": 90,
+        "word": "They",
+        "startSec": 29.383208333333332,
+        "endSec": 29.5813125,
+        "peakSec": 29.452544791666664,
+        "prevWordEndSec": 29.063208333333332,
+        "leadingGapSec": 0.3200000000000003
+      },
+      "s10_glare": {
+        "id": "s10_glare",
+        "charIndex": 583,
+        "wordIndex": 102,
+        "word": "grudge",
+        "startSec": 32.8615,
+        "endSec": 33.108645833333334,
+        "peakSec": 32.948001041666664,
+        "prevWordEndSec": 32.809625,
+        "leadingGapSec": 0.05187500000000256
+      }
+    },
+    "silenceCapReport": {
+      "sampleRate": 48000,
+      "originalSamples": 1721487,
+      "cappedSamples": 1653327,
+      "originalDurationSec": 35.8643,
+      "cappedDurationSec": 34.4443,
+      "totalTrimmedSamples": 68160,
+      "totalTrimmedMs": 1420,
+      "edits": [
+        {
+          "gapIndex": 0,
+          "origGapStartSample": 339246,
+          "origGapEndSample": 371886,
+          "origGapMs": 680,
+          "keptGapMs": 560,
+          "trimmedSamples": 5760,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 1,
+          "origGapStartSample": 547801,
+          "origGapEndSample": 573721,
+          "origGapMs": 540,
+          "keptGapMs": 320,
+          "trimmedSamples": 10560,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 2,
+          "origGapStartSample": 697199,
+          "origGapEndSample": 720239,
+          "origGapMs": 480,
+          "keptGapMs": 320,
+          "trimmedSamples": 7680,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 3,
+          "origGapStartSample": 867989,
+          "origGapEndSample": 892949,
+          "origGapMs": 520,
+          "keptGapMs": 320,
+          "trimmedSamples": 9600,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 4,
+          "origGapStartSample": 1125959,
+          "origGapEndSample": 1155719,
+          "origGapMs": 620,
+          "keptGapMs": 320,
+          "trimmedSamples": 14400,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 5,
+          "origGapStartSample": 1303097,
+          "origGapEndSample": 1330937,
+          "origGapMs": 580,
+          "keptGapMs": 320,
+          "trimmedSamples": 12480,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        },
+        {
+          "gapIndex": 6,
+          "origGapStartSample": 1455514,
+          "origGapEndSample": 1478554,
+          "origGapMs": 480,
+          "keptGapMs": 320,
+          "trimmedSamples": 7680,
+          "releasePadMs": 40,
+          "verifiedFloorDbfs": -96,
+          "crossfadeMs": 12
+        }
+      ]
+    }
+  },
+  "props": {
+    "brass_headset": {
+      "assetPath": "episodes/vertical-slice/assets/brass_headset.png",
+      "publicPath": "assets/brass_headset.png",
+      "widthMeters": 0.84,
+      "heightMeters": 0.84
+    }
+  },
+  "cast": {
+    "victor": {
+      "id": "victor",
+      "displayName": "victor",
+      "powerColorHex": "#38D878",
+      "variants": {
+        "student": {
+          "scale": 1,
+          "palette": {
+            "skin": "#F1BA92",
+            "hair": "#2D211B",
+            "primary": "#4B6349",
+            "secondary": "#6D8594",
+            "trousers": "#37424F",
+            "shoes": "#242930"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "victor_swept",
+          "scarOverlay": "none",
+          "sootOverlay": false
+        },
+        "singed_scarred": {
+          "scale": 1,
+          "palette": {
+            "skin": "#EAB08A",
+            "hair": "#221A17",
+            "primary": "#3F523E",
+            "secondary": "#5D707B",
+            "trousers": "#323B46",
+            "shoes": "#20242A"
+          },
+          "outfitStyle": "open_jacket",
+          "hairStyle": "singed_tousled",
+          "scarOverlay": "severe",
+          "sootOverlay": true
+        }
+      }
+    },
+    "reed": {
+      "id": "reed",
+      "displayName": "reed richards",
+      "variants": {
+        "student": {
+          "scale": 1,
+          "palette": {
+            "skin": "#F2BC95",
+            "hair": "#62432D",
+            "primary": "#E6E3DC",
+            "secondary": "#D6D3CB",
+            "trousers": "#786854",
+            "shoes": "#473628",
+            "accent": "#2C5AA0"
+          },
+          "outfitStyle": "dress_shirt_tie",
+          "hairStyle": "reed_parted",
+          "scarOverlay": "none",
+          "sootOverlay": false
+        }
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "S1",
+      "archetype": "T1",
+      "startAnchorId": "s1_open",
+      "cutRule": "EXACT",
+      "transitionIn": "hard_cut",
+      "startFrame": 0,
+      "endFrame": 47,
+      "durationFrames": 47,
+      "startSec": 0,
+      "endSec": 1.5666666666666667,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "study_day",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#D5CCB8",
+          "#B8AF9B"
+        ],
+        "wallTintHex": "#D8D0BE",
+        "ambientIntensity": 1.25,
+        "keyLightHex": "#FFF2D6",
+        "keyLightIntensity": 1.8,
+        "keyLightPos": [
+          3.2,
+          6.2,
+          4.4
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.22,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "dust_motes",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "wide_dorm",
+      "camera": {
+        "pos": [
+          -0.25,
+          1.95,
+          6.75
+        ],
+        "lookAt": [
+          0.35,
+          1.38,
+          -0.75
+        ],
+        "fov": 38
+      },
+      "cameraMotion": {
+        "type": "dolly",
+        "amount": 0.06,
+        "dollyDelta": [
+          0.55,
+          0.02,
+          -0.45
+        ],
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "victor",
+          "variant": "student",
+          "pos": [
+            0.65,
+            0,
+            -0.35
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": []
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "literalChecklist": {
+        "requiredEntities": [
+          "victor"
+        ],
+        "requiredProps": [
+          "brass_headset",
+          "mahogany_workbench",
+          "banker_lamp",
+          "dorm_window"
+        ],
+        "requiredAction": "Victor tinkers beside brass copper-coil headset in sunlit dorm room",
+        "forbiddenDetails": [
+          "iron_mask",
+          "latveria_throne",
+          "reed_richards"
+        ]
+      }
+    },
+    {
+      "id": "S2",
+      "archetype": "T3",
+      "startAnchorId": "s2_victor",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 47,
+      "endFrame": 215,
+      "durationFrames": 168,
+      "startSec": 1.5666666666666667,
+      "endSec": 7.166666666666667,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "study_day",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#D5CCB8",
+          "#B8AF9B"
+        ],
+        "wallTintHex": "#D8D0BE",
+        "ambientIntensity": 1.25,
+        "keyLightHex": "#FFF2D6",
+        "keyLightIntensity": 1.8,
+        "keyLightPos": [
+          3.2,
+          6.2,
+          4.4
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.22,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "dust_motes",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "mcu_victor_desk",
+      "camera": {
+        "pos": [
+          0.42,
+          1.56,
+          3.65
+        ],
+        "lookAt": [
+          0.68,
+          1.38,
+          -0.65
+        ],
+        "fov": 34
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.08,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "headsetGlintLocalFrame": 69,
+      "actors": [
+        {
+          "characterId": "victor",
+          "variant": "student",
+          "pos": [
+            0.58,
+            0,
+            -0.45
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "smug_asym",
+            "mouth": "smile",
+            "armL": "cross",
+            "armR": "cross",
+            "headTiltDeg": -3,
+            "lookTarget": "camera"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s2_headset",
+              "triggerFrame": 116,
+              "localFrame": 69,
+              "patchPose": {
+                "armR": "point",
+                "lookTarget": "prop"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "intro_callout",
+        "targetActorId": "victor",
+        "text": "victor",
+        "side": "left",
+        "inkHex": "#111111",
+        "triggerFrame": 48,
+        "localTriggerFrame": 1
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "victor"
+        ],
+        "requiredProps": [
+          "brass_headset",
+          "callout_victor"
+        ],
+        "requiredAction": "Smug Victor introduced with lowercase dark-ink callout and copper headset glint",
+        "forbiddenDetails": [
+          "scar_overlay",
+          "white_callout_ink"
+        ]
+      }
+    },
+    {
+      "id": "S3",
+      "archetype": "T3",
+      "startAnchorId": "s3_reed_in",
+      "cutRule": "CUT_PRELAP",
+      "transitionIn": "hard_cut",
+      "startFrame": 215,
+      "endFrame": 342,
+      "durationFrames": 127,
+      "startSec": 7.166666666666667,
+      "endSec": 11.4,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "chalkboard_angle",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#2B4536",
+          "#21362B"
+        ],
+        "wallTintHex": "#596356",
+        "ambientIntensity": 1.05,
+        "keyLightHex": "#FFEED0",
+        "keyLightIntensity": 1.55,
+        "keyLightPos": [
+          3.8,
+          5.8,
+          4.8
+        ],
+        "lampIntensity": 0.65,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.08,
+        "visibleGroups": [
+          "chalkboard_wall"
+        ],
+        "hiddenGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "weather": "dust_motes",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "chalkboard_medium",
+      "camera": {
+        "pos": [
+          -0.45,
+          1.52,
+          4.55
+        ],
+        "lookAt": [
+          -0.45,
+          1.35,
+          -0.45
+        ],
+        "fov": 35
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.05,
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "reed",
+          "variant": "student",
+          "pos": [
+            -0.85,
+            0,
+            0.2
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "raised",
+            "mouth": "smile",
+            "armL": "rest",
+            "armR": "wave",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "walkOnEntry": {
+            "fromPos": [
+              -2.65,
+              0,
+              0.25
+            ],
+            "toPos": [
+              -0.95,
+              0,
+              0.2
+            ],
+            "durationFrames": 44
+          },
+          "actions": [
+            {
+              "triggerAnchorId": "s3_reed_name",
+              "triggerFrame": 269,
+              "localFrame": 54,
+              "patchPose": {
+                "eyes": "normal",
+                "brows": "worried",
+                "mouth": "neutral",
+                "armR": "chin",
+                "lookTarget": "down"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "intro_callout",
+        "targetActorId": "reed",
+        "text": "reed richards",
+        "side": "right",
+        "inkHex": "#FFFFFF",
+        "triggerFrame": 248,
+        "localTriggerFrame": 33
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "reed"
+        ],
+        "requiredProps": [
+          "chalkboard_equations",
+          "crimson_rug",
+          "callout_reed_richards"
+        ],
+        "requiredAction": "Reed Richards hops in across rug over dark chalkboard with white-ink intro callout",
+        "forbiddenDetails": [
+          "black_callout_ink",
+          "explosion_vfx"
+        ]
+      }
+    },
+    {
+      "id": "S4",
+      "archetype": "T4",
+      "startAnchorId": "s4_parchment",
+      "cutRule": "CUT_LEAD",
+      "transitionIn": "hard_cut",
+      "startFrame": 342,
+      "endFrame": 433,
+      "durationFrames": 91,
+      "startSec": 11.4,
+      "endSec": 14.433333333333334,
+      "setId": "doc_2d_stage",
+      "setKind": "2d_document",
+      "stateName": "parchment_light",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#FCECC8",
+          "#EBD3A7"
+        ],
+        "wallTintHex": "#FCECC8",
+        "ambientIntensity": 1,
+        "keyLightHex": "#FFFFFF",
+        "keyLightIntensity": 1,
+        "keyLightPos": [
+          0,
+          5,
+          5
+        ],
+        "lampIntensity": 0,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0,
+        "visibleGroups": [],
+        "hiddenGroups": [],
+        "weather": "none",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "flat_doc",
+      "camera": {
+        "pos": [
+          0,
+          0,
+          5
+        ],
+        "lookAt": [
+          0,
+          0,
+          0
+        ],
+        "fov": 35
+      },
+      "actors": [],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "kinetic_doc",
+        "template": "parchment",
+        "title": "the machine",
+        "circleLocalFrames": [
+          22,
+          35,
+          49
+        ],
+        "circleDurationFrames": 5,
+        "punchInLocalFrame": 61,
+        "punchInScale": 1.18
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "parchment_equations"
+        ],
+        "requiredProps": [
+          "the_machine_notes",
+          "three_red_circles"
+        ],
+        "requiredAction": "Three red-pen circles draw onto fatal math errors followed by 1.18x axial punch-in",
+        "forbiddenDetails": [
+          "expelled_stamp",
+          "puppet_actors"
+        ]
+      }
+    },
+    {
+      "id": "S5",
+      "archetype": "T1",
+      "startAnchorId": "s5_warn",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 433,
+      "endFrame": 535,
+      "durationFrames": 102,
+      "startSec": 14.433333333333334,
+      "endSec": 17.833333333333332,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "study_day",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#D5CCB8",
+          "#B8AF9B"
+        ],
+        "wallTintHex": "#D8D0BE",
+        "ambientIntensity": 1.25,
+        "keyLightHex": "#FFF2D6",
+        "keyLightIntensity": 1.8,
+        "keyLightPos": [
+          3.2,
+          6.2,
+          4.4
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.22,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "dust_motes",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "two_shot_warn",
+      "camera": {
+        "pos": [
+          -0.1,
+          1.56,
+          4.7
+        ],
+        "lookAt": [
+          0.15,
+          1.32,
+          -0.4
+        ],
+        "fov": 35
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.07,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "reed",
+          "variant": "student",
+          "pos": [
+            -0.85,
+            0,
+            -0.15
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "worried",
+            "mouth": "frown",
+            "armL": "rest",
+            "armR": "rest",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s5_point",
+              "triggerFrame": 444,
+              "localFrame": 11,
+              "patchPose": {
+                "eyes": "wide",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "armR": "point",
+                "lookTarget": "prop"
+              }
+            }
+          ]
+        },
+        {
+          "characterId": "victor",
+          "variant": "student",
+          "pos": [
+            0.68,
+            0,
+            -0.25
+          ],
+          "facing": "left",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "neutral",
+            "mouth": "neutral",
+            "armL": "cross",
+            "armR": "cross",
+            "lookTarget": "left"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s5_point",
+              "triggerFrame": 452,
+              "localFrame": 19,
+              "patchPose": {
+                "eyes": "half_lidded",
+                "brows": "angry",
+                "mouth": "frown"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "literalChecklist": {
+        "requiredEntities": [
+          "reed",
+          "victor"
+        ],
+        "requiredProps": [
+          "mahogany_workbench",
+          "brass_headset",
+          "corkboard_blueprints"
+        ],
+        "requiredAction": "Worried Reed points warningly at notes while cold half-lidded Victor stands arms crossed",
+        "forbiddenDetails": [
+          "emerald_explosion",
+          "scar_overlay"
+        ]
+      }
+    },
+    {
+      "id": "S6",
+      "archetype": "T2",
+      "startAnchorId": "s6_angry",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 535,
+      "endFrame": 645,
+      "durationFrames": 110,
+      "startSec": 17.833333333333332,
+      "endSec": 21.5,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "study_day",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#D5CCB8",
+          "#B8AF9B"
+        ],
+        "wallTintHex": "#D8D0BE",
+        "ambientIntensity": 1.25,
+        "keyLightHex": "#FFF2D6",
+        "keyLightIntensity": 1.8,
+        "keyLightPos": [
+          3.2,
+          6.2,
+          4.4
+        ],
+        "lampIntensity": 1.55,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.22,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "dust_motes",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "mcu_angry_fling",
+      "camera": {
+        "pos": [
+          -0.45,
+          1.56,
+          4.45
+        ],
+        "lookAt": [
+          -0.3,
+          1.36,
+          -0.35
+        ],
+        "fov": 35
+      },
+      "cameraMotion": {
+        "type": "push_in",
+        "amount": 0.06,
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "victor",
+          "variant": "student",
+          "pos": [
+            0.55,
+            0,
+            -0.2
+          ],
+          "facing": "left",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "neutral",
+            "mouth": "frown",
+            "armL": "cross",
+            "armR": "cross",
+            "lookTarget": "left"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s6_snap",
+              "triggerFrame": 549,
+              "localFrame": 14,
+              "patchPose": {
+                "eyes": "angry_squint",
+                "brows": "angry",
+                "mouth": "gritted",
+                "headTiltDeg": 4
+              }
+            },
+            {
+              "triggerAnchorId": "s6_fling",
+              "triggerFrame": 594,
+              "localFrame": 59,
+              "patchPose": {
+                "eyes": "angry_squint",
+                "brows": "angry",
+                "mouth": "shout",
+                "armL": "fling_door",
+                "armR": "rest"
+              }
+            }
+          ]
+        },
+        {
+          "characterId": "reed",
+          "variant": "student",
+          "pos": [
+            -0.9,
+            0,
+            -0.15
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "normal",
+            "brows": "worried",
+            "mouth": "neutral",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "right"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s6_fling",
+              "triggerFrame": 594,
+              "localFrame": 59,
+              "patchPose": {
+                "eyes": "wide",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "armL": "raised",
+                "armR": "raised"
+              },
+              "walkTo": {
+                "pos": [
+                  -4.25,
+                  0,
+                  -0.35
+                ],
+                "durationFrames": 22
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "literalChecklist": {
+        "requiredEntities": [
+          "victor",
+          "reed"
+        ],
+        "requiredProps": [
+          "dorm_doorway",
+          "corkboard_blueprints"
+        ],
+        "requiredAction": "Victor snaps into angry glare and flings arm toward door as startled Reed hops out of frame",
+        "forbiddenDetails": [
+          "scar_overlay",
+          "diploma_doc"
+        ]
+      }
+    },
+    {
+      "id": "S7",
+      "archetype": "T2",
+      "startAnchorId": "s7_switch",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 645,
+      "endFrame": 690,
+      "durationFrames": 45,
+      "startSec": 21.5,
+      "endSec": 23,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "surge_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A212C",
+          "#11161F"
+        ],
+        "wallTintHex": "#66695C",
+        "ambientIntensity": 0.62,
+        "keyLightHex": "#B2CCE8",
+        "keyLightIntensity": 0.85,
+        "keyLightPos": [
+          2.5,
+          5.2,
+          3.6
+        ],
+        "lampIntensity": 0.85,
+        "emeraldCoilIntensity": 2.15,
+        "godRayOpacity": 0,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "sparks",
+        "ambienceMood": "coil_surge"
+      },
+      "cameraPresetName": "tight_workbench",
+      "camera": {
+        "pos": [
+          0.72,
+          1.54,
+          3.35
+        ],
+        "lookAt": [
+          1.18,
+          1.34,
+          -0.95
+        ],
+        "fov": 35
+      },
+      "cameraMotion": {
+        "type": "axial_punch",
+        "amount": 0.05,
+        "easing": "linear",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchTriggerAnchorId": "s7_switch",
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14,
+        "punchLocalFrame": 2
+      },
+      "leverPullLocalFrame": 2,
+      "emeraldSurgeLocalFrame": 2,
+      "actors": [
+        {
+          "characterId": "victor",
+          "variant": "student",
+          "pos": [
+            0.18,
+            0,
+            -0.58
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "angry_squint",
+            "brows": "angry",
+            "mouth": "gritted",
+            "armL": "rest",
+            "armR": "raised",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s7_switch",
+              "triggerFrame": 647,
+              "localFrame": 2,
+              "patchPose": {
+                "eyes": "angry_squint",
+                "brows": "angry",
+                "mouth": "gritted",
+                "armR": "pull_lever"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [
+        {
+          "id": "s7_emerald_flare",
+          "preset": "emerald_flare",
+          "triggerAnchorId": "s7_switch",
+          "triggerFrame": 648,
+          "localFrame": 3,
+          "durationFrames": 42,
+          "colorHex": "#38D878",
+          "pos": [
+            1.62,
+            1.52,
+            -0.92
+          ],
+          "scale": 0.9
+        },
+        {
+          "id": "s7_lightning",
+          "preset": "lightning_arc",
+          "triggerAnchorId": "s7_switch",
+          "triggerFrame": 649,
+          "localFrame": 4,
+          "durationFrames": 39,
+          "colorHex": "#38D878",
+          "pos": [
+            1.85,
+            1.95,
+            -0.88
+          ],
+          "scale": 1
+        }
+      ],
+      "literalChecklist": {
+        "requiredEntities": [
+          "victor"
+        ],
+        "requiredProps": [
+          "knife_switch_console",
+          "brass_headset",
+          "copper_coils"
+        ],
+        "requiredAction": "Victor pulls knife-switch beside brass headset triggering emerald light bloom and lever clunk",
+        "forbiddenDetails": [
+          "reed_richards",
+          "daylight_godrays"
+        ]
+      }
+    },
+    {
+      "id": "S8",
+      "archetype": "T6",
+      "startAnchorId": "s8_boom",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 690,
+      "endFrame": 788,
+      "durationFrames": 98,
+      "startSec": 23,
+      "endSec": 26.266666666666666,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "surge_night",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#1A212C",
+          "#11161F"
+        ],
+        "wallTintHex": "#66695C",
+        "ambientIntensity": 0.62,
+        "keyLightHex": "#B2CCE8",
+        "keyLightIntensity": 0.85,
+        "keyLightPos": [
+          2.5,
+          5.2,
+          3.6
+        ],
+        "lampIntensity": 0.85,
+        "emeraldCoilIntensity": 2.15,
+        "godRayOpacity": 0,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "sparks",
+        "ambienceMood": "coil_surge"
+      },
+      "cameraPresetName": "surge_boom_wide",
+      "camera": {
+        "pos": [
+          0.55,
+          1.62,
+          4.35
+        ],
+        "lookAt": [
+          1.05,
+          1.42,
+          -0.85
+        ],
+        "fov": 37
+      },
+      "cameraMotion": {
+        "type": "shake",
+        "amount": 0.08,
+        "easing": "dampedShake",
+        "shakeTriggerAnchorId": "s8_flash",
+        "shakeDurationMs": 520,
+        "shakeIntensity": 0.28,
+        "punchScale": 1.14,
+        "shakeLocalFrame": 55,
+        "shakeDurationFrames": 16
+      },
+      "emeraldSurgeLocalFrame": 2,
+      "actors": [
+        {
+          "characterId": "victor",
+          "variant": "student",
+          "pos": [
+            0.12,
+            0,
+            -0.45
+          ],
+          "facing": "right",
+          "initialPose": {
+            "eyes": "wide",
+            "brows": "raised",
+            "mouth": "open_gasp",
+            "armL": "raised",
+            "armR": "raised",
+            "lookTarget": "prop"
+          },
+          "initialCarryProp": "none",
+          "actions": [
+            {
+              "triggerAnchorId": "s8_flash",
+              "triggerFrame": 746,
+              "localFrame": 56,
+              "patchPose": {
+                "eyes": "wide",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "armL": "raised",
+                "armR": "raised",
+                "headTiltDeg": -8,
+                "lookTarget": "camera"
+              },
+              "swapVariant": "singed_scarred"
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [
+        {
+          "id": "s8_pre_flare",
+          "preset": "emerald_flare",
+          "triggerAnchorId": "s8_boom",
+          "triggerFrame": 692,
+          "localFrame": 2,
+          "durationFrames": 54,
+          "colorHex": "#38D878",
+          "pos": [
+            1.55,
+            1.55,
+            -0.85
+          ],
+          "scale": 1.35
+        },
+        {
+          "id": "s8_pre_arc",
+          "preset": "lightning_arc",
+          "triggerAnchorId": "s8_boom",
+          "triggerFrame": 692,
+          "localFrame": 2,
+          "durationFrames": 48,
+          "colorHex": "#52FF9A",
+          "pos": [
+            1.55,
+            1.75,
+            -0.78
+          ],
+          "scale": 1.25
+        },
+        {
+          "id": "s8_starburst",
+          "preset": "starburst",
+          "triggerAnchorId": "s8_flash",
+          "triggerFrame": 744,
+          "localFrame": 54,
+          "durationFrames": 7,
+          "colorHex": "#38D878",
+          "pos": [
+            1.5,
+            1.5,
+            -0.8
+          ],
+          "scale": 1.1
+        },
+        {
+          "id": "s8_white_flash",
+          "preset": "flash_1f",
+          "triggerAnchorId": "s8_flash",
+          "triggerFrame": 745,
+          "localFrame": 55,
+          "durationFrames": 1,
+          "colorHex": "#FFFFFF",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "id": "s8_smoke",
+          "preset": "smoke_dust_burst",
+          "triggerAnchorId": "s8_flash",
+          "triggerFrame": 746,
+          "localFrame": 56,
+          "durationFrames": 33,
+          "pos": [
+            1.15,
+            1.35,
+            -0.55
+          ],
+          "scale": 1.25
+        }
+      ],
+      "literalChecklist": {
+        "requiredEntities": [
+          "victor"
+        ],
+        "requiredProps": [
+          "brass_headset",
+          "copper_coils",
+          "starburst_explosion",
+          "smoke_burst"
+        ],
+        "requiredAction": "Emerald coils flare and detonate in starburst + 1f white flash + damped shake swapping Victor to singed_scarred",
+        "forbiddenDetails": [
+          "reed_richards",
+          "diploma_doc"
+        ]
+      }
+    },
+    {
+      "id": "S9",
+      "archetype": "T4",
+      "startAnchorId": "s9_rugpull",
+      "cutRule": "CUT_LEAD",
+      "transitionIn": "hard_cut",
+      "startFrame": 788,
+      "endFrame": 880,
+      "durationFrames": 92,
+      "startSec": 26.266666666666666,
+      "endSec": 29.333333333333332,
+      "setId": "doc_2d_stage",
+      "setKind": "2d_document",
+      "stateName": "diploma_light",
+      "backdropLuminance": "light",
+      "stageState": {
+        "backdropLuminance": "light",
+        "skyHex": [
+          "#FFF4DC",
+          "#E8D6B4"
+        ],
+        "wallTintHex": "#FFF4DC",
+        "ambientIntensity": 1,
+        "keyLightHex": "#FFFFFF",
+        "keyLightIntensity": 1,
+        "keyLightPos": [
+          0,
+          5,
+          5
+        ],
+        "lampIntensity": 0,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0,
+        "visibleGroups": [],
+        "hiddenGroups": [],
+        "weather": "none",
+        "ambienceMood": "dorm_day"
+      },
+      "cameraPresetName": "flat_doc",
+      "camera": {
+        "pos": [
+          0,
+          0,
+          5
+        ],
+        "lookAt": [
+          0,
+          0,
+          0
+        ],
+        "fov": 35
+      },
+      "actors": [],
+      "shotProps": [],
+      "vfx": [],
+      "overlay": {
+        "kind": "kinetic_doc",
+        "template": "diploma",
+        "institution": "THE UNIVERSITY",
+        "degreeTop": "DOCTOR",
+        "degreeBottom": "OF SCIENCE",
+        "recipient": "Victor von Doom",
+        "deanSignature": "H. Albrecht",
+        "stampText": "EXPELLED",
+        "stampAngleDeg": -7,
+        "stampLocalFrame": 32,
+        "stampDownFrames": 2,
+        "stampDwellFrames": 6,
+        "stampRetractFrames": 2
+      },
+      "literalChecklist": {
+        "requiredEntities": [
+          "diploma_document"
+        ],
+        "requiredProps": [
+          "rubber_stamp_arm",
+          "expelled_stamp_crimson"
+        ],
+        "requiredAction": "Music hard-drops to silence as rubber stamp slams diploma revealing crimson -7 deg EXPELLED",
+        "forbiddenDetails": [
+          "parchment_equations",
+          "background_music"
+        ]
+      }
+    },
+    {
+      "id": "S10",
+      "archetype": "T1",
+      "startAnchorId": "s10_out",
+      "cutRule": "CUT_STD",
+      "transitionIn": "hard_cut",
+      "startFrame": 880,
+      "endFrame": 1053,
+      "durationFrames": 173,
+      "startSec": 29.333333333333332,
+      "endSec": 35.1,
+      "setId": "university_dorm_lab",
+      "setKind": "procedural_r3f",
+      "stateName": "aftermath_dim",
+      "backdropLuminance": "dark",
+      "stageState": {
+        "backdropLuminance": "dark",
+        "skyHex": [
+          "#2A303C",
+          "#1D222B"
+        ],
+        "wallTintHex": "#868478",
+        "ambientIntensity": 0.72,
+        "keyLightHex": "#CEDBEF",
+        "keyLightIntensity": 1.05,
+        "keyLightPos": [
+          -2.8,
+          5.4,
+          3.8
+        ],
+        "lampIntensity": 0.45,
+        "emeraldCoilIntensity": 0,
+        "godRayOpacity": 0.06,
+        "visibleGroups": [
+          "corkboard_and_lamp",
+          "dorm_window",
+          "workbench_and_machine"
+        ],
+        "hiddenGroups": [
+          "chalkboard_wall"
+        ],
+        "weather": "ash",
+        "ambienceMood": "aftermath_breeze"
+      },
+      "cameraPresetName": "doorway_finale",
+      "camera": {
+        "pos": [
+          -3.15,
+          1.55,
+          3.65
+        ],
+        "lookAt": [
+          -3.15,
+          1.36,
+          -1.2
+        ],
+        "fov": 36
+      },
+      "cameraMotion": {
+        "type": "pull_out",
+        "amount": 0.1,
+        "easing": "easeOutQuad",
+        "shakeDurationMs": 460,
+        "shakeIntensity": 0.2,
+        "punchScale": 1.14,
+        "shakeDurationFrames": 14
+      },
+      "actors": [
+        {
+          "characterId": "victor",
+          "variant": "singed_scarred",
+          "pos": [
+            -3.15,
+            0,
+            -1.2
+          ],
+          "facing": "front",
+          "initialPose": {
+            "eyes": "half_lidded",
+            "brows": "sad",
+            "mouth": "frown",
+            "armL": "hold_box",
+            "armR": "hold_box",
+            "lookTarget": "down"
+          },
+          "initialCarryProp": "packed_box",
+          "actions": [
+            {
+              "triggerAnchorId": "s10_glare",
+              "triggerFrame": 986,
+              "localFrame": 106,
+              "patchPose": {
+                "eyes": "angry_squint",
+                "brows": "angry",
+                "mouth": "gritted",
+                "armL": "hold_box",
+                "armR": "hold_box",
+                "headTiltDeg": 0,
+                "lookTarget": "camera"
+              }
+            }
+          ]
+        }
+      ],
+      "shotProps": [],
+      "vfx": [],
+      "literalChecklist": {
+        "requiredEntities": [
+          "victor_singed_scarred"
+        ],
+        "requiredProps": [
+          "dorm_doorway",
+          "packed_box",
+          "drifting_ash"
+        ],
+        "requiredAction": "Scarred Victor stands at dorm doorway holding packed box and snaps to cold gritted glare during slow pull-out",
+        "forbiddenDetails": [
+          "reed_richards",
+          "sfx_in_final_2s"
+        ]
+      }
+    }
+  ],
+  "audioPlan": {
+    "musicCues": [
+      {
+        "shotId": "S1",
+        "mood": "M3",
+        "trackId": "m3_academic_chamber",
+        "transition": "start",
+        "startFrame": 0,
+        "startSec": 0,
+        "fadeMs": 120,
+        "gainDb": -19
+      },
+      {
+        "shotId": "S5",
+        "mood": "M4",
+        "trackId": "m4_brooding_tension",
+        "transition": "crossfade",
+        "startFrame": 433,
+        "startSec": 14.433333333333334,
+        "fadeMs": 360,
+        "gainDb": -18
+      },
+      {
+        "shotId": "S9",
+        "mood": "SILENCE",
+        "trackId": "silence_rugpull",
+        "transition": "hard_drop",
+        "startFrame": 788,
+        "startSec": 26.266666666666666,
+        "fadeMs": 15,
+        "gainDb": -96
+      },
+      {
+        "shotId": "S10",
+        "mood": "M2",
+        "trackId": "m2_solo_piano_coda",
+        "transition": "crossfade",
+        "startFrame": 880,
+        "startSec": 29.333333333333332,
+        "fadeMs": 260,
+        "gainDb": -21
+      }
+    ],
+    "sfxEvents": [
+      {
+        "shotId": "S2",
+        "id": "ui_pop",
+        "triggerAnchorId": "s2_victor",
+        "triggerFrame": 49,
+        "triggerSec": 1.6333333333333333,
+        "gainDb": -14,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S3",
+        "id": "ui_pop",
+        "triggerAnchorId": "s3_reed_name",
+        "triggerFrame": 250,
+        "triggerSec": 8.333333333333334,
+        "gainDb": -14,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S4",
+        "id": "pen_scratch",
+        "triggerAnchorId": "s4_c1",
+        "triggerFrame": 364,
+        "triggerSec": 12.133333333333333,
+        "gainDb": -13,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S4",
+        "id": "pen_scratch",
+        "triggerAnchorId": "s4_c2",
+        "triggerFrame": 377,
+        "triggerSec": 12.566666666666666,
+        "gainDb": -13,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S4",
+        "id": "pen_scratch",
+        "triggerAnchorId": "s4_c3",
+        "triggerFrame": 391,
+        "triggerSec": 13.033333333333333,
+        "gainDb": -13,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S6",
+        "id": "cloth_whoosh",
+        "triggerAnchorId": "s6_fling",
+        "triggerFrame": 594,
+        "triggerSec": 19.8,
+        "gainDb": -11,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S7",
+        "id": "lever_clunk",
+        "triggerAnchorId": "s7_switch",
+        "triggerFrame": 647,
+        "triggerSec": 21.566666666666666,
+        "gainDb": -9,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S8",
+        "id": "emerald_blast",
+        "triggerAnchorId": "s8_flash",
+        "triggerFrame": 745,
+        "triggerSec": 24.833333333333332,
+        "gainDb": -7,
+        "mutedByVacuum": false
+      },
+      {
+        "shotId": "S9",
+        "id": "stamp_thunk",
+        "triggerAnchorId": "s9_stamp",
+        "triggerFrame": 820,
+        "triggerSec": 27.333333333333332,
+        "gainDb": -8,
+        "mutedByVacuum": false
+      }
+    ],
+    "ambienceSpans": [
+      {
+        "shotId": "S1",
+        "mood": "dorm_day",
+        "startSec": 0,
+        "endSec": 1.5666666666666667
+      },
+      {
+        "shotId": "S2",
+        "mood": "dorm_day",
+        "startSec": 1.5666666666666667,
+        "endSec": 7.166666666666667
+      },
+      {
+        "shotId": "S3",
+        "mood": "dorm_day",
+        "startSec": 7.166666666666667,
+        "endSec": 11.4
+      },
+      {
+        "shotId": "S4",
+        "mood": "dorm_day",
+        "startSec": 11.4,
+        "endSec": 14.433333333333334
+      },
+      {
+        "shotId": "S5",
+        "mood": "dorm_day",
+        "startSec": 14.433333333333334,
+        "endSec": 17.833333333333332
+      },
+      {
+        "shotId": "S6",
+        "mood": "dorm_day",
+        "startSec": 17.833333333333332,
+        "endSec": 21.5
+      },
+      {
+        "shotId": "S7",
+        "mood": "coil_surge",
+        "startSec": 21.5,
+        "endSec": 23
+      },
+      {
+        "shotId": "S8",
+        "mood": "coil_surge",
+        "startSec": 23,
+        "endSec": 26.266666666666666
+      },
+      {
+        "shotId": "S9",
+        "mood": "dorm_day",
+        "startSec": 26.266666666666666,
+        "endSec": 29.333333333333332
+      },
+      {
+        "shotId": "S10",
+        "mood": "aftermath_breeze",
+        "startSec": 29.333333333333332,
+        "endSec": 35.1
+      }
+    ],
+    "zeroSfxVacuumSpans": [
+      {
+        "shotId": "S10",
+        "startSec": 33.1,
+        "endSec": 35.1
+      }
+    ]
+  },
+  "preflightWarnings": []
+}
