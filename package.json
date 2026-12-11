@@ -8,6 +8,7 @@
     "compile": "tsx scripts/compile.ts",
     "direct:test": "tsx scripts/direct-from-script.ts --offline",
     "render:doom:v2": "tsx scripts/run-doom-60s-v2.ts",
+    "render:doom:v3": "tsx scripts/run-doom-60s-v3.ts",
     "render:slice": "tsx scripts/render-slice.ts",
     "qa:parity": "tsx scripts/qa-parity.ts",
     "studio": "remotion studio src/remotion/index.ts",

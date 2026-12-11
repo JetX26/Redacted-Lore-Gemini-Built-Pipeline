@@ -599,6 +599,82 @@ export async function compileEpisodeTimeline(opts: CompileEpisodeOptions): Promi
         }
       : undefined;
 
+    const compiledParallaxStage = shot.parallaxStage
+      ? {
+          backdropPublicPath: shot.parallaxStage.backdropPublicPath,
+          backdropDepth: shot.parallaxStage.backdropDepth,
+          foregroundSilhouette: shot.parallaxStage.foregroundSilhouette,
+          foregroundDepth: shot.parallaxStage.foregroundDepth,
+          calibration: shot.parallaxStage.calibration,
+          lighting: shot.parallaxStage.lighting,
+          puppets: shot.parallaxStage.puppets.map((p) => ({
+            id: p.id,
+            rig: p.rig,
+            facePreset: p.facePreset,
+            pos: p.pos,
+            scale: p.scale,
+            ageScale: p.ageScale,
+            facing: p.facing,
+            initialExpression: p.initialExpression,
+            initialLookTarget: p.initialLookTarget,
+            initialArmLDeg: p.initialArmLDeg,
+            initialArmRDeg: p.initialArmRDeg,
+            initialHeadTiltDeg: p.initialHeadTiltDeg,
+            shiverAmp: p.shiverAmp,
+            walkOnEntry: p.walkOnEntry
+              ? {
+                  fromPos: p.walkOnEntry.fromPos,
+                  toPos: p.walkOnEntry.toPos,
+                  durationFrames: minFrames(p.walkOnEntry.durationMs, fps, 2),
+                }
+              : undefined,
+            carriedProp: p.carriedProp,
+            scarOverlay: p.scarOverlay,
+            arcaneHands: p.arcaneHands,
+            seed: p.seed,
+            cues: p.cues.map((c) => {
+              const a = getAnchorOrThrow(anchors, c.triggerAnchorId, `${shot.id}.parallaxStage.puppet(${p.id}).cue`);
+              const triggerFrame = secToFrames(a.startSec + c.offsetMs / 1000, fps);
+              return {
+                triggerAnchorId: c.triggerAnchorId,
+                triggerFrame,
+                localFrame: Math.max(0, triggerFrame - startFrame),
+                expression: c.expression,
+                lookTarget: c.lookTarget,
+                armLDeg: c.armLDeg,
+                armRDeg: c.armRDeg,
+                armGestureDurationFrames: minFrames(c.armGestureDurationMs, fps, 2),
+                headTiltDeg: c.headTiltDeg,
+                walkTo: c.walkTo
+                  ? {
+                      pos: c.walkTo.pos,
+                      durationFrames: minFrames(c.walkTo.durationMs, fps, 2),
+                    }
+                  : undefined,
+              };
+            }),
+          })),
+          vfxPresets: shot.parallaxStage.vfxPresets,
+          vignetteOpacity: shot.parallaxStage.vignetteOpacity,
+          cameraMotion: shot.parallaxStage.cameraMotion
+            ? {
+                ...shot.parallaxStage.cameraMotion,
+                shakeLocalFrame: resolveLocalFrame(
+                  shot.parallaxStage.cameraMotion.shakeTriggerAnchorId,
+                  0,
+                  `${shot.id}.parallaxStage.cameraMotion.shake`
+                ),
+                shakeDurationFrames: minFrames(shot.parallaxStage.cameraMotion.shakeDurationMs, fps, 2),
+                punchLocalFrame: resolveLocalFrame(
+                  shot.parallaxStage.cameraMotion.punchTriggerAnchorId,
+                  0,
+                  `${shot.id}.parallaxStage.cameraMotion.punch`
+                ),
+              }
+            : undefined,
+        }
+      : undefined;
+
     compiledShots.push({
       id: shot.id,
       archetype: shot.archetype,
@@ -612,11 +688,16 @@ export async function compileEpisodeTimeline(opts: CompileEpisodeOptions): Promi
       startSec,
       endSec,
       setId: shot.stage.setId,
-      setKind: compiledIllustratedScene ? 'illustrated_25d' : setSpec.kind,
+      setKind: compiledParallaxStage
+        ? 'parallax_25d'
+        : compiledIllustratedScene
+          ? 'illustrated_25d'
+          : setSpec.kind,
       stateName: shot.stage.state,
       backdropLuminance: stageState.backdropLuminance,
       stageState,
       illustratedScene: compiledIllustratedScene,
+      parallaxStage: compiledParallaxStage,
       cameraPresetName: shot.stage.cameraPreset,
       camera,
       cameraMotion,
@@ -682,6 +763,7 @@ export async function compileEpisodeTimeline(opts: CompileEpisodeOptions): Promi
     worldStateLedger: episode.worldStateLedger,
     shots: compiledShots,
     audioPlan: {
+      musicCueDefs: episode.musicCues,
       musicCues,
       sfxEvents,
       ambienceSpans,

@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
 import type { CompiledShot } from '../../schema/timeline';
+import { SceneEnvironmentFx25D } from './SceneEnvironmentFx25D';
 
 function clamp01(t: number): number {
   return Math.max(0, Math.min(1, t));
@@ -246,6 +247,17 @@ export const IllustratedScene25D: React.FC<IllustratedScene25DProps> = ({
             }}
           />
         )}
+        {/* World-locked 24fps animated environmental elements (sconces, campfires, clouds, lightning, glints) */}
+        <SceneEnvironmentFx25D
+          shotId={shot.id}
+          vfxPresets={scene.vfxPresets}
+          globalFrame={globalFrame}
+          localFrame={localFrame}
+          fps={fps}
+          width={width}
+          height={height}
+          isAfterSwap={isAfterSwap}
+        />
       </div>
 
       {/* Atmospheric God Rays (University Lab daylight window shafts) */}
@@ -263,7 +275,10 @@ export const IllustratedScene25D: React.FC<IllustratedScene25DProps> = ({
               <stop offset="100%" stopColor="#FFE4A3" stopOpacity="0" />
             </linearGradient>
           </defs>
-          <g opacity={(0.82 + 0.18 * Math.sin(globalSec * 1.4)).toFixed(3)}>
+          <g
+            transform={`translate(${(Math.sin(globalSec * 0.65) * 26).toFixed(1)}, 0)`}
+            opacity={(0.76 + 0.24 * Math.sin(globalSec * 1.45)).toFixed(3)}
+          >
             <polygon points="1220,-40 1560,-40 940,1120 480,1120" fill={`url(#godRay_${shot.id})`} />
             <polygon points="1540,-40 1840,-40 1380,1120 1020,1120" fill={`url(#godRay_${shot.id})`} opacity="0.7" />
           </g>

@@ -1,0 +1,535 @@
+{
+  "episodeId": "doom-lore-60s",
+  "title": "The Lore of Dr. Doom Told in Under 12 Minutes (Phase 2E 24fps Cast + Env FX + Lyria 3)",
+  "timestampIso": "2026-12-10T09:23:53.552Z",
+  "evaluatorMode": "offline_deterministic_pixel_verifier",
+  "passesRun": 1,
+  "totalShots": 20,
+  "passedShots": 20,
+  "failedShots": 0,
+  "allPassed": true,
+  "repairsApplied": [],
+  "contactSheetPath": "qa/doom_lore_60s_v4/audit_contact_sheet.png",
+  "shots": [
+    {
+      "shotId": "S1",
+      "spokenClause": "High above a fractured world sits an iron throne.",
+      "setId": "office_council",
+      "stateName": "throne_chamber",
+      "cameraPreset": "wide_council",
+      "entryFrame": 2,
+      "postActionFrame": 56,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S1_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S1_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 32.36,
+        "postLumaStdDev": 33.36,
+        "entryPostMeanDiff": 16.54,
+        "minPropPatchStdDev": 33.36
+      },
+      "notes": "PASS (contrast=33.4, propPatchStd=33.4, motionDelta=16.54)"
+    },
+    {
+      "shotId": "S2",
+      "spokenClause": "On it sits a man in a green cloak and a cold steel mask. His name is Doctor Doom.",
+      "setId": "office_council",
+      "stateName": "throne_chamber",
+      "cameraPreset": "table_two_shot",
+      "entryFrame": 80,
+      "postActionFrame": 199,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S2_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S2_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 33.32,
+        "postLumaStdDev": 32.94,
+        "entryPostMeanDiff": 13.87,
+        "minPropPatchStdDev": 32.94
+      },
+      "notes": "PASS (contrast=32.9, propPatchStd=32.9, motionDelta=13.87)"
+    },
+    {
+      "shotId": "S3",
+      "spokenClause": "He commands armies of iron robots,",
+      "setId": "office_council",
+      "stateName": "throne_chamber",
+      "cameraPreset": "wide_council",
+      "entryFrame": 221,
+      "postActionFrame": 259,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S3_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S3_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 25.21,
+        "postLumaStdDev": 24.6,
+        "entryPostMeanDiff": 10.12,
+        "minPropPatchStdDev": 24.6
+      },
+      "notes": "PASS (contrast=24.6, propPatchStd=24.6, motionDelta=10.12)"
+    },
+    {
+      "shotId": "S4",
+      "spokenClause": "bends ancient magic,",
+      "setId": "office_council",
+      "stateName": "throne_chamber",
+      "cameraPreset": "table_two_shot",
+      "entryFrame": 277,
+      "postActionFrame": 301,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S4_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S4_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 35.93,
+        "postLumaStdDev": 38.16,
+        "entryPostMeanDiff": 20.95,
+        "minPropPatchStdDev": 38.16
+      },
+      "notes": "PASS (contrast=38.2, propPatchStd=38.2, motionDelta=20.95)"
+    },
+    {
+      "shotId": "S5",
+      "spokenClause": "and rules an entire kingdom without mercy.",
+      "setId": "office_council",
+      "stateName": "throne_chamber",
+      "cameraPreset": "wide_council",
+      "entryFrame": 314,
+      "postActionFrame": 361,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S5_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S5_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 29.28,
+        "postLumaStdDev": 28.93,
+        "entryPostMeanDiff": 12.66,
+        "minPropPatchStdDev": 28.93
+      },
+      "notes": "PASS (contrast=28.9, propPatchStd=28.9, motionDelta=12.66)"
+    },
+    {
+      "shotId": "S6",
+      "spokenClause": "With a single snap of his fingers, he could erase the hideous scar beneath that mask.",
+      "setId": "mind_space",
+      "stateName": "lavender_dream",
+      "cameraPreset": "mcu_mind",
+      "entryFrame": 383,
+      "postActionFrame": 471,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S6_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S6_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 13.52,
+        "postLumaStdDev": 38.16,
+        "entryPostMeanDiff": 19.74,
+        "minPropPatchStdDev": 38.16
+      },
+      "notes": "PASS (contrast=38.2, propPatchStd=38.2, motionDelta=19.74)"
+    },
+    {
+      "shotId": "S7",
+      "spokenClause": "But he won't.",
+      "setId": "office_council",
+      "stateName": "throne_chamber",
+      "cameraPreset": "desk_focus",
+      "entryFrame": 508,
+      "postActionFrame": 519,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S7_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S7_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 13.34,
+        "postLumaStdDev": 13.34,
+        "entryPostMeanDiff": 0,
+        "minPropPatchStdDev": 13.34
+      },
+      "notes": "PASS (contrast=13.3, propPatchStd=13.3, motionDelta=0.00)"
+    },
+    {
+      "shotId": "S8",
+      "spokenClause": "To understand why, you have to go back to a snowy mountain camp in Latveria.",
+      "setId": "outdoor_terrain",
+      "stateName": "snow_mountain",
+      "cameraPreset": "wide_ridge",
+      "entryFrame": 527,
+      "postActionFrame": 633,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S8_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S8_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 33.44,
+        "postLumaStdDev": 34.86,
+        "entryPostMeanDiff": 13.7,
+        "minPropPatchStdDev": 34.86
+      },
+      "notes": "PASS (contrast=34.9, propPatchStd=34.9, motionDelta=13.70)"
+    },
+    {
+      "shotId": "S9a",
+      "spokenClause": "Victor von Doom was not born in a castle.",
+      "setId": "outdoor_terrain",
+      "stateName": "snow_mountain",
+      "cameraPreset": "wide_ridge",
+      "entryFrame": 648,
+      "postActionFrame": 694,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S9a_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S9a_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 55.49,
+        "postLumaStdDev": 56.04,
+        "entryPostMeanDiff": 14.56,
+        "minPropPatchStdDev": 56.04
+      },
+      "notes": "PASS (contrast=56.0, propPatchStd=56.0, motionDelta=14.56)"
+    },
+    {
+      "shotId": "S9b",
+      "spokenClause": "He was born in a freezing tent.",
+      "setId": "outdoor_terrain",
+      "stateName": "snow_mountain",
+      "cameraPreset": "wide_ridge",
+      "entryFrame": 715,
+      "postActionFrame": 747,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S9b_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S9b_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 33.76,
+        "postLumaStdDev": 35.54,
+        "entryPostMeanDiff": 11.88,
+        "minPropPatchStdDev": 35.54
+      },
+      "notes": "PASS (contrast=35.5, propPatchStd=35.5, motionDelta=11.88)"
+    },
+    {
+      "shotId": "S10",
+      "spokenClause": "His father, Werner, was a gentle healer who carried nothing but a wooden medicine box.",
+      "setId": "outdoor_terrain",
+      "stateName": "snow_mountain",
+      "cameraPreset": "ridge_two_shot",
+      "entryFrame": 763,
+      "postActionFrame": 846,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S10_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S10_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 34.58,
+        "postLumaStdDev": 36.5,
+        "entryPostMeanDiff": 15.37,
+        "minPropPatchStdDev": 36.5
+      },
+      "notes": "PASS (contrast=36.5, propPatchStd=36.5, motionDelta=15.37)"
+    },
+    {
+      "shotId": "S11",
+      "spokenClause": "His mother, Cynthia, was not gentle—she struck a dark bargain with a demon,",
+      "setId": "outdoor_terrain",
+      "stateName": "snow_mountain",
+      "cameraPreset": "ridge_two_shot",
+      "entryFrame": 882,
+      "postActionFrame": 955,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S11_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S11_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 42.76,
+        "postLumaStdDev": 42.67,
+        "entryPostMeanDiff": 12.81,
+        "minPropPatchStdDev": 42.67
+      },
+      "notes": "PASS (contrast=42.7, propPatchStd=42.7, motionDelta=12.81)"
+    },
+    {
+      "shotId": "S12",
+      "spokenClause": "and hellfire took her soul before Victor could stop it.",
+      "setId": "outdoor_terrain",
+      "stateName": "snow_mountain",
+      "cameraPreset": "wide_ridge",
+      "entryFrame": 987,
+      "postActionFrame": 1042,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S12_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S12_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 43.6,
+        "postLumaStdDev": 40.7,
+        "entryPostMeanDiff": 17.82,
+        "minPropPatchStdDev": 40.7
+      },
+      "notes": "PASS (contrast=40.7, propPatchStd=40.7, motionDelta=17.82)"
+    },
+    {
+      "shotId": "S13",
+      "spokenClause": "Years later in an American university lab, Victor sketched an impossible machine to bring her back.",
+      "setId": "university_dorm_lab",
+      "stateName": "study_day",
+      "cameraPreset": "mcu_victor_desk",
+      "entryFrame": 1067,
+      "postActionFrame": 1164,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S13_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S13_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 50.73,
+        "postLumaStdDev": 51.31,
+        "entryPostMeanDiff": 14.8,
+        "minPropPatchStdDev": 51.31
+      },
+      "notes": "PASS (contrast=51.3, propPatchStd=51.3, motionDelta=14.80)"
+    },
+    {
+      "shotId": "S14",
+      "spokenClause": "One miscalculation on his blueprint",
+      "setId": "doc_2d_stage",
+      "stateName": "parchment_light",
+      "cameraPreset": "flat_doc",
+      "entryFrame": 1205,
+      "postActionFrame": 1253,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S14_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S14_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 66.88,
+        "postLumaStdDev": 48.72,
+        "entryPostMeanDiff": 38.13,
+        "minPropPatchStdDev": 48.72
+      },
+      "notes": "PASS (contrast=48.7, propPatchStd=48.7, motionDelta=38.13)"
+    },
+    {
+      "shotId": "S15",
+      "spokenClause": "blew the lab apart, scarred his face,",
+      "setId": "university_dorm_lab",
+      "stateName": "surge_night",
+      "cameraPreset": "two_shot_warn",
+      "entryFrame": 1258,
+      "postActionFrame": 1293,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S15_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S15_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 44.29,
+        "postLumaStdDev": 37.58,
+        "entryPostMeanDiff": 16.67,
+        "minPropPatchStdDev": 37.58
+      },
+      "notes": "PASS (contrast=37.6, propPatchStd=37.6, motionDelta=16.67)"
+    },
+    {
+      "shotId": "S16",
+      "spokenClause": "and got him stamped expelled.",
+      "setId": "doc_2d_stage",
+      "stateName": "diploma_light",
+      "cameraPreset": "flat_doc",
+      "entryFrame": 1310,
+      "postActionFrame": 1348,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S16_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S16_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 74.29,
+        "postLumaStdDev": 72.07,
+        "entryPostMeanDiff": 4.32,
+        "minPropPatchStdDev": 72.07
+      },
+      "notes": "PASS (contrast=72.1, propPatchStd=72.1, motionDelta=4.32)"
+    },
+    {
+      "shotId": "S17",
+      "spokenClause": "So he marched home,",
+      "setId": "street_exterior",
+      "stateName": "dusk_amber",
+      "cameraPreset": "wide_street",
+      "entryFrame": 1366,
+      "postActionFrame": 1384,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S17_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S17_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 25.12,
+        "postLumaStdDev": 25.08,
+        "entryPostMeanDiff": 8.38,
+        "minPropPatchStdDev": 25.08
+      },
+      "notes": "PASS (contrast=25.1, propPatchStd=25.1, motionDelta=8.38)"
+    },
+    {
+      "shotId": "S18",
+      "spokenClause": "conquered his own country, renamed the capital Doomstadt,",
+      "setId": "street_exterior",
+      "stateName": "midnight_rain",
+      "cameraPreset": "two_shot_street",
+      "entryFrame": 1395,
+      "postActionFrame": 1470,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S18_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S18_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 31.47,
+        "postLumaStdDev": 34.45,
+        "entryPostMeanDiff": 15.75,
+        "minPropPatchStdDev": 34.45
+      },
+      "notes": "PASS (contrast=34.5, propPatchStd=34.5, motionDelta=15.75)"
+    },
+    {
+      "shotId": "S19",
+      "spokenClause": "and turned the world's most brilliant outcast into its most terrifying king.",
+      "setId": "office_council",
+      "stateName": "throne_chamber",
+      "cameraPreset": "wide_council",
+      "entryFrame": 1480,
+      "postActionFrame": 1583,
+      "entryStillPath": "qa/doom_lore_60s_v4/stills/S19_entry.png",
+      "postActionStillPath": "qa/doom_lore_60s_v4/stills/S19_post.png",
+      "evaluatorMode": "offline_deterministic_pixel_verifier",
+      "checks": {
+        "charactersAndEmotions": true,
+        "propsVisibleAndRecognizable": true,
+        "actionMatchesVerb": true,
+        "noOverlapClippingForbidden": true
+      },
+      "passed": true,
+      "metrics": {
+        "entryLumaStdDev": 27.96,
+        "postLumaStdDev": 29.56,
+        "entryPostMeanDiff": 16.11,
+        "minPropPatchStdDev": 29.56
+      },
+      "notes": "PASS (contrast=29.6, propPatchStd=29.6, motionDelta=16.11)"
+    }
+  ]
+}

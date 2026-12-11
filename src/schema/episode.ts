@@ -155,7 +155,7 @@ export type CameraPreset = z.infer<typeof CameraPresetSchema>;
 
 export const StageSetSpecSchema = z.object({
   id: z.string().min(1),
-  kind: z.enum(['procedural_r3f', '2d_document', 'illustrated_25d']),
+  kind: z.enum(['procedural_r3f', '2d_document', 'illustrated_25d', 'parallax_25d']),
   states: z.record(z.string(), StageSetStateSchema),
   cameras: z.record(z.string(), CameraPresetSchema),
   slots: z.record(SpatialSlotNameSchema, StageSlotSpecSchema).optional(),
@@ -404,13 +404,22 @@ export const CameraMotionSpecSchema = z.object({
 export type CameraMotionSpec = z.infer<typeof CameraMotionSpecSchema>;
 
 export const MusicCueSpecSchema = z.object({
-  mood: z.enum(['M1', 'M2', 'M3', 'M4', 'M5', 'M6', 'M7', 'SILENCE']),
+  mood: z.string().min(1),
   trackId: z.string().min(1),
   transition: z.enum(['crossfade', 'hard_drop', 'start']),
   fadeMs: z.number().nonnegative().default(300),
   gainDb: z.number().default(-19),
 });
 export type MusicCueSpec = z.infer<typeof MusicCueSpecSchema>;
+
+export const EpisodeMusicCueDefSchema = z.object({
+  trackId: z.string().min(1),
+  mood: z.string().min(1),
+  scenarioPrompt: z.string().min(1),
+  model: z.enum(['lyria-3-clip-preview', 'lyria-3-pro-preview']).default('lyria-3-clip-preview'),
+  loopCrossfadeMs: z.number().int().min(0).max(5000).default(1200),
+});
+export type EpisodeMusicCueDef = z.infer<typeof EpisodeMusicCueDefSchema>;
 
 export const SfxIdSchema = z.enum([
   'ui_pop',
@@ -464,6 +473,16 @@ export const IllustratedVfxPresetSchema = z.enum([
   'fire_flicker',
   'emerald_sparks',
   'dream_sparkles',
+  'throne_hall_fx',
+  'arcane_rune_rings',
+  'doombot_glints',
+  'kingdom_shimmer',
+  'doomstadt_lamps',
+  'moonlit_clouds',
+  'campfire_flame',
+  'ritual_circle_pulse',
+  'hellfire_turbulence',
+  'emerald_lightning',
 ]);
 export type IllustratedVfxPreset = z.infer<typeof IllustratedVfxPresetSchema>;
 
@@ -500,6 +519,183 @@ export const IllustratedSceneSpecSchema = z.object({
 });
 export type IllustratedSceneSpec = z.infer<typeof IllustratedSceneSpecSchema>;
 
+export const Puppet25DExpressionSchema = z.enum([
+  'neutral',
+  'smile',
+  'frown',
+  'angry',
+  'worried',
+  'gasp',
+  'shout',
+]);
+export type Puppet25DExpression = z.infer<typeof Puppet25DExpressionSchema>;
+
+export const Puppet25DLookTargetSchema = z.enum([
+  'camera',
+  'left',
+  'right',
+  'up',
+  'down',
+  'up_left',
+  'up_right',
+]);
+export type Puppet25DLookTarget = z.infer<typeof Puppet25DLookTargetSchema>;
+
+export const Puppet25DFacePresetSchema = z.enum([
+  'victor_child',
+  'werner',
+  'cynthia',
+  'victor_student',
+  'armored_doom',
+]);
+export type Puppet25DFacePreset = z.infer<typeof Puppet25DFacePresetSchema>;
+
+export const Puppet25DPartMetricsSchema = z.object({
+  width: z.number().positive(),
+  height: z.number().positive(),
+  publicPath: z.string().min(1),
+  opaquePixels: z.number().nonnegative().optional(),
+});
+
+export const Puppet25DRigSchema = z.object({
+  characterId: z.string().min(1),
+  sourceSheet: z.string().optional(),
+  publicBasePath: z.string().min(1),
+  parts: z.object({
+    body_armless: Puppet25DPartMetricsSchema,
+    head_blank: Puppet25DPartMetricsSchema,
+    arm_L: Puppet25DPartMetricsSchema,
+    arm_R: Puppet25DPartMetricsSchema,
+  }),
+  anchors: z.object({
+    bodyFootY: z.number(),
+    neck: z.object({ x: z.number(), y: z.number() }),
+    shoulderL: z.object({ x: z.number(), y: z.number() }),
+    shoulderR: z.object({ x: z.number(), y: z.number() }),
+    headPivot: z.object({ x: z.number(), y: z.number() }),
+    headScale: z.number().positive(),
+    armLPivot: z.object({ x: z.number(), y: z.number() }),
+    armRPivot: z.object({ x: z.number(), y: z.number() }),
+    armScale: z.number().positive(),
+    faceBox: z.object({
+      cx: z.number(),
+      cy: z.number(),
+      width: z.number().positive(),
+      height: z.number().positive(),
+    }),
+  }),
+});
+export type Puppet25DRigSpec = z.infer<typeof Puppet25DRigSchema>;
+
+export const Puppet25DCueSpecSchema = z.object({
+  triggerAnchorId: AnchorIdSchema,
+  offsetMs: z.number().default(0),
+  expression: Puppet25DExpressionSchema.optional(),
+  lookTarget: Puppet25DLookTargetSchema.optional(),
+  armLDeg: z.number().optional(),
+  armRDeg: z.number().optional(),
+  armGestureDurationMs: z.number().positive().default(280),
+  headTiltDeg: z.number().optional(),
+  walkTo: z
+    .object({
+      pos: z.tuple([z.number(), z.number()]),
+      durationMs: z.number().positive(),
+    })
+    .optional(),
+});
+export type Puppet25DCueSpec = z.infer<typeof Puppet25DCueSpecSchema>;
+
+export const PUPPET_AGE_SCALES = {
+  child: 0.72,
+  adult: 1.0,
+  armored: 1.08,
+} as const;
+
+export const StageCalibrationSpecSchema = z.object({
+  /** Reference ground floor-line Y coordinate in 1920x1080 stage coordinates */
+  floorY: z.number().min(200).max(1080),
+  /** Target standing crown-to-sole pixel height of a standard 1.0x adult standing at floorY */
+  adultHeightPx: z.number().min(120).max(900),
+  /** Optional depth perspective scale strength per 100px vertical delta from floorY */
+  perspectiveStrength: z.number().min(0).max(0.6).default(0.14),
+});
+export type StageCalibrationSpec = z.infer<typeof StageCalibrationSpecSchema>;
+
+export const Puppet25DActorSpecSchema = z.object({
+  id: z.string().min(1),
+  rig: Puppet25DRigSchema,
+  facePreset: Puppet25DFacePresetSchema,
+  /** Foot-ground position in 1920x1080 stage coordinates */
+  pos: z.tuple([z.number(), z.number()]),
+  scale: z.number().positive().default(1.0),
+  /** Anatomical height class multiplier when stage calibration is active (child=0.72, adult=1.0, armored=1.08) */
+  ageScale: z.number().positive().optional(),
+  facing: z.enum(['front', 'left', 'right']).default('front'),
+  initialExpression: Puppet25DExpressionSchema.default('neutral'),
+  initialLookTarget: Puppet25DLookTargetSchema.default('camera'),
+  initialArmLDeg: z.number().default(0),
+  initialArmRDeg: z.number().default(0),
+  initialHeadTiltDeg: z.number().default(0),
+  /** Subtle cold-weather shivering amplitude in px (0 = disabled) */
+  shiverAmp: z.number().min(0).default(0),
+  /** Optional walk-hop on shot entry */
+  walkOnEntry: z
+    .object({
+      fromPos: z.tuple([z.number(), z.number()]),
+      toPos: z.tuple([z.number(), z.number()]),
+      durationMs: z.number().positive(),
+    })
+    .optional(),
+  /** Optional carried prop attached in front of torso or hanging from a hand (e.g. Werner's wooden medicine box) */
+  carriedProp: z
+    .object({
+      publicPath: z.string().min(1),
+      width: z.number().positive(),
+      height: z.number().positive(),
+      offsetX: z.number().default(0),
+      offsetY: z.number().default(0),
+      attachTo: z.enum(['torso', 'arm_L', 'arm_R']).default('torso'),
+    })
+    .optional(),
+  scarOverlay: z.boolean().default(false),
+  arcaneHands: z.boolean().default(false),
+  /** Seed offset for deterministic auto-blink & idle breathing phase */
+  seed: z.number().default(1),
+  cues: z.array(Puppet25DCueSpecSchema).default([]),
+});
+export type Puppet25DActorSpec = z.infer<typeof Puppet25DActorSpecSchema>;
+
+export const ParallaxLightingTintSchema = z.object({
+  /** Scene ambient brightness multiplier (e.g. 0.86 for moonlight, 1.0 for daylight) */
+  brightness: z.number().min(0.4).max(1.5).default(0.92),
+  contrast: z.number().min(0.6).max(1.5).default(1.04),
+  saturate: z.number().min(0.4).max(1.6).default(0.92),
+  /** Soft multiplicative ambient wash matching set palette */
+  ambientHex: z.string().default('#5B72A6'),
+  ambientOpacity: z.number().min(0).max(0.6).default(0.18),
+  /** Optional directional rim/bounce glow (e.g. warm campfire glow from below/side) */
+  rimHex: z.string().optional(),
+  rimOpacity: z.number().min(0).max(0.6).default(0),
+  rimAngleDeg: z.number().default(180),
+  shadowColor: z.string().default('rgba(8, 12, 24, 0.52)'),
+});
+export type ParallaxLightingTint = z.infer<typeof ParallaxLightingTintSchema>;
+
+export const ParallaxStage25DSpecSchema = z.object({
+  backdropPublicPath: z.string().min(1),
+  backdropDepth: z.number().min(0.5).max(1.0).default(0.82),
+  foregroundSilhouette: z.enum(['none', 'pine_trees_snow', 'stone_columns', 'dusk_branches']).default('none'),
+  foregroundDepth: z.number().min(1.0).max(1.6).default(1.22),
+  /** Optional explicit stage floor-line & real-world height calibration */
+  calibration: StageCalibrationSpecSchema.optional(),
+  lighting: ParallaxLightingTintSchema.default({}),
+  puppets: z.array(Puppet25DActorSpecSchema).min(1),
+  vfxPresets: z.array(IllustratedVfxPresetSchema).default([]),
+  vignetteOpacity: z.number().min(0).max(0.85).default(0.26),
+  cameraMotion: IllustratedCameraMotionSchema.optional(),
+});
+export type ParallaxStage25DSpec = z.infer<typeof ParallaxStage25DSpecSchema>;
+
 export const ShotSpecSchema = z.object({
   id: z.string().min(1),
   archetype: z.enum(['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9', 'T10']),
@@ -519,6 +715,7 @@ export const ShotSpecSchema = z.object({
     emeraldSurgeAnchorId: AnchorIdSchema.optional(),
   }),
   illustratedScene: IllustratedSceneSpecSchema.optional(),
+  parallaxStage: ParallaxStage25DSpecSchema.optional(),
   actors: z.array(ShotActorSpecSchema).default([]),
   shotProps: z.array(ShotPropSpecSchema).optional(),
   vfx: z.array(VfxEventSpecSchema).default([]),
@@ -577,6 +774,8 @@ export const EpisodeSpecSchema = z.object({
   props: z.record(z.string(), PropAssetSpecSchema).default({}),
   cast: z.record(z.string(), CharacterRigSpecSchema),
   sets: z.record(z.string(), StageSetSpecSchema),
+  /** Dynamic, scenario-driven music cues synthesized via Lyria 3 (N cues, zero hardcoded limits) */
+  musicCues: z.array(EpisodeMusicCueDefSchema).optional(),
   worldStateLedger: z.array(WorldStateSnapshotSchema).optional(),
   chapters: z.array(ChapterSpecSchema).min(1),
 });

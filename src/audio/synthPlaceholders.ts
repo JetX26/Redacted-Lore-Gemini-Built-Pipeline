@@ -158,6 +158,114 @@ function applySubtleHallReverb(buf: Float32Array, wet = 0.22): void {
 }
 
 /**
+ * Renders a single procedural fallback music cue span into an isolated stereo 48 kHz Float32Array
+ * covering the full timeline. Used as a clean fallback whenever no Lyria 3 WAV exists for a trackId.
+ */
+export function synthesizeProceduralMusicCueSpan(
+  cueMood: string,
+  startSec: number,
+  endSec: number,
+  totalFrames: number
+): Float32Array {
+  const cueBuf = new Float32Array(totalFrames * 2);
+
+  if (cueMood === 'M1') {
+    // Ethereal pastel dreamscape chimes & warm celesta pad (F major / D minor suspended)
+    addTensionDrone(cueBuf, startSec, endSec, 53, 0.22); // F3 warm pad
+    addTensionDrone(cueBuf, startSec, endSec, 60, 0.16); // C4 fifth pad
+    const stepSec = 0.42;
+    const arp = [69, 72, 76, 79, 76, 72];
+    let step = 0;
+    for (let t = startSec; t < endSec; t += stepSec) {
+      addPianoNote(cueBuf, t, 1.8, arp[step % arp.length], 0.24, step % 2 === 0 ? -0.35 : 0.35);
+      step++;
+    }
+    applySubtleHallReverb(cueBuf, 0.38);
+  } else if (cueMood === 'M6' || cueMood === 'M7') {
+    // Imperious regal brass/organ throne motif (D minor royal chords)
+    addTensionDrone(cueBuf, startSec, endSec, 38, 0.4); // Deep D2 pedal
+    addTensionDrone(cueBuf, startSec, endSec, 45, 0.25); // A2 fifth
+    addTensionDrone(cueBuf, startSec, endSec, 50, 0.18); // D3 octave
+    const beatSec = 60 / 88;
+    const royalChords = [
+      [50, 57, 62, 65], // Dm
+      [46, 53, 58, 62], // Bbmaj
+      [48, 55, 60, 64], // Cmaj
+      [45, 52, 57, 61], // A7
+    ];
+    let bar = 0;
+    for (let t = startSec; t < endSec; t += beatSec * 2) {
+      const ch = royalChords[bar % royalChords.length];
+      addPianoNote(cueBuf, t, beatSec * 2.4, ch[0], 0.32, -0.3);
+      addPianoNote(cueBuf, t, beatSec * 2.2, ch[2], 0.25, 0.15);
+      addPianoNote(cueBuf, t + 0.03, beatSec * 2.0, ch[3], 0.22, 0.35);
+      bar++;
+    }
+    applySubtleHallReverb(cueBuf, 0.32);
+  } else if (cueMood === 'M3') {
+    // Warm academic chamber piano + gentle plucked strings (D major / B minor academic pulse @ 104 BPM)
+    const beatSec = 60 / 104;
+    const chords = [
+      [50, 57, 62, 66], // Dmaj
+      [45, 52, 57, 61], // Amaj
+      [47, 54, 59, 62], // Bmin
+      [43, 50, 55, 59], // Gmaj
+    ];
+    let beat = 0;
+    for (let t = startSec; t < endSec; t += beatSec / 2) {
+      const chord = chords[Math.floor(beat / 4) % chords.length];
+      if (beat % 4 === 0) {
+        addPianoNote(cueBuf, t, beatSec * 3.5, chord[0], 0.32, -0.25);
+        addPianoNote(cueBuf, t + 0.02, beatSec * 3.2, chord[2], 0.24, 0.2);
+        addPianoNote(cueBuf, t + 0.04, beatSec * 3.0, chord[3], 0.2, 0.35);
+      }
+      const pluckNote = chord[beat % chord.length] + 12;
+      addPluckNote(cueBuf, t, pluckNote, beat % 2 === 0 ? 0.19 : 0.12, (beat % 2 === 0 ? -1 : 1) * 0.35);
+      beat++;
+    }
+    applySubtleHallReverb(cueBuf, 0.24);
+  } else if (cueMood === 'M4' || cueMood === 'M5') {
+    // Brooding lab/occult tension: low sustained D minor cello drone + urgent rhythmic minor piano ostinato
+    addTensionDrone(cueBuf, startSec, endSec, 38, 0.36); // D2 cello drone
+    addTensionDrone(cueBuf, startSec, endSec, 45, 0.2); // A2 fifth tension
+    const eighthSec = 60 / 122 / 2;
+    const ostinato = [62, 65, 69, 65, 64, 67, 70, 67];
+    let step = 0;
+    for (let t = startSec; t < endSec; t += eighthSec) {
+      const note = ostinato[step % ostinato.length];
+      const accent = step % 4 === 0 ? 0.28 : 0.16;
+      addPianoNote(cueBuf, t, eighthSec * 2.2, note, accent, step % 2 === 0 ? -0.3 : 0.3);
+      if (step % 4 === 0) {
+        addPluckNote(cueBuf, t, 38 + (step % 8 === 0 ? 0 : 3), 0.26, 0);
+      }
+      step++;
+    }
+    applySubtleHallReverb(cueBuf, 0.26);
+  } else {
+    // Sparse minor solo piano coda (M2 or custom underscore fallback)
+    const motif: Array<[number, number, number]> = [
+      [0.05, 62, 2.4],
+      [0.65, 65, 2.2],
+      [1.35, 64, 2.0],
+      [2.05, 57, 2.8],
+      [2.85, 62, 2.6],
+      [3.65, 60, 2.5],
+      [4.45, 57, 3.2],
+      [5.2, 50, 3.8],
+    ];
+    for (const [dt, midi, dur] of motif) {
+      if (startSec + dt < endSec) {
+        addPianoNote(cueBuf, startSec + dt, dur, midi, 0.32, -0.1);
+      }
+    }
+    addPianoNote(cueBuf, startSec + 0.05, 4.0, 38, 0.28, -0.2);
+    applySubtleHallReverb(cueBuf, 0.34);
+  }
+
+  return cueBuf;
+}
+
+/**
  * Synthesizes the full procedural stereo music stem (`music.wav`) honoring all cue transitions,
  * including the exact 0f 15 ms hard-drop rug-pull on S9 (`EXPELLED`) and sparse minor solo piano
  * coda on S10!
@@ -178,102 +286,7 @@ export function generateMusicStem(timeline: CompiledTimeline, outPath: string): 
     // Render this cue into an isolated buffer so crossfades & 15 ms hard-drops are razor-accurate
     const cueStartSample = Math.max(0, Math.round(startSec * SAMPLE_RATE));
     const cueEndSample = Math.min(totalFrames, Math.round(endSec * SAMPLE_RATE));
-    const cueBuf = new Float32Array(totalFrames * 2);
-
-    if (cue.mood === 'M1') {
-      // Ethereal pastel dreamscape chimes & warm celesta pad (F major / D minor suspended)
-      addTensionDrone(cueBuf, startSec, endSec, 53, 0.22); // F3 warm pad
-      addTensionDrone(cueBuf, startSec, endSec, 60, 0.16); // C4 fifth pad
-      const stepSec = 0.42;
-      const arp = [69, 72, 76, 79, 76, 72];
-      let step = 0;
-      for (let t = startSec; t < endSec; t += stepSec) {
-        addPianoNote(cueBuf, t, 1.8, arp[step % arp.length], 0.24, (step % 2 === 0 ? -0.35 : 0.35));
-        step++;
-      }
-      applySubtleHallReverb(cueBuf, 0.38);
-    } else if (cue.mood === 'M6') {
-      // Imperious regal brass/organ throne motif (D minor royal chords)
-      addTensionDrone(cueBuf, startSec, endSec, 38, 0.4); // Deep D2 pedal
-      addTensionDrone(cueBuf, startSec, endSec, 45, 0.25); // A2 fifth
-      addTensionDrone(cueBuf, startSec, endSec, 50, 0.18); // D3 octave
-      const beatSec = 60 / 88;
-      const royalChords = [
-        [50, 57, 62, 65], // Dm
-        [46, 53, 58, 62], // Bbmaj
-        [48, 55, 60, 64], // Cmaj
-        [45, 52, 57, 61], // A7
-      ];
-      let bar = 0;
-      for (let t = startSec; t < endSec; t += beatSec * 2) {
-        const ch = royalChords[bar % royalChords.length];
-        addPianoNote(cueBuf, t, beatSec * 2.4, ch[0], 0.32, -0.3);
-        addPianoNote(cueBuf, t, beatSec * 2.2, ch[2], 0.25, 0.15);
-        addPianoNote(cueBuf, t + 0.03, beatSec * 2.0, ch[3], 0.22, 0.35);
-        bar++;
-      }
-      applySubtleHallReverb(cueBuf, 0.32);
-    } else if (cue.mood === 'M3') {
-      // Warm academic chamber piano + gentle plucked strings (D major / B minor academic pulse @ 104 BPM)
-      const beatSec = 60 / 104;
-      const chords = [
-        [50, 57, 62, 66], // Dmaj
-        [45, 52, 57, 61], // Amaj
-        [47, 54, 59, 62], // Bmin
-        [43, 50, 55, 59], // Gmaj
-      ];
-      let beat = 0;
-      for (let t = startSec; t < endSec; t += beatSec / 2) {
-        const chord = chords[Math.floor(beat / 4) % chords.length];
-        if (beat % 4 === 0) {
-          addPianoNote(cueBuf, t, beatSec * 3.5, chord[0], 0.32, -0.25);
-          addPianoNote(cueBuf, t + 0.02, beatSec * 3.2, chord[2], 0.24, 0.2);
-          addPianoNote(cueBuf, t + 0.04, beatSec * 3.0, chord[3], 0.2, 0.35);
-        }
-        // Crisp collegiate pizzicato pulse on eighth notes
-        const pluckNote = chord[beat % chord.length] + 12;
-        addPluckNote(cueBuf, t, pluckNote, beat % 2 === 0 ? 0.19 : 0.12, (beat % 2 === 0 ? -1 : 1) * 0.35);
-        beat++;
-      }
-      applySubtleHallReverb(cueBuf, 0.24);
-    } else if (cue.mood === 'M4' || cue.mood === 'M5') {
-      // Brooding lab tension: low sustained D minor cello drone + urgent rhythmic minor piano ostinato
-      addTensionDrone(cueBuf, startSec, endSec, 38, 0.36); // D2 cello drone
-      addTensionDrone(cueBuf, startSec, endSec, 45, 0.2); // A2 fifth tension
-      const eighthSec = 60 / 122 / 2;
-      const ostinato = [62, 65, 69, 65, 64, 67, 70, 67]; // Dm -> Gm tension arp
-      let step = 0;
-      for (let t = startSec; t < endSec; t += eighthSec) {
-        const note = ostinato[step % ostinato.length];
-        const accent = step % 4 === 0 ? 0.28 : 0.16;
-        addPianoNote(cueBuf, t, eighthSec * 2.2, note, accent, step % 2 === 0 ? -0.3 : 0.3);
-        if (step % 4 === 0) {
-          addPluckNote(cueBuf, t, 38 + (step % 8 === 0 ? 0 : 3), 0.26, 0);
-        }
-        step++;
-      }
-      applySubtleHallReverb(cueBuf, 0.26);
-    } else if (cue.mood === 'M2') {
-      // Sparse minor solo piano coda for S10 (D minor — melancholic, exposed, intimate)
-      const motif: Array<[number, number, number]> = [
-        [0.05, 62, 2.4], // D4
-        [0.65, 65, 2.2], // F4
-        [1.35, 64, 2.0], // E4
-        [2.05, 57, 2.8], // A3
-        [2.85, 62, 2.6], // D4
-        [3.65, 60, 2.5], // C4
-        [4.45, 57, 3.2], // A3
-        [5.20, 50, 3.8], // D3 low unresolved pedal
-      ];
-      for (const [dt, midi, dur] of motif) {
-        if (startSec + dt < endSec) {
-          addPianoNote(cueBuf, startSec + dt, dur, midi, 0.32, -0.1);
-        }
-      }
-      // Subtle low D2 bass anchor at start of coda
-      addPianoNote(cueBuf, startSec + 0.05, 4.0, 38, 0.28, -0.2);
-      applySubtleHallReverb(cueBuf, 0.34);
-    }
+    const cueBuf = synthesizeProceduralMusicCueSpan(cue.mood, startSec, endSec, totalFrames);
 
     // Apply cue envelope: smooth fade-in and EITHER smooth fade-out OR razor-sharp 15 ms hard-drop!
     const fadeInSamples = Math.max(

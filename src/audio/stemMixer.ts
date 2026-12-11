@@ -1,6 +1,150 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
+import type { CompiledTimeline } from '../schema/timeline';
+import { ensureLoopedCueWav, type LyriaTrackResult } from './lyriaMusicGenerator';
+import { synthesizeProceduralMusicCueSpan } from './synthPlaceholders';
+import { readWavPcm16, writeWavPcm16 } from './wavIo';
+
+const SAMPLE_RATE = 48000;
+
+function dbToLinear(db: number): number {
+  return Math.pow(10, db / 20);
+}
+
+export interface BuildDynamicMusicStemOptions {
+  timeline: CompiledTimeline;
+  outPath: string;
+  workDir: string;
+  /** Registry of cached/generated Lyria 3 48 kHz stereo WAVs keyed by trackId */
+  lyriaTracksById?: Record<string, LyriaTrackResult>;
+}
+
+export interface DynamicMusicStemReport {
+  musicWavPath: string;
+  lyriaCueSpansUsed: number;
+  proceduralFallbackSpansUsed: number;
+  silenceDropSpans: number;
+  resolvedTrackIds: string[];
+}
+
+/**
+ * Dynamically builds the full stereo 48 kHz `music.wav` stem from ANY number of scenario cues
+ * in `timeline.audioPlan.musicCues`:
+ * - Resolves any `cue.trackId` from `lyriaTracksById` (automatically looping with crossfade if span > clip length)
+ * - Falls back to procedural synthesis ONLY when no Lyria WAV exists for a given `trackId`
+ * - Enforces smooth 300 ms crossfades on mood pivots and exact 0f (15 ms) hard-drop rug-pulls on SILENCE / hard_drop
+ */
+export function buildDynamicMusicStem(opts: BuildDynamicMusicStemOptions): DynamicMusicStemReport {
+  const { timeline, outPath, workDir, lyriaTracksById = {} } = opts;
+  const totalFrames = Math.ceil(timeline.totalDurationSec * SAMPLE_RATE);
+  const stereo = new Float32Array(totalFrames * 2);
+  const cues = timeline.audioPlan.musicCues;
+
+  let lyriaCueSpansUsed = 0;
+  let proceduralFallbackSpansUsed = 0;
+  let silenceDropSpans = 0;
+  const resolvedTrackIds: string[] = [];
+
+  for (let c = 0; c < cues.length; c++) {
+    const cue = cues[c];
+    const startSec = cue.startSec;
+    const nextCue = cues[c + 1];
+    const endSec = nextCue ? nextCue.startSec : timeline.totalDurationSec;
+    const spanSec = Math.max(0, endSec - startSec);
+
+    if (spanSec <= 0.01 || cue.mood === 'SILENCE' || cue.trackId === 'silence_hard_drop') {
+      silenceDropSpans++;
+      continue;
+    }
+
+    const cueStartSample = Math.max(0, Math.round(startSec * SAMPLE_RATE));
+    const cueEndSample = Math.min(totalFrames, Math.round(endSec * SAMPLE_RATE));
+
+    // Smooth crossfade OR razor-exact 15 ms hard-drop rug-pull!
+    const fadeInMs = cue.transition === 'start' ? 140 : Math.max(15, cue.fadeMs || 300);
+    const fadeInSamples = Math.max(1, Math.round((fadeInMs / 1000) * SAMPLE_RATE));
+    const nextIsHardDrop = nextCue?.transition === 'hard_drop' || nextCue?.mood === 'SILENCE';
+    const fadeOutMs = nextIsHardDrop
+      ? Math.max(10, nextCue?.fadeMs ?? 15)
+      : nextCue
+        ? Math.max(120, nextCue.fadeMs || 300)
+        : 650;
+    const fadeOutSamples = Math.max(1, Math.round((fadeOutMs / 1000) * SAMPLE_RATE));
+
+    const effectiveEndSample = nextIsHardDrop
+      ? cueEndSample
+      : Math.min(totalFrames, cueEndSample + Math.round((fadeOutMs / 2000) * SAMPLE_RATE));
+    const neededSamples = Math.max(1, effectiveEndSample - cueStartSample);
+    const neededSec = neededSamples / SAMPLE_RATE;
+
+    const lyriaTrack = lyriaTracksById[cue.trackId];
+
+    if (lyriaTrack && fs.existsSync(lyriaTrack.wavPath)) {
+      const loopedPath = ensureLoopedCueWav(
+        lyriaTrack.wavPath,
+        neededSec,
+        path.join(workDir, `looped_${cue.trackId}_${c}.wav`),
+        lyriaTrack.loopCrossfadeMs
+      );
+      const wav = readWavPcm16(loopedPath);
+      const wavFrames = Math.floor(wav.samples.length / wav.channels);
+
+      // Lyria clips are loudness-normalized to -16 LUFS; adjust gently around -19 dB reference cue gainDb
+      const relGainLin = dbToLinear((cue.gainDb ?? -19) + 19);
+
+      for (let i = cueStartSample; i < effectiveEndSample; i++) {
+        const local = i - cueStartSample;
+        const srcFrame = local % Math.max(1, wavFrames);
+        let env = 1;
+        if (local < fadeInSamples) {
+          env *= Math.sin((local / fadeInSamples) * (Math.PI / 2));
+        }
+        const rem = effectiveEndSample - i;
+        if (rem < fadeOutSamples) {
+          env *= Math.sin((rem / fadeOutSamples) * (Math.PI / 2));
+        }
+
+        const sL = wav.channels >= 2 ? wav.samples[srcFrame * wav.channels] : wav.samples[srcFrame];
+        const sR = wav.channels >= 2 ? wav.samples[srcFrame * wav.channels + 1] : sL;
+        const outIdx = i * 2;
+        stereo[outIdx] += sL * env * relGainLin;
+        stereo[outIdx + 1] += sR * env * relGainLin;
+      }
+
+      lyriaCueSpansUsed++;
+      if (!resolvedTrackIds.includes(cue.trackId)) resolvedTrackIds.push(cue.trackId);
+    } else {
+      // Clean procedural fallback if no Lyria WAV exists for this trackId
+      const cueBuf = synthesizeProceduralMusicCueSpan(cue.mood, startSec, endSec, totalFrames);
+      const gainLin = dbToLinear((cue.gainDb ?? -19) + 15);
+      for (let i = cueStartSample; i < effectiveEndSample; i++) {
+        const local = i - cueStartSample;
+        let env = 1;
+        if (local < fadeInSamples) env *= local / fadeInSamples;
+        const rem = effectiveEndSample - i;
+        if (rem < fadeOutSamples) env *= rem / fadeOutSamples;
+        const idx = i * 2;
+        stereo[idx] += cueBuf[idx] * env * gainLin;
+        stereo[idx + 1] += cueBuf[idx + 1] * env * gainLin;
+      }
+      proceduralFallbackSpansUsed++;
+    }
+  }
+
+  for (let i = 0; i < stereo.length; i++) {
+    stereo[i] = Math.tanh(stereo[i]);
+  }
+  writeWavPcm16(outPath, stereo, SAMPLE_RATE, 2);
+
+  return {
+    musicWavPath: outPath,
+    lyriaCueSpansUsed,
+    proceduralFallbackSpansUsed,
+    silenceDropSpans,
+    resolvedTrackIds,
+  };
+}
 
 export interface StemMixOptions {
   voWavPath: string;
@@ -55,7 +199,7 @@ export function mixAndMasterStems(opts: StemMixOptions): StemMixReport {
     // Pad VO cleanly to full timeline duration, stereoize, EQ + broadcast compression
     `[0:a]apad=whole_dur=${dur},atrim=0:${dur},aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,highpass=f=80,equalizer=f=3000:width_type=o:width=1.4:g=1.5,acompressor=threshold=-18dB:ratio=3.5:attack=10:release=120:makeup=2,asplit=2[vo_mix][vo_sc]`,
     // Music stem parked cleanly (-19 dB relative bed) with gentle anti-pumping sidechain glue (max ~3 dB duck, 500 ms release)
-    `[1:a]apad=whole_dur=${dur},atrim=0:${dur},aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume=-18dB[mus_pre]`,
+    `[1:a]apad=whole_dur=${dur},atrim=0:${dur},aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume=-19dB[mus_pre]`,
     `[mus_pre][vo_sc]sidechaincompress=threshold=0.06:ratio=2.0:attack=35:release=500:makeup=1[mus_ducked]`,
     // SFX stem
     `[2:a]apad=whole_dur=${dur},atrim=0:${dur},aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume=-10dB[sfx_bus]`,

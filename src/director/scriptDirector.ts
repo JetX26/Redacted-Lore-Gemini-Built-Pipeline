@@ -4,6 +4,7 @@ import {
   DEFAULT_FPS,
   EpisodeSpecSchema,
   type CharacterRigSpec,
+  type EpisodeMusicCueDef,
   type EpisodeSpec,
   type OverlaySpec,
   type PuppetPose,
@@ -1303,6 +1304,38 @@ function directScriptOffline(opts: DirectScriptOptions): DirectScriptResult {
   // Self-verify anchor parser cleanliness
   parseAnnotatedScript(annotatedScript);
 
+  // Dynamically derive scenario-matched Lyria 3 musicCues[] from all non-silence music cues emitted across shots
+  const musicCueDefs: EpisodeMusicCueDef[] = [];
+  const seenMusicTracks = new Set<string>();
+  const defaultScenarioPromptForTrack = (trackId: string, mood: string, setId: string): string => {
+    if (mood === 'M2') {
+      return 'Sparse, melancholic solo felt piano and hushed low strings coda in D minor, intimate reflective documentary ending underscore, slow tempo 72 BPM.';
+    }
+    if (mood === 'M4' || mood === 'M5') {
+      return `Brooding cinematic suspense underscore for ${setId.replace(/_/g, ' ')}, deep bowed cello drone, subtle pulsing low percussion and tense minor strings, 108 BPM.`;
+    }
+    if (mood === 'M6' || mood === 'M7') {
+      return 'Monumental regal orchestral brass, low organ pedal and stately strings in D minor, commanding imperial theme, 86 BPM.';
+    }
+    if (mood === 'M1') {
+      return 'Ethereal pastel dreamscape celesta, delicate harp arpeggios and shimmering warm string harmonics, weightless floating mood, 84 BPM.';
+    }
+    return `Focused modern documentary chamber underscore for ${setId.replace(/_/g, ' ')} (${trackId.replace(/_/g, ' ')}), crisp pizzicato strings, warm felt piano and subtle woodwind pulse, 102 BPM.`;
+  };
+
+  for (const s of shots) {
+    const mc = s.audio?.musicCue;
+    if (!mc || mc.mood === 'SILENCE' || seenMusicTracks.has(mc.trackId)) continue;
+    seenMusicTracks.add(mc.trackId);
+    musicCueDefs.push({
+      trackId: mc.trackId,
+      mood: mc.mood,
+      scenarioPrompt: defaultScenarioPromptForTrack(mc.trackId, mc.mood, s.stage.setId),
+      model: 'lyria-3-clip-preview',
+      loopCrossfadeMs: 1200,
+    });
+  }
+
   const episode: EpisodeSpec = EpisodeSpecSchema.parse({
     id: opts.episodeId ?? 'auto-directed',
     title: opts.title ?? 'Auto-Directed Narrative',
@@ -1319,6 +1352,7 @@ function directScriptOffline(opts: DirectScriptOptions): DirectScriptResult {
     props: {},
     cast,
     sets,
+    musicCues: musicCueDefs,
     worldStateLedger: ledger.getHistory(),
     chapters: [
       {
@@ -1365,6 +1399,7 @@ async function directScriptWithGemini(
     '- Maintain persistent World-State continuity across consecutive shots (injuries/soot/carried props AND presentActors[] in the same room persist until explicit exit or deliberate T2 solo close-up).',
     '- Use armR/armL="point_up" when pointing at wall/high targets (maps, chalkboards, banners, sky), and spawn visible smoke_dust_burst VFX on explosion/fire/smoke beats.',
     '- Route readable headlines/signs/documents to BroadcastHUD, DiegeticSign, or generic KineticDocument overlays.',
+    '- Dynamically emit `episode.musicCues[]` (array of { trackId, mood, scenarioPrompt, model: "lyria-3-clip-preview", loopCrossfadeMs: 1200 }) matching every distinct narrative/location/tonal pivot in the script, and reference those exact trackIds from shot.audio.musicCue.',
     '- Provide a strict literalChecklist on every shot where every requiredProp is mounted in shotProps, a visible stage group, or an overlay.',
     `REGISTERED STAGE MANIFEST:\n${JSON.stringify(manifest)}`,
     `SYNCHRONIZATION LAWS:\n${syncLawsSummary}`,

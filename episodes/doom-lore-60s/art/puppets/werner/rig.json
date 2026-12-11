@@ -1,0 +1,69 @@
+{
+  "characterId": "werner",
+  "sourceSheet": "episodes/doom-lore-60s/art/part_sheets/werner_parts.png",
+  "publicBasePath": "episodes/doom-lore-60s/art/puppets/werner",
+  "parts": {
+    "body_armless": {
+      "width": 272,
+      "height": 462,
+      "publicPath": "episodes/doom-lore-60s/art/puppets/werner/body_armless.png",
+      "opaquePixels": 89965
+    },
+    "head_blank": {
+      "width": 312,
+      "height": 352,
+      "publicPath": "episodes/doom-lore-60s/art/puppets/werner/head_blank.png",
+      "opaquePixels": 79088
+    },
+    "arm_L": {
+      "width": 140,
+      "height": 348,
+      "publicPath": "episodes/doom-lore-60s/art/puppets/werner/arm_L.png",
+      "opaquePixels": 26360
+    },
+    "arm_R": {
+      "width": 142,
+      "height": 348,
+      "publicPath": "episodes/doom-lore-60s/art/puppets/werner/arm_R.png",
+      "opaquePixels": 26352
+    }
+  },
+  "anchors": {
+    "bodyFootY": 456,
+    "neck": {
+      "x": 134.9,
+      "y": 43.9
+    },
+    "shoulderL": {
+      "x": 49.2,
+      "y": 87.8
+    },
+    "shoulderR": {
+      "x": 221.8,
+      "y": 87.8
+    },
+    "headPivot": {
+      "x": 0.5,
+      "y": 0.92
+    },
+    "headScale": 0.7712,
+    "armLPivot": {
+      "x": 0.7119,
+      "y": 0.1046
+    },
+    "armRPivot": {
+      "x": 0.2879,
+      "y": 0.1044
+    },
+    "armScale": 0.7302,
+    "faceBox": {
+      "cx": 0.4968,
+      "cy": 0.5455,
+      "width": 0.7596,
+      "height": 0.6563
+    }
+  },
+  "metrics": {
+    "magentaResiduePixels": 5
+  }
+}

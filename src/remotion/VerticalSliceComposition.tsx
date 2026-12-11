@@ -3,6 +3,7 @@ import { AbsoluteFill, useCurrentFrame, useVideoConfig } from 'remotion';
 import type { CompiledShot, CompiledTimeline } from '../schema/timeline';
 import { computeShotCameraState } from './CameraRig';
 import { IllustratedScene25D } from './components/IllustratedScene25D';
+import { ParallaxStage25D } from './components/ParallaxStage25D';
 import { Overlay2DLayer } from './Overlay2DLayer';
 import { Stage3D } from './Stage3D';
 import { VfxLayer2D } from './VfxLayer';
@@ -40,8 +41,17 @@ export const VerticalSliceComposition: React.FC<VerticalSliceCompositionProps> =
 
   return (
     <AbsoluteFill style={{ backgroundColor: shot.stageState.skyHex[0] }}>
-      {/* Layer 1-4: Style-Locked Illustrated 2.5D Scene OR Procedural Living-World 3D Stage */}
-      {shot.illustratedScene ? (
+      {/* Layer 1-4: Live 24fps ParallaxStage25D OR IllustratedScene25D OR Procedural 3D Stage */}
+      {shot.parallaxStage ? (
+        <ParallaxStage25D
+          shot={shot}
+          localFrame={localFrame}
+          globalFrame={globalFrame}
+          fps={fps}
+          width={width}
+          height={height}
+        />
+      ) : shot.illustratedScene ? (
         <IllustratedScene25D
           shot={shot}
           localFrame={localFrame}

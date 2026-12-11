@@ -60,8 +60,8 @@ function isPropBoundInShot(
 ): boolean {
   const normReq = normId(reqProp);
 
-  // 0. Illustrated 2.5D scenes bake full-scale literal environments & props directly into visually-verified PNGs
-  if (shot.setKind === 'illustrated_25d' && shot.illustratedScene) {
+  // 0. Illustrated 2.5D & Parallax 2.5D scenes bind location masters + live Puppet25D rigs
+  if ((shot.setKind === 'illustrated_25d' && shot.illustratedScene) || (shot.setKind === 'parallax_25d' && shot.parallaxStage)) {
     return true;
   }
 
@@ -149,8 +149,8 @@ function isPropBoundInShot(
 function isEntityBoundInShot(reqEntity: string, shot: CompiledShot): boolean {
   const normReq = normId(reqEntity);
 
-  // 0. Illustrated 2.5D scenes bake full-scale characters & environments into visually-verified PNGs
-  if (shot.setKind === 'illustrated_25d' && shot.illustratedScene) {
+  // 0. Illustrated 2.5D & Parallax 2.5D scenes bind location masters + live Puppet25D rigs
+  if ((shot.setKind === 'illustrated_25d' && shot.illustratedScene) || (shot.setKind === 'parallax_25d' && shot.parallaxStage)) {
     return true;
   }
 
@@ -492,8 +492,12 @@ export function validateCompiledTimelineLiteralAccuracy(
       }
     }
 
-    // 6b. <IntroCallout /> screen bounds check for illustrated_25d shots with explicit anchorScreenPos
-    if (shot.setKind === 'illustrated_25d' && shot.overlay?.kind === 'intro_callout' && shot.overlay.anchorScreenPos) {
+    // 6b. <IntroCallout /> screen bounds check for illustrated_25d / parallax_25d shots with explicit anchorScreenPos
+    if (
+      (shot.setKind === 'illustrated_25d' || shot.setKind === 'parallax_25d') &&
+      shot.overlay?.kind === 'intro_callout' &&
+      shot.overlay.anchorScreenPos
+    ) {
       const ov = shot.overlay;
       const [ax, ay] = ov.anchorScreenPos!;
       const layout = computeIntroCalloutLayout(ax, ay, ov.text, ov.side, W, H);

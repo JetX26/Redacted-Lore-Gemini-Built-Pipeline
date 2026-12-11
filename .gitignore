@@ -23,3 +23,5 @@ episodes/**/cache/*.wav
 episodes/**/cache/**/*.wav
 episodes/**/cache/*.mp3
 episodes/**/cache/**/*.mp3
+assets/music/lyria/*.wav
+assets/music/lyria/*.mp3
